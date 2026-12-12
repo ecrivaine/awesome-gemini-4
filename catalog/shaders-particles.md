@@ -3,7 +3,7 @@
 
 > 纯 GLSL 片元着色器、光线步进（Raymarching）黑洞与分形、万级发光粒子变形、流体软体物理与算法生成艺术。 共收录 **57** 个视觉卡片（精选代表作 16 个，扩展归档 41 个）。
 
-[← 返回主目录 (README.md)](../README.md) · [🌐 打开交互式检索画廊](https://ecrivaine.github.io/awesome-gemini-4/index.html) · [🕹️ 在线可玩画廊](playable-demos.md) · [🤖 按模型索引](by-model.md)
+[← English Home (README.md)](../README.md) · [🇨🇳 中文主页 (README.zh-CN.md)](../README.zh-CN.md) · [🌐 打开交互式检索画廊](https://ecrivaine.github.io/awesome-gemini-4/index.html) · [🕹️ 在线可玩画廊](playable-demos.md) · [🤖 按模型索引](by-model.md)
 
 ## 快速跳转
 

@@ -2,7 +2,7 @@
 
 > 提炼自 Gemini 4（Neon / Carbon / Hydrogen / Argon）上千个高赞 Three.js 游戏、GLSL 着色器、体素世界、机械爆炸图与 SVG 动态短片案例的 **6 大黄金法则**与 **7 套即拿即用填空模板**。真实社区原版指令请同步参阅 [《社区精选真实 Prompt 原文库》](../prompts/community-prompts.md)。
 
-[← 返回主目录 (README.md)](../README.md) · [🧭 模型选型指南](model-guide.md) · [📜 真实 Prompt 原文库](../prompts/community-prompts.md) · [🌐 社区生态索引](ecosystem.md)
+[← English Home (README.md)](../README.md) · [🇨🇳 中文主页 (README.zh-CN.md)](../README.zh-CN.md) · [🧭 模型选型指南](model-guide.md) · [📜 真实 Prompt 原文库](../prompts/community-prompts.md) · [🌐 社区生态索引](ecosystem.md)
 
 ---
 

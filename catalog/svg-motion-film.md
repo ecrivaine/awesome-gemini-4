@@ -3,7 +3,7 @@
 
 > 精密交互式 SVG 矢量绘图、无缝循环运动学动画、动态排版 Showreel，以及确定性 60fps 音画同步代码电影。 共收录 **117** 个视觉卡片（精选代表作 10 个，扩展归档 107 个）。
 
-[← 返回主目录 (README.md)](../README.md) · [🌐 打开交互式检索画廊](https://ecrivaine.github.io/awesome-gemini-4/index.html) · [🕹️ 在线可玩画廊](playable-demos.md) · [🤖 按模型索引](by-model.md)
+[← English Home (README.md)](../README.md) · [🇨🇳 中文主页 (README.zh-CN.md)](../README.zh-CN.md) · [🌐 打开交互式检索画廊](https://ecrivaine.github.io/awesome-gemini-4/index.html) · [🕹️ 在线可玩画廊](playable-demos.md) · [🤖 按模型索引](by-model.md)
 
 ## 快速跳转
 

@@ -3,7 +3,7 @@
 
 > 高精度体素微缩景观（城堡、宝塔、浮空岛、霍格沃茨）、程序化城市街区、建筑剖面与方块生存沙盒。 共收录 **43** 个视觉卡片（精选代表作 14 个，扩展归档 29 个）。
 
-[← 返回主目录 (README.md)](../README.md) · [🌐 打开交互式检索画廊](https://ecrivaine.github.io/awesome-gemini-4/index.html) · [🕹️ 在线可玩画廊](playable-demos.md) · [🤖 按模型索引](by-model.md)
+[← English Home (README.md)](../README.md) · [🇨🇳 中文主页 (README.zh-CN.md)](../README.zh-CN.md) · [🌐 打开交互式检索画廊](https://ecrivaine.github.io/awesome-gemini-4/index.html) · [🕹️ 在线可玩画廊](playable-demos.md) · [🤖 按模型索引](by-model.md)
 
 ## 快速跳转
 

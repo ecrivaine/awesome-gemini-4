@@ -2,7 +2,7 @@
 
 > 面向创意编程、Three.js 3D 场景、单文件网页游戏、GLSL Shader、SVG 动效与多智能体工程的 **Gemini 4 系列模型（Neon / Carbon / Hydrogen / Argon）** 实战选型参考。
 
-[← 返回主目录 (README.md)](../README.md) · [🛠️ Prompt 实战手册](prompt-playbook.md) · [📜 真实 Prompt 原文库](../prompts/community-prompts.md) · [🌐 社区生态索引](ecosystem.md)
+[← English Home (README.md)](../README.md) · [🇨🇳 中文主页 (README.zh-CN.md)](../README.zh-CN.md) · [🛠️ Prompt 实战手册](prompt-playbook.md) · [📜 真实 Prompt 原文库](../prompts/community-prompts.md) · [🌐 社区生态索引](ecosystem.md)
 
 ---
 

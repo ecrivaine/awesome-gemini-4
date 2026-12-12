@@ -2,7 +2,7 @@
 
 > 收录自社区创作者在 X / GitHub / AI Studio 公开分享的 **224 条作品公开 Prompt 引用（221 份不同正文）**（涵盖中文、英文、日文原版指令），保留原始约束细节并附中文复用解析。通用填空模板与写法技巧请参阅 [《创意编程 Prompt 实战手册》](../docs/prompt-playbook.md)。
 
-[← 返回主目录 (README.md)](../README.md) · [🧭 模型选型指南](../docs/model-guide.md) · [🛠️ Prompt 实战手册](../docs/prompt-playbook.md)
+[← English Home (README.md)](../README.md) · [🇨🇳 中文主页 (README.zh-CN.md)](../README.zh-CN.md) · [🧭 模型选型指南](../docs/model-guide.md) · [🛠️ Prompt 实战手册](../docs/prompt-playbook.md)
 
 ## 目录
 

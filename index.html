@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Awesome Gemini 4 — 交互式创意作品与 Prompt 画廊</title>
+  <title>Awesome Gemini 4 — Interactive Showcase &amp; Verbatim Prompt Gallery</title>
   <style>
     :root {
       --bg: #070913;
@@ -24,7 +24,7 @@
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", Inter, sans-serif;
+      font-family: system-ui, -apple-system, "Segoe UI", Inter, "PingFang SC", "Microsoft YaHei", sans-serif;
       background: radial-gradient(circle at 15% 0%, rgba(236,72,153,0.10), transparent 38%),
                   radial-gradient(circle at 85% 4%, rgba(59,130,246,0.11), transparent 40%),
                   var(--bg);
@@ -43,7 +43,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
+      gap: 12px;
     }
     .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
     .brand-star {
@@ -56,11 +56,28 @@
     .brand-div { width: 1px; height: 14px; background: var(--border-strong); flex-shrink: 0; }
     .brand-sub { font-size: 12.5px; color: var(--text-muted); white-space: nowrap; }
 
+    .topbar-right {
+      display: flex; align-items: center; gap: 10px; flex-shrink: 0;
+    }
+
+    /* Language Toggle Pill */
+    .lang-switch {
+      cursor: pointer; user-select: none;
+      height: 30px; padding: 0 11px; border-radius: 999px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-strong);
+      color: #e2e8f0; font-size: 12px; font-weight: 700;
+      display: inline-flex; align-items: center; gap: 5px; white-space: nowrap;
+      transition: background 0.15s, border-color 0.15s, color 0.15s;
+    }
+    .lang-switch:hover { background: rgba(59, 130, 246, 0.18); border-color: var(--carbon); color: #fff; }
+    .lang-switch:focus-visible { outline: 2px solid var(--carbon); outline-offset: 2px; }
+
     /* Desktop Model Pills */
-    .model-strip { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .model-strip { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
     .model-pill {
       cursor: pointer; user-select: none;
-      padding: 5px 12px; border-radius: 999px;
+      padding: 5px 11px; border-radius: 999px;
       background: transparent; border: 1px solid transparent;
       color: var(--text-muted); font-size: 12.5px; font-weight: 600;
       display: inline-flex; align-items: center; gap: 6px;
@@ -128,7 +145,7 @@
     }
 
     .mobile-select {
-      display: none; height: 36px; padding: 0 26px 0 10px;
+      display: none; height: 36px; padding: 0 24px 0 10px;
       border-radius: 10px; border: 1px solid var(--border-strong);
       background-color: var(--bg-elev); color: var(--text); font-size: 12.5px; font-weight: 600;
       cursor: pointer; outline: none; flex-shrink: 0;
@@ -154,19 +171,19 @@
     .t-cnt { font-size: 11.5px; color: var(--text-muted); font-weight: 500; }
     .pill.active .t-cnt { color: inherit; opacity: 0.9; }
 
-    /* Desktop Category Tabs Row (All 8 visible at 1366px & 1440px without overflow) */
+    /* Desktop Category Tabs Row (All 8 visible at 1366px & 1440px without overflow in both EN and ZH) */
     .cat-row {
       display: flex; align-items: center; justify-content: space-between; gap: 12px;
     }
     .cat-bar {
-      display: flex; align-items: center; gap: 4px; overflow-x: auto; scrollbar-width: none;
+      display: flex; align-items: center; gap: 3px; overflow-x: auto; scrollbar-width: none;
     }
     .cat-bar::-webkit-scrollbar { display: none; }
     .cat-tab {
       cursor: pointer; user-select: none;
       background: transparent; border: none; border-bottom: 2px solid transparent;
       color: var(--text-muted); font-size: 12.5px; font-weight: 600;
-      padding: 8px 10px 9px; white-space: nowrap;
+      padding: 8px 9px 9px; white-space: nowrap;
       display: inline-flex; align-items: center; gap: 5px;
       transition: color 0.15s, border-color 0.15s;
     }
@@ -198,7 +215,7 @@
     .mobile-cat-select {
       height: 30px; padding: 0 6px; border-radius: 7px; border: 1px solid transparent;
       background: transparent; color: var(--text-muted); font-size: 12.5px; font-weight: 600;
-      cursor: pointer; max-width: 165px;
+      cursor: pointer; max-width: 170px;
     }
     .mobile-cat-select:focus-visible { outline: 2px solid var(--carbon); }
 
@@ -480,19 +497,18 @@
 
     /* Compact Mobile First-Screen Optimization (<= 768px) */
     @media (max-width: 768px) {
-      .topbar { padding: 11px 14px 6px; }
-      .brand-title { font-size: 17.5px; }
-      .brand-div { display: none; }
-      .brand-sub { margin-left: auto; font-size: 12px; }
-      .brand { width: 100%; }
+      .topbar { padding: 10px 14px 6px; }
+      .brand-title { font-size: 17px; }
+      .brand-div, .brand-sub { display: none; }
       .model-strip { display: none; }
+      .lang-switch { height: 28px; padding: 0 10px; font-size: 11.5px; }
       .toolbar { padding: 6px 14px 0; gap: 7px; }
       .toolbar-row { gap: 7px; }
       .search-group { max-width: none; width: 100%; flex-basis: 100%; }
       .search-box input { padding-right: 34px; font-size: 14px; }
       .mobile-select { display: inline-block; }
       .toggles { width: 100%; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
-      .toggles .pill { padding: 0 4px; font-size: 12px; height: 34px; }
+      .toggles .pill { padding: 0 4px; font-size: 11.5px; height: 34px; }
       .toggles .t-cnt { display: none; }
       .toggles #navSkillPackPill { grid-column: 1 / -1; }
       .cat-row { display: none; }
@@ -520,10 +536,13 @@
       </svg>
       <h1 class="brand-title">Awesome Gemini 4</h1>
       <span class="brand-div" aria-hidden="true"></span>
-      <span class="brand-sub">创意作品库</span>
+      <span class="brand-sub" id="brandSub">Creative Showcase</span>
     </div>
 
-    <div class="model-strip" id="modelTiles" role="group" aria-label="按模型筛选"></div>
+    <div class="topbar-right">
+      <div class="model-strip" id="modelTiles" role="group" aria-label="Filter by model"></div>
+      <button type="button" class="lang-switch" id="btnLangToggle" aria-label="切换为简体中文" title="切换为简体中文">🌐 中文</button>
+    </div>
   </header>
 
   <div class="toolbar-wrap" id="stickyToolbar">
@@ -532,12 +551,12 @@
         <div class="search-group">
           <div class="search-box">
             <span class="search-icon" aria-hidden="true">🔍</span>
-            <input type="text" id="searchInput" aria-label="搜索作品名、技术栈或作者" placeholder="搜作品、技术或作者 (如 GLSL Three.js)">
-            <button type="button" class="search-clear" id="btnClearSearch" aria-label="清空搜索词">✕</button>
+            <input type="text" id="searchInput" aria-label="Search works, tech stack, or creator" placeholder="Search works, tech stack, or @creator (e.g. GLSL Three.js)">
+            <button type="button" class="search-clear" id="btnClearSearch" aria-label="Clear search">✕</button>
             <span class="search-kbd visible" id="searchKbd">Ctrl K</span>
           </div>
-          <select id="mobileModelSelect" class="mobile-select" aria-label="按模型筛选">
-            <option value="ALL">模型 ▾</option>
+          <select id="mobileModelSelect" class="mobile-select" aria-label="Filter by model">
+            <option value="ALL">Model ▾</option>
             <option value="Neon">Neon</option>
             <option value="Carbon">Carbon</option>
             <option value="Hydrogen">Hydrogen</option>
@@ -546,29 +565,29 @@
         </div>
 
         <div class="toggles">
-          <button type="button" class="pill toggle-feat" id="btnFeatured" aria-pressed="false">☆ 精选 <span class="t-cnt" id="cntFeatured"></span></button>
-          <button type="button" class="pill toggle-play" id="btnPlayable" aria-pressed="false">🎮 可试玩 <span class="t-cnt" id="cntPlayable"></span></button>
-          <button type="button" class="pill toggle-repo" id="btnRepo" aria-pressed="false">&lt;/&gt; 源码 <span class="t-cnt" id="cntRepo"></span></button>
-          <button type="button" class="pill toggle-prompt" id="btnPrompt" aria-pressed="false">📄 Prompt <span class="t-cnt" id="cntPrompt"></span></button>
-          <a class="pill" id="navSkillPackPill" href="prompts.html" style="display:none;border-color:rgba(236,72,153,0.55);color:#fbcfe8;background:rgba(236,72,153,0.14);">✨ 配方包</a>
+          <button type="button" class="pill toggle-feat" id="btnFeatured" aria-pressed="false"><span id="lblFeatured">☆ Featured</span> <span class="t-cnt" id="cntFeatured"></span></button>
+          <button type="button" class="pill toggle-play" id="btnPlayable" aria-pressed="false"><span id="lblPlayable">🎮 Playable</span> <span class="t-cnt" id="cntPlayable"></span></button>
+          <button type="button" class="pill toggle-repo" id="btnRepo" aria-pressed="false"><span id="lblRepo">&lt;/&gt; Code</span> <span class="t-cnt" id="cntRepo"></span></button>
+          <button type="button" class="pill toggle-prompt" id="btnPrompt" aria-pressed="false"><span id="lblPrompt">📄 Prompt</span> <span class="t-cnt" id="cntPrompt"></span></button>
+          <a class="pill" id="navSkillPackPill" href="prompts.html" style="display:none;border-color:rgba(236,72,153,0.55);color:#fbcfe8;background:rgba(236,72,153,0.14);">✨ Skill Pack</a>
         </div>
       </div>
 
       <!-- Desktop Single-Row Short Category Tabs + Result Status -->
       <div class="cat-row">
-        <div class="cat-bar" id="catBar" role="group" aria-label="按作品领域筛选"></div>
+        <div class="cat-bar" id="catBar" role="group" aria-label="Filter by category"></div>
         <div class="desktop-meta">
-          <span id="resultSummary" role="status" aria-live="polite">加载中...</span>
-          <button type="button" class="link-reset" id="btnReset" style="display:none;">全部重置</button>
+          <span id="resultSummary" role="status" aria-live="polite">Loading...</span>
+          <button type="button" class="link-reset" id="btnReset" style="display:none;">Reset all</button>
         </div>
       </div>
 
       <!-- Mobile Compact Result Status + Domain Dropdown + Always-Reachable Reset -->
       <div class="mobile-meta-row">
-        <span class="mobile-count" id="mobileResultSummary" role="status" aria-live="polite">加载中...</span>
+        <span class="mobile-count" id="mobileResultSummary" role="status" aria-live="polite">Loading...</span>
         <div class="mobile-meta-right">
-          <select id="mobileCatSelect" class="mobile-cat-select" aria-label="按作品领域筛选"></select>
-          <button type="button" class="link-reset" id="btnMobileReset" style="display:none;">全部重置</button>
+          <select id="mobileCatSelect" class="mobile-cat-select" aria-label="Filter by category"></select>
+          <button type="button" class="link-reset" id="btnMobileReset" style="display:none;">Reset all</button>
         </div>
       </div>
     </div>
@@ -577,15 +596,16 @@
   <main class="container" id="mainContainer">
     <div class="grid" id="cardGrid"></div>
     <div class="load-more-wrap" id="loadMoreWrap" style="display:none;">
-      <button type="button" class="btn-large" id="btnLoadMore">加载更多案例</button>
+      <button type="button" class="btn-large" id="btnLoadMore">Load more</button>
     </div>
 
     <footer class="site-footer" id="siteFooter">
-      <span id="footerStatsNote">资料说明加载中…</span>
-      <span>
-        <a href="README.md">📖 README 目录</a> ·
-        <a href="docs/model-guide.md">🧭 模型选型指南</a> ·
-        <a href="prompts/community-prompts.md">📜 公开 Prompt 原文库</a>
+      <span id="footerStatsNote">Loading dataset stats…</span>
+      <span id="footerLinks">
+        <a href="README.md">📖 README (EN)</a> ·
+        <a href="README.zh-CN.md">🇨🇳 中文主页</a> ·
+        <a href="docs/model-guide.md">🧭 Model Guide</a> ·
+        <a href="prompts/community-prompts.md">📜 Verbatim Prompts</a>
       </span>
     </footer>
   </main>
@@ -595,13 +615,13 @@
     <div class="modal-panel">
       <div class="modal-hdr">
         <div id="modalTitle" style="font-weight:700;font-size:16.5px;min-width:0;"></div>
-        <button type="button" class="modal-close" id="modalClose" title="关闭 (Esc)" aria-label="关闭弹窗">✕</button>
+        <button type="button" class="modal-close" id="modalClose" title="Close (Esc)" aria-label="Close modal">✕</button>
       </div>
       <div class="modal-body" id="modalBody"></div>
     </div>
   </dialog>
 
-  <script src="data/cases.js?v=2.1"></script>
+  <script src="data/cases.js?v=2.2"></script>
   <script>
     (function () {
       const isApple = /Mac|iPhone|iPad|iPod/i.test(navigator.platform || navigator.userAgent || "");
@@ -610,7 +630,7 @@
 
       const DATA = window.AWESOME_GEMINI_DATA;
       if (!DATA || !Array.isArray(DATA.cases)) {
-        document.getElementById("resultSummary").textContent = "未找到 data/cases.js，请先运行 python scripts/manage.py build";
+        document.getElementById("resultSummary").textContent = "data/cases.js not found — run python scripts/manage.py build";
         return;
       }
 
@@ -654,6 +674,41 @@
       };
       window.__SAFE_URL = safeUrl;
 
+      // Resolve initial language: explicit ?lang= query param > session toggle preference > default "en"
+      function detectLangFromUrlOrSession() {
+        const rawL = (new URLSearchParams(window.location.search).get("lang") || "").trim().toLowerCase();
+        if (rawL === "zh" || rawL === "zh-cn" || rawL === "cn") return "zh";
+        if (rawL === "en") return "en";
+        try {
+          const saved = sessionStorage.getItem("ag4_lang");
+          if (saved === "zh" || saved === "en") return saved;
+        } catch (e) { /* ignore storage restrictions */ }
+        return "en";
+      }
+
+      const CAT_SHORT_LABELS = {
+        en: {
+          "games": "Games",
+          "3d-scenes": "3D Scenes",
+          "voxels-architecture": "Voxels",
+          "mechanical-cutaways": "Mechanical",
+          "shaders-particles": "Shaders",
+          "svg-motion-film": "SVG & Film",
+          "apps-tools-agents": "Apps & Agents",
+          "comparisons": "Comparisons"
+        },
+        zh: {
+          "games": "游戏",
+          "3d-scenes": "3D 场景",
+          "voxels-architecture": "体素建筑",
+          "mechanical-cutaways": "机械工程",
+          "shaders-particles": "着色器",
+          "svg-motion-film": "动效短片",
+          "apps-tools-agents": "交互应用",
+          "comparisons": "同题对比"
+        }
+      };
+
       const isPlayableDemo = (c) => Boolean(c && safeUrl(c.demo_url, "external_nav") && (c.demo_kind || "playable") === "playable");
       const isDirectRepo = (c) => Boolean(c && safeUrl(c.repo_url, "external_nav") && c.repo_url !== c.url && (c.repo_kind || "direct") === "direct");
       const isGitHubSourceUrl = (u) => /^https?:\/\/(?:www\.)?(?:github|gitlab)\.com\//i.test(String(u || ""));
@@ -662,6 +717,7 @@
       const promptMap = new Map(Object.entries(DATA.prompts || window.AWESOME_GEMINI_PROMPTS || {}));
       const tCfg = (DATA.skill_teasers && DATA.skill_teasers.config) || {};
       const teaserMap = new Map(Object.entries((DATA.skill_teasers && DATA.skill_teasers.teasers) || {}));
+      const catMetaMap = new Map(DATA.categories.map((cat) => [cat.id, cat]));
 
       // On-demand same-directory script loader for data/prompts.js (preserves file:// double-click offline compatibility)
       let promptsScriptLoading = false;
@@ -678,7 +734,7 @@
         if (promptsScriptLoading) return;
         promptsScriptLoading = true;
         const s = document.createElement("script");
-        s.src = "data/prompts.js?v=2.1";
+        s.src = "data/prompts.js?v=2.2";
         s.onload = () => {
           promptsScriptLoading = false;
           if (window.AWESOME_GEMINI_PROMPTS) {
@@ -697,21 +753,26 @@
         document.head.appendChild(s);
       }
 
-      const CAT_SHORT_LABELS = {
-        "games": "游戏",
-        "3d-scenes": "3D 场景",
-        "voxels-architecture": "体素建筑",
-        "mechanical-cutaways": "机械工程",
-        "shaders-particles": "着色器",
-        "svg-motion-film": "动效短片",
-        "apps-tools-agents": "交互应用",
-        "comparisons": "同题对比"
+      const state = {
+        lang: detectLangFromUrlOrSession(),
+        model: "ALL",
+        category: "ALL",
+        query: "",
+        onlyFeatured: false,
+        onlyPlayable: false,
+        onlyRepo: false,
+        onlyPrompt: false,
+        pageSize: 36,
+        visibleCount: 36
       };
-      const catMetaMap = new Map(DATA.categories.map((cat) => [cat.id, cat]));
+      const isZh = () => state.lang === "zh";
+      const getCaseDesc = (c) => isZh() ? (c.description || c.description_en || "") : (c.description_en || c.description || "");
+      const getCatShort = (cid) => (CAT_SHORT_LABELS[state.lang] && CAT_SHORT_LABELS[state.lang][cid]) || cid;
+      const getCatFull = (cat) => isZh() ? cat.title_zh : cat.title_en;
 
       function buildGeneratedCoverHtml(c) {
         const cat = catMetaMap.get(c.category);
-        const catLabel = cat ? `${cat.emoji} ${CAT_SHORT_LABELS[c.category] || cat.title_zh}` : c.category;
+        const catLabel = cat ? `${cat.emoji} ${getCatShort(c.category)}` : c.category;
         const authorClean = String(c.author || "").replace(/^@+/, "");
         const stackPart = (c.tech_stack || []).slice(0, 2).join(" · ");
         const footText = [authorClean ? `@${authorClean}` : "", stackPart].filter(Boolean).join(" · ");
@@ -722,7 +783,7 @@
         </div>`;
       }
 
-      // Replace broken external cover <img> with each work's generated identity cover (never 5 identical cropped banners)
+      // Replace broken external cover <img> with each work's generated identity cover
       document.addEventListener("error", (e) => {
         const t = e.target;
         if (t && t.tagName === "IMG" && !t.dataset.fallback) {
@@ -739,9 +800,7 @@
         }
       }, true);
 
-      // Build curated gallery order for default unfiltered view:
-      // Row 1 covers all 4 models; Top 8 cover all 8 domains with fast covers, playable demos & public prompts;
-      // Top 36 interleave all 8 categories while deferring heavy raw .png covers past the initial prefetch window.
+      // Curated default gallery order: Row 1 covers all 4 models; Top 8 cover all 8 categories; heavy raw .png deferred past slot 36
       const HERO_TOP8_IDS = [
         "neon-fighter-jets-game",                 // Neon · games · playable
         "argon-resin-miniature-island",           // Argon · shaders-particles · prompt
@@ -753,10 +812,10 @@
         "argon-dinosaur-island-live"              // Argon · 3d-scenes · playable + prompt
       ];
 
-      // Precompute searchable haystack + curated rank once for snappy multi-word filtering
+      // Bilingual haystack indexes BOTH English & Chinese descriptions so cross-language queries always match
       const searchHayMap = new Map();
       DATA.cases.forEach((c) => {
-        const hay = `${c.title} ${c.id} ${c.description} ${c.author || ""} ${c.credited_creator || ""} ${(c.models || []).join(" ")} ${(c.tech_stack || []).join(" ")}`.toLowerCase();
+        const hay = `${c.title} ${c.id} ${c.description_en || ""} ${c.description || ""} ${c.author || ""} ${c.credited_creator || ""} ${(c.models || []).join(" ")} ${(c.tech_stack || []).join(" ")}`.toLowerCase();
         searchHayMap.set(c.id, hay);
       });
 
@@ -771,7 +830,6 @@
           }
         });
 
-        // Round-robin featured works with fast non-PNG covers across all 8 categories for slots 9..36
         const catIds = DATA.categories.map((cat) => cat.id);
         const buckets = new Map(catIds.map((cid) => [cid, []]));
         DATA.cases.forEach((c) => {
@@ -797,7 +855,6 @@
           }
         }
 
-        // Append remaining non-PNG cases, then raw PNG cases so all 973 works remain present
         const restFast = [];
         const restHeavy = [];
         DATA.cases.forEach((c) => {
@@ -807,18 +864,6 @@
         });
         return result.concat(restFast, restHeavy);
       })();
-
-      const state = {
-        model: "ALL",
-        category: "ALL",
-        query: "",
-        onlyFeatured: false,
-        onlyPlayable: false,
-        onlyRepo: false,
-        onlyPrompt: false,
-        pageSize: 36,
-        visibleCount: 36
-      };
 
       function getNormalizedCheckoutPrices(cfg) {
         if (!cfg || cfg.enabled === false) return [];
@@ -863,6 +908,13 @@
         return Boolean(modalEl.open || modalEl.classList.contains("fallback-open"));
       }
 
+      function failedHoverHintLabel(playable) {
+        if (isZh()) {
+          return playable ? "🎮 点此查看详情或试玩" : "↗ 预览受限 · 查看原帖";
+        }
+        return playable ? "🎮 Click for details / play" : "↗ Open original post";
+      }
+
       function markCardPreviewFailed(mediaEl) {
         if (!mediaEl) return;
         const cid = mediaEl.dataset.id;
@@ -871,7 +923,7 @@
         mediaEl.classList.add("preview-unavailable");
         const hintEl = mediaEl.querySelector(".hover-hint");
         if (hintEl) {
-          hintEl.textContent = mediaEl.dataset.playable === "1" ? "🎮 点此查看详情或试玩" : "↗ 预览受限 · 查看原帖";
+          hintEl.textContent = failedHoverHintLabel(mediaEl.dataset.playable === "1");
         }
       }
 
@@ -935,7 +987,6 @@
         const sourceList = hasAnyFilter ? DATA.cases : curatedCases;
         const matched = sourceList.filter((c) => matchesCase(c, qObj));
         if (qObj.tokens.length > 1) {
-          // Prioritize exact contiguous phrase matches ahead of multi-word scattered matches
           const phraseHits = [];
           const tokenHits = [];
           matched.forEach((c) => {
@@ -963,12 +1014,6 @@
       const freeRefCnt = DATA.free_prompt_ref_count || DATA.cases.filter((c) => c.prompt_id).length;
       const freeDistinctCnt = DATA.free_prompt_distinct_count || freeRefCnt;
 
-      const footerNoteEl = document.getElementById("footerStatsNote");
-      if (footerNoteEl) {
-        footerNoteEl.textContent =
-          `全库共 ${DATA.cases.length} 件实机作品（${customThumbsCnt} 张独立缩略图 · ${videoWithBannerCnt} 件视频配主题封面 · ${bannerOnlyCnt} 件纯文本主题封面） · 免费公开 Prompt ${freeRefCnt} 条引用（${freeDistinctCnt} 份不同正文）`;
-      }
-
       let controlsMounted = false;
       function ensureControlsMounted() {
         if (controlsMounted) return;
@@ -976,36 +1021,111 @@
 
         const tilesEl = document.getElementById("modelTiles");
         tilesEl.innerHTML = ["ALL", "Neon", "Carbon", "Hydrogen", "Argon"].map((m) => {
-          const lbl = m === "ALL" ? "全部模型" : m;
           const dot = m === "ALL" ? "" : `<span class="m-dot dot-${esc(m)}" aria-hidden="true"></span>`;
-          const tip = m === "ALL"
-            ? `全部 ${mCounts.ALL} 件作品`
-            : `Gemini 4 ${m}：主模型 ${primaryCounts[m]} 件 · 参与 ${mCounts[m]} 件`;
-          return `<button type="button" class="model-pill" data-m="${esc(m)}" aria-pressed="false" title="${esc(tip)}">${dot}${esc(lbl)}</button>`;
+          const lbl = m === "ALL" ? `<span id="lblAllModels">All Models</span>` : esc(m);
+          return `<button type="button" class="model-pill" data-m="${esc(m)}" aria-pressed="false">${dot}${lbl}</button>`;
         }).join("");
 
         const catBar = document.getElementById("catBar");
-        let catHtml = `<button type="button" class="cat-tab" data-cat="ALL" aria-label="全部领域" aria-pressed="false">全部 <span class="cat-cnt">${DATA.cases.length}</span></button>`;
+        let catHtml = `<button type="button" class="cat-tab" data-cat="ALL" aria-pressed="false"><span class="cat-lbl">All</span> <span class="cat-cnt">${DATA.cases.length}</span></button>`;
         DATA.categories.forEach((cat) => {
-          const shortLbl = CAT_SHORT_LABELS[cat.id] || cat.title_zh;
-          catHtml += `<button type="button" class="cat-tab" data-cat="${esc(cat.id)}" aria-label="${esc(cat.title_zh)}" aria-pressed="false">${esc(shortLbl)} <span class="cat-cnt">0</span></button>`;
+          catHtml += `<button type="button" class="cat-tab" data-cat="${esc(cat.id)}" aria-pressed="false"><span class="cat-lbl">${esc(getCatShort(cat.id))}</span> <span class="cat-cnt">0</span></button>`;
         });
         catBar.innerHTML = catHtml;
 
         const mCatSel = document.getElementById("mobileCatSelect");
-        let optHtml = `<option value="ALL">全部领域 (${DATA.cases.length})</option>`;
+        let optHtml = `<option value="ALL">All Domains (${DATA.cases.length})</option>`;
         DATA.categories.forEach((cat) => {
-          const shortLbl = CAT_SHORT_LABELS[cat.id] || cat.title_zh;
-          optHtml += `<option value="${esc(cat.id)}">${esc(shortLbl)} (0)</option>`;
+          optHtml += `<option value="${esc(cat.id)}">${esc(getCatShort(cat.id))} (0)</option>`;
         });
         mCatSel.innerHTML = optHtml;
       }
 
+      function applyStaticLocale() {
+        ensureControlsMounted();
+        const zh = isZh();
+        document.documentElement.lang = zh ? "zh-CN" : "en";
+        document.title = zh
+          ? "Awesome Gemini 4 — 交互式创意作品与 Prompt 画廊"
+          : "Awesome Gemini 4 — Interactive Showcase & Verbatim Prompt Gallery";
+
+        document.getElementById("brandSub").textContent = zh ? "创意作品库" : "Creative Showcase";
+
+        const langBtn = document.getElementById("btnLangToggle");
+        langBtn.textContent = zh ? "🌐 EN" : "🌐 中文";
+        langBtn.title = zh ? "Switch to English" : "切换为简体中文";
+        langBtn.setAttribute("aria-label", zh ? "Switch to English" : "切换为简体中文");
+
+        const tilesEl = document.getElementById("modelTiles");
+        tilesEl.setAttribute("aria-label", zh ? "按模型筛选" : "Filter by model");
+        const allModLbl = document.getElementById("lblAllModels");
+        if (allModLbl) allModLbl.textContent = zh ? "全部模型" : "All Models";
+        document.querySelectorAll("#modelTiles .model-pill").forEach((btn) => {
+          const m = btn.dataset.m;
+          btn.title = m === "ALL"
+            ? (zh ? `全部 ${mCounts.ALL} 件作品` : `All ${mCounts.ALL} works`)
+            : (zh
+                ? `Gemini 4 ${m}：主模型 ${primaryCounts[m]} 件 · 参与 ${mCounts[m]} 件`
+                : `Gemini 4 ${m}: ${primaryCounts[m]} primary · ${mCounts[m]} participating`);
+        });
+
+        const sInp = document.getElementById("searchInput");
+        sInp.placeholder = zh
+          ? "搜作品、技术或作者 (如 GLSL Three.js)"
+          : "Search works, tech stack, or @creator (e.g. GLSL Three.js)";
+        sInp.setAttribute("aria-label", zh ? "搜索作品名、技术栈或作者" : "Search works, tech stack, or creator");
+        document.getElementById("btnClearSearch").setAttribute("aria-label", zh ? "清空搜索词" : "Clear search");
+        document.getElementById("mobileModelSelect").setAttribute("aria-label", zh ? "按模型筛选" : "Filter by model");
+
+        document.getElementById("lblFeatured").textContent = zh ? "☆ 精选" : "☆ Featured";
+        document.getElementById("lblPlayable").textContent = zh ? "🎮 可试玩" : "🎮 Playable";
+        document.getElementById("lblRepo").textContent = zh ? "</> 源码" : "</> Code";
+        document.getElementById("lblPrompt").textContent = "📄 Prompt";
+        if (navSkillPillEl) {
+          navSkillPillEl.textContent = zh ? "✨ 配方包" : "✨ Skill Pack";
+          navSkillPillEl.href = zh ? "prompts.html?lang=zh" : "prompts.html";
+        }
+
+        const catBar = document.getElementById("catBar");
+        catBar.setAttribute("aria-label", zh ? "按作品领域筛选" : "Filter by category");
+        document.querySelectorAll("#catBar .cat-tab").forEach((btn) => {
+          const cid = btn.dataset.cat;
+          const lblEl = btn.querySelector(".cat-lbl");
+          if (cid === "ALL") {
+            if (lblEl) lblEl.textContent = zh ? "全部" : "All";
+            btn.setAttribute("aria-label", zh ? "全部领域" : "All categories");
+          } else {
+            const cat = catMetaMap.get(cid);
+            if (lblEl) lblEl.textContent = getCatShort(cid);
+            if (cat) btn.setAttribute("aria-label", getCatFull(cat));
+          }
+        });
+
+        document.getElementById("mobileCatSelect").setAttribute("aria-label", zh ? "按作品领域筛选" : "Filter by category");
+        document.getElementById("btnReset").textContent = zh ? "全部重置" : "Reset all";
+        document.getElementById("btnMobileReset").textContent = zh ? "全部重置" : "Reset all";
+        document.getElementById("modalClose").title = zh ? "关闭 (Esc)" : "Close (Esc)";
+        document.getElementById("modalClose").setAttribute("aria-label", zh ? "关闭弹窗" : "Close modal");
+
+        const footerNoteEl = document.getElementById("footerStatsNote");
+        if (footerNoteEl) {
+          footerNoteEl.textContent = zh
+            ? `全库共 ${DATA.cases.length} 件实机作品（${customThumbsCnt} 张独立缩略图 · ${videoWithBannerCnt} 件视频配主题封面 · ${bannerOnlyCnt} 件纯文本主题封面） · 免费公开 Prompt ${freeRefCnt} 条引用（${freeDistinctCnt} 份不同正文）`
+            : `${DATA.cases.length} verified works (${customThumbsCnt} custom thumbnails · ${videoWithBannerCnt} video + poster · ${bannerOnlyCnt} text poster) · ${freeRefCnt} public prompt refs (${freeDistinctCnt} distinct prompts)`;
+        }
+        const footerLinksEl = document.getElementById("footerLinks");
+        if (footerLinksEl) {
+          footerLinksEl.innerHTML = zh
+            ? `<a href="README.zh-CN.md">📖 中文主页</a> · <a href="README.md">🇺🇸 English README</a> · <a href="docs/model-guide.md">🧭 模型选型指南</a> · <a href="prompts/community-prompts.md">📜 公开 Prompt 原文库</a>`
+            : `<a href="README.md">📖 README (EN)</a> · <a href="README.zh-CN.md">🇨🇳 中文主页</a> · <a href="docs/model-guide.md">🧭 Model Guide</a> · <a href="prompts/community-prompts.md">📜 Verbatim Prompts</a>`;
+        }
+      }
+
       function renderControls(filtered) {
         ensureControlsMounted();
+        const zh = isZh();
         const qObj = tokenizeQuery(state.query);
 
-        // Update model pills & mobile select in place (preserves keyboard focus)
         document.querySelectorAll("#modelTiles .model-pill").forEach((btn) => {
           const isAct = btn.dataset.m === state.model;
           btn.classList.toggle("active", isAct);
@@ -1014,10 +1134,12 @@
         const mModSel = document.getElementById("mobileModelSelect");
         if (mModSel) {
           mModSel.value = state.model;
-          mModSel.options[0].textContent = state.model === "ALL" ? "模型 ▾" : "全部模型";
+          mModSel.options[0].textContent = state.model === "ALL"
+            ? (zh ? "模型 ▾" : "Model ▾")
+            : (zh ? "全部模型" : "All Models");
         }
 
-        // Faceted category counts (apply query, model, and quick toggles; exclude category itself)
+        // Faceted category counts
         const catCounts = { ALL: 0 };
         DATA.categories.forEach((cat) => { catCounts[cat.id] = 0; });
         DATA.cases.forEach((c) => {
@@ -1040,13 +1162,12 @@
         if (mCatSel) {
           Array.from(mCatSel.options).forEach((opt) => {
             const cid = opt.value;
-            const lbl = cid === "ALL" ? "全部领域" : (CAT_SHORT_LABELS[cid] || cid);
+            const lbl = cid === "ALL" ? (zh ? "全部领域" : "All Domains") : getCatShort(cid);
             opt.textContent = `${lbl} (${catCounts[cid] || 0})`;
           });
           mCatSel.value = state.category;
         }
 
-        // Faceted toggle counts & aria-pressed states
         let featCnt = 0, playCnt = 0, repoCnt = 0, promptCnt = 0;
         DATA.cases.forEach((c) => {
           if (matchesCase(c, qObj, { skipFeatured: true }) && c.featured) featCnt++;
@@ -1088,18 +1209,18 @@
           kbdEl.classList.toggle("visible", !hasText);
         }
 
-        const summaryTxt = `${filtered.length} 件作品`;
+        const summaryTxt = zh
+          ? `${filtered.length} 件作品`
+          : `${filtered.length} ${filtered.length === 1 ? "work" : "works"}`;
         document.getElementById("resultSummary").textContent = summaryTxt;
         document.getElementById("mobileResultSummary").textContent = summaryTxt;
       }
 
       function buildResponsiveImgAttrs(previewSrc) {
-        // 1. Local WebP thumbs with 480w / 800w pair
         if (/^assets\/thumbs\/.+-800\.webp$/.test(previewSrc)) {
           const w480 = previewSrc.replace(/-800\.webp$/, "-480.webp");
           return `src="${esc(previewSrc)}" srcset="${esc(w480)} 480w, ${esc(previewSrc)} 800w" sizes="(max-width: 768px) 92vw, (max-width: 1240px) 31vw, 330px"`;
         }
-        // 2. X/Twitter pbs.twimg.com/media/*.jpg supports native small (680w) & medium (1200w) variants
         if (/^https:\/\/pbs\.twimg\.com\/media\/[A-Za-z0-9_-]+\.(?:jpg|png)$/i.test(previewSrc)) {
           return `src="${esc(previewSrc)}?name=small" srcset="${esc(previewSrc)}?name=small 480w, ${esc(previewSrc)}?name=medium 800w" sizes="(max-width: 768px) 92vw, (max-width: 1240px) 31vw, 330px"`;
         }
@@ -1107,6 +1228,7 @@
       }
 
       function renderCardHtml(c) {
+        const zh = isZh();
         const badges = c.models.map((m) =>
           `<span class="m-chip m-${esc(m)}"><span class="m-dot dot-${esc(m)}" aria-hidden="true"></span>${esc(m)}</span>`
         ).join("");
@@ -1124,8 +1246,8 @@
         let hoverHintHtml = "";
         if (canHover && videoUrl) {
           const hintLbl = isVidFailed
-            ? (playableOk ? "🎮 点此查看详情或试玩" : "↗ 预览受限 · 查看原帖")
-            : "▶ 预览";
+            ? failedHoverHintLabel(playableOk)
+            : (zh ? "▶ 预览" : "▶ Preview");
           hoverHintHtml = `<span class="hover-hint">${esc(hintLbl)}</span>`;
         }
 
@@ -1133,7 +1255,9 @@
           `<button type="button" class="tech-tag" data-tech="${esc(t)}">${esc(t)}</button>`
         ).join("");
         const authorClean = String(c.author || "").replace(/^@+/, "");
-        const credNote = c.credited_creator ? ` <span style="font-size:11px;color:#94a3b8;">(原作: ${esc(c.credited_creator)})</span>` : "";
+        const credNote = c.credited_creator
+          ? ` <span style="font-size:11px;color:#94a3b8;">(${zh ? "原作" : "Creator"}: ${esc(c.credited_creator)})</span>`
+          : "";
         const authorHref = isGitHubSourceUrl(c.url)
           ? `https://github.com/${esc(encodeURIComponent(authorClean))}`
           : `https://x.com/${esc(encodeURIComponent(authorClean))}`;
@@ -1146,25 +1270,33 @@
         let demoBtnHtml = "";
         if (demoUrl) {
           if (demoKind === "benchmark") {
-            demoBtnHtml = `<a class="btn" href="${esc(demoUrl)}" target="_blank" rel="noopener">📊 榜单 ↗</a>`;
+            demoBtnHtml = `<a class="btn" href="${esc(demoUrl)}" target="_blank" rel="noopener">${zh ? "📊 榜单 ↗" : "📊 Leaderboard ↗"}</a>`;
           } else if (demoKind === "hub") {
-            demoBtnHtml = `<a class="btn" href="${esc(demoUrl)}" target="_blank" rel="noopener">🗂️ 主页 ↗</a>`;
+            demoBtnHtml = `<a class="btn" href="${esc(demoUrl)}" target="_blank" rel="noopener">${zh ? "🗂️ 主页 ↗" : "🗂️ Demo Hub ↗"}</a>`;
           } else {
-            demoBtnHtml = `<a class="btn btn-play" href="${esc(demoUrl)}" target="_blank" rel="noopener">🎮 立即试玩 ↗</a>`;
+            demoBtnHtml = `<a class="btn btn-play" href="${esc(demoUrl)}" target="_blank" rel="noopener">${zh ? "🎮 立即试玩 ↗" : "🎮 Play Live ↗"}</a>`;
           }
         }
         const hasDirectRepoBtn = Boolean(repoUrl && c.repo_url !== c.url);
-        const repoBtnLbl = repoKind === "shared_tool" ? "🛠️ 技能库" : "&lt;/&gt; 源码";
-        const postLinkLbl = isGitHubSourceUrl(c.url) ? "仓库 ↗" : "原帖 ↗";
+        const repoBtnLbl = repoKind === "shared_tool"
+          ? (zh ? "🛠️ 技能库" : "🛠️ Skill Repo")
+          : (zh ? "&lt;/&gt; 源码" : "&lt;/&gt; Code");
+        const postLinkLbl = isGitHubSourceUrl(c.url)
+          ? (zh ? "仓库 ↗" : "Repo ↗")
+          : (zh ? "原帖 ↗" : "Post ↗");
 
         const mediaInnerHtml = useGenCover
           ? buildGeneratedCoverHtml(c)
           : `<img ${buildResponsiveImgAttrs(rawPreview)} width="640" height="360" alt="${esc(c.title)}" loading="lazy" decoding="async">`;
 
-        const detailBtnLabel = demoBtnHtml ? "作品详情" : (videoUrl ? "▷ 观看预览" : "作品详情");
+        const detailBtnLabel = zh
+          ? (demoBtnHtml ? "作品详情" : (videoUrl ? "▷ 观看预览" : "作品详情"))
+          : (demoBtnHtml ? "Details" : (videoUrl ? "▷ Preview" : "Details"));
+        const shortDetailLbl = zh ? "详情" : "Details";
+        const mediaAria = zh ? `查看 ${c.title} 详情` : `View details for ${c.title}`;
 
         return `<article class="card" data-id="${esc(c.id)}">
-          <button type="button" class="card-media${isVidFailed ? " preview-unavailable" : ""}" data-video="${esc(videoUrl)}" data-id="${esc(c.id)}" data-playable="${playableOk ? "1" : "0"}" aria-label="查看 ${esc(c.title)} 详情">
+          <button type="button" class="card-media${isVidFailed ? " preview-unavailable" : ""}" data-video="${esc(videoUrl)}" data-id="${esc(c.id)}" data-playable="${playableOk ? "1" : "0"}" aria-label="${esc(mediaAria)}">
             ${mediaInnerHtml}
             <div class="media-badges">
               <div class="model-group">${badges}</div>
@@ -1174,14 +1306,14 @@
           <div class="card-body">
             <h3 class="card-title"><a href="${esc(primaryHref)}" target="_blank" rel="noopener" title="${esc(c.title)}">${esc(c.title)}</a></h3>
             <div class="card-sub">${authorHtml}${techChips ? ` · ${techChips}` : ""}</div>
-            <p class="card-desc">${esc(c.description)}</p>
+            <p class="card-desc">${esc(getCaseDesc(c))}</p>
             <div class="card-actions">
               <div class="card-actions-left">
                 ${demoBtnHtml}
                 ${c.prompt_id ? `<button type="button" class="btn btn-prompt btn-open-prompt" data-id="${esc(c.id)}">📄 Prompt</button>` : `<button type="button" class="btn btn-detail" data-id="${esc(c.id)}">${detailBtnLabel}</button>`}
-                ${c.prompt_id && !demoBtnHtml ? `<button type="button" class="btn btn-detail" data-id="${esc(c.id)}">详情</button>` : ""}
+                ${c.prompt_id && !demoBtnHtml ? `<button type="button" class="btn btn-detail" data-id="${esc(c.id)}">${shortDetailLbl}</button>` : ""}
                 ${hasDirectRepoBtn ? `<a class="btn" href="${esc(repoUrl)}" target="_blank" rel="noopener">${repoBtnLbl}</a>` : ""}
-                ${hasTeaser ? `<button type="button" class="btn btn-skill btn-detail" data-id="${esc(c.id)}">✨ 配方</button>` : ""}
+                ${hasTeaser ? `<button type="button" class="btn btn-skill btn-detail" data-id="${esc(c.id)}">${zh ? "✨ 配方" : "✨ Playbook"}</button>` : ""}
               </div>
               <a class="ext-link" href="${esc(postUrl)}" target="_blank" rel="noopener">${postLinkLbl}</a>
             </div>
@@ -1190,42 +1322,92 @@
       }
 
       function buildEmptyStateHtml() {
+        const zh = isZh();
         const qObj = tokenizeQuery(state.query);
         const qTrim = state.query.trim();
         const relaxCandidates = [];
+        const wUnit = (n) => zh ? `${n} 件作品` : `${n} ${n === 1 ? "work" : "works"}`;
 
         if (state.onlyPrompt) {
           const cnt = DATA.cases.filter((c) => matchesCase(c, qObj, { skipPrompt: true })).length;
-          if (cnt > 0) relaxCandidates.push({ key: "onlyPrompt", count: cnt, note: qTrim ? `「${qTrim}」已收录，暂无公开 Prompt。` : "当前组合下暂无带公开 Prompt 的作品。", btn: `取消 Prompt 筛选，查看 ${cnt} 件作品 →` });
+          if (cnt > 0) {
+            relaxCandidates.push({
+              key: "onlyPrompt",
+              count: cnt,
+              note: zh
+                ? (qTrim ? `「${qTrim}」已收录，暂无公开 Prompt。` : "当前组合下暂无带公开 Prompt 的作品。")
+                : (qTrim ? `"${qTrim}" is in the gallery without a public prompt.` : "No works in this filter combination have a public prompt."),
+              btn: zh ? `取消 Prompt 筛选，查看 ${wUnit(cnt)} →` : `Remove Prompt filter — view ${wUnit(cnt)} →`
+            });
+          }
         }
         if (state.onlyPlayable) {
           const cnt = DATA.cases.filter((c) => matchesCase(c, qObj, { skipPlayable: true })).length;
-          if (cnt > 0) relaxCandidates.push({ key: "onlyPlayable", count: cnt, note: qTrim ? `「${qTrim}」已收录，暂未附在线试玩地址。` : "当前组合下暂无在线可试玩作品。", btn: `取消「可试玩」筛选，查看 ${cnt} 件作品 →` });
+          if (cnt > 0) {
+            relaxCandidates.push({
+              key: "onlyPlayable",
+              count: cnt,
+              note: zh
+                ? (qTrim ? `「${qTrim}」已收录，暂未附在线试玩地址。` : "当前组合下暂无在线可试玩作品。")
+                : (qTrim ? `"${qTrim}" is indexed without a direct playable link.` : "No live playable demos match this filter combination."),
+              btn: zh ? `取消「可试玩」筛选，查看 ${wUnit(cnt)} →` : `Remove Playable filter — view ${wUnit(cnt)} →`
+            });
+          }
         }
         if (state.onlyRepo) {
           const cnt = DATA.cases.filter((c) => matchesCase(c, qObj, { skipRepo: true })).length;
-          if (cnt > 0) relaxCandidates.push({ key: "onlyRepo", count: cnt, note: qTrim ? `「${qTrim}」已收录，暂未附独立开源仓库。` : "当前组合下暂无独立源码仓库作品。", btn: `取消「源码」筛选，查看 ${cnt} 件作品 →` });
+          if (cnt > 0) {
+            relaxCandidates.push({
+              key: "onlyRepo",
+              count: cnt,
+              note: zh
+                ? (qTrim ? `「${qTrim}」已收录，暂未附独立开源仓库。` : "当前组合下暂无独立源码仓库作品。")
+                : (qTrim ? `"${qTrim}" is indexed without a standalone source repo.` : "No standalone open-source repositories match this combination."),
+              btn: zh ? `取消「源码」筛选，查看 ${wUnit(cnt)} →` : `Remove Code filter — view ${wUnit(cnt)} →`
+            });
+          }
         }
         if (state.onlyFeatured) {
           const cnt = DATA.cases.filter((c) => matchesCase(c, qObj, { skipFeatured: true })).length;
-          if (cnt > 0) relaxCandidates.push({ key: "onlyFeatured", count: cnt, note: "匹配的案例位于完整扩展归档中（非首页精选）。", btn: `取消「精选」限制，查看 ${cnt} 件作品 →` });
+          if (cnt > 0) {
+            relaxCandidates.push({
+              key: "onlyFeatured",
+              count: cnt,
+              note: zh ? "匹配的案例位于完整扩展归档中（非首页精选）。" : "Matching works exist in the full archive outside Featured picks.",
+              btn: zh ? `取消「精选」限制，查看 ${wUnit(cnt)} →` : `Remove Featured filter — view ${wUnit(cnt)} →`
+            });
+          }
         }
         if (state.category !== "ALL") {
           const cnt = DATA.cases.filter((c) => matchesCase(c, qObj, { skipCategory: true })).length;
           if (cnt > 0) {
-            const catLbl = CAT_SHORT_LABELS[state.category] || state.category;
-            relaxCandidates.push({ key: "category", count: cnt, note: `当前限定在「${catLbl}」领域，其他领域有匹配结果。`, btn: `切换到全部领域，查看 ${cnt} 件作品 →` });
+            const catLbl = getCatShort(state.category);
+            relaxCandidates.push({
+              key: "category",
+              count: cnt,
+              note: zh ? `当前限定在「${catLbl}」领域，其他领域有匹配结果。` : `Currently filtered to "${catLbl}"; matching works exist in other categories.`,
+              btn: zh ? `切换到全部领域，查看 ${wUnit(cnt)} →` : `Switch to All Categories — view ${wUnit(cnt)} →`
+            });
           }
         }
         if (state.model !== "ALL") {
           const cnt = DATA.cases.filter((c) => matchesCase(c, qObj, { skipModel: true })).length;
-          if (cnt > 0) relaxCandidates.push({ key: "model", count: cnt, note: `当前限定在 Gemini 4 ${state.model}，其他模型有匹配结果。`, btn: `切换到全部模型，查看 ${cnt} 件作品 →` });
+          if (cnt > 0) {
+            relaxCandidates.push({
+              key: "model",
+              count: cnt,
+              note: zh ? `当前限定在 Gemini 4 ${state.model}，其他模型有匹配结果。` : `Currently filtered to Gemini 4 ${state.model}; matches exist on other models.`,
+              btn: zh ? `切换到全部模型，查看 ${wUnit(cnt)} →` : `Switch to All Models — view ${wUnit(cnt)} →`
+            });
+          }
         }
 
         const primary = relaxCandidates[0];
         const descText = primary
           ? primary.note
-          : (qTrim ? `未找到同时包含「${qTrim}」且符合当前筛选条件的作品。` : "当前多个筛选条件交集为空，请尝试放宽部分筛选。");
+          : (zh
+              ? (qTrim ? `未找到同时包含「${qTrim}」且符合当前筛选条件的作品。` : "当前多个筛选条件交集为空，请尝试放宽部分筛选。")
+              : (qTrim ? `No works match "${qTrim}" with the current active filters.` : "No works match all active filters simultaneously."));
 
         const rescueBtns = relaxCandidates.slice(0, 2).map((rc) =>
           `<button type="button" class="btn-rescue" data-relax="${esc(rc.key)}">${esc(rc.btn)}</button>`
@@ -1233,16 +1415,17 @@
 
         return `<div class="empty-state">
           <div class="empty-icon" aria-hidden="true">🔍</div>
-          <div class="empty-title">没有符合条件的作品</div>
+          <div class="empty-title">${zh ? "没有符合条件的作品" : "No matching works"}</div>
           <p class="empty-desc">${esc(descText)}</p>
           <div class="rescue-actions">
             ${rescueBtns}
-            <button type="button" class="btn" data-relax="ALL">重置全部筛选</button>
+            <button type="button" class="btn" data-relax="ALL">${zh ? "重置全部筛选" : "Reset all filters"}</button>
           </div>
         </div>`;
       }
 
       function renderGrid(filtered, appendFrom) {
+        const zh = isZh();
         const grid = document.getElementById("cardGrid");
         const loadWrap = document.getElementById("loadMoreWrap");
 
@@ -1263,17 +1446,20 @@
         }
 
         if (filtered.length > state.visibleCount) {
+          const rem = filtered.length - state.visibleCount;
           loadWrap.style.display = "block";
-          document.getElementById("btnLoadMore").textContent =
-            `加载更多（剩余 ${filtered.length - state.visibleCount} 件作品）`;
+          document.getElementById("btnLoadMore").textContent = zh
+            ? `加载更多（剩余 ${rem} 件作品）`
+            : `Load more (${rem} remaining)`;
         } else {
           loadWrap.style.display = "none";
         }
       }
 
       function copyTextWithFallback(text, btn, idleLabel, okLabel) {
-        const restoreLbl = idleLabel || "📋 一键复制完整 Prompt";
-        const successLbl = okLabel || "✅ 已复制到剪贴板！";
+        const zh = isZh();
+        const restoreLbl = idleLabel;
+        const successLbl = okLabel;
         const showOk = () => {
           btn.textContent = successLbl;
           setTimeout(() => { btn.textContent = restoreLbl; }, 1800);
@@ -1291,7 +1477,7 @@
             document.body.removeChild(ta);
             if (ok) { showOk(); return; }
           } catch (err) { /* ignore */ }
-          btn.textContent = "⚠️ 请手动复制";
+          btn.textContent = zh ? "⚠️ 请手动复制" : "⚠️ Copy manually";
           setTimeout(() => { btn.textContent = restoreLbl; }, 2200);
         };
         if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
@@ -1301,31 +1487,41 @@
         }
       }
 
-      // Deep-link URL ?case=<id> synchronization & browser back/forward history management
+      // Deep-link URL ?case=<id> & ?lang=zh synchronization + browser back/forward history management
       let activeModalCaseId = null;
+      let activeModalMode = "preview";
       let suppressUrlClearOnClose = false;
 
       function buildCaseShareUrl(caseId) {
         try {
           const u = new URL(window.location.href);
+          if (state.lang === "zh") u.searchParams.set("lang", "zh");
+          else u.searchParams.delete("lang");
           if (caseId) u.searchParams.set("case", caseId);
           else u.searchParams.delete("case");
           return u.toString();
         } catch (e) {
-          return caseId ? `?case=${encodeURIComponent(caseId)}` : window.location.pathname;
+          const params = [];
+          if (state.lang === "zh") params.push("lang=zh");
+          if (caseId) params.push(`case=${encodeURIComponent(caseId)}`);
+          return params.length ? `?${params.join("&")}` : window.location.pathname;
         }
       }
 
-      function syncUrlCaseParam(caseId, replace) {
+      function syncUrlParams(caseId, replace) {
         try {
           const u = new URL(window.location.href);
-          const cur = u.searchParams.get("case");
-          if ((caseId || null) === (cur || null)) return;
+          const wantLang = state.lang === "zh" ? "zh" : null;
+          const curLang = u.searchParams.get("lang");
+          const curCase = u.searchParams.get("case");
+          if ((caseId || null) === (curCase || null) && (wantLang || null) === (curLang || null)) return;
+          if (wantLang) u.searchParams.set("lang", wantLang);
+          else u.searchParams.delete("lang");
           if (caseId) u.searchParams.set("case", caseId);
           else u.searchParams.delete("case");
           const nextHref = u.pathname + u.search + u.hash;
-          if (replace) history.replaceState({ caseId: caseId || null }, "", nextHref);
-          else history.pushState({ caseId: caseId || null }, "", nextHref);
+          if (replace) history.replaceState({ caseId: caseId || null, lang: state.lang }, "", nextHref);
+          else history.pushState({ caseId: caseId || null, lang: state.lang }, "", nextHref);
         } catch (e) { /* file:// environments with strict origin policies ignore pushState errors */ }
       }
 
@@ -1371,7 +1567,7 @@
           savedBodyOverflow = null;
         }
         if (!suppressUrlClearOnClose) {
-          syncUrlCaseParam(null, false);
+          syncUrlParams(null, false);
         }
         suppressUrlClearOnClose = false;
         const opener = lastOpenerEl;
@@ -1394,7 +1590,10 @@
           const fallbackVisual = (!previewUrl || previewUrl === "assets/banner.svg")
             ? `<div style="width:100%;max-width:560px;aspect-ratio:16/9;">${buildGeneratedCoverHtml(c)}</div>`
             : `<img src="${esc(previewUrl)}" alt="${esc(c.title)}">`;
-          wrap.innerHTML = `${fallbackVisual}<div class="video-err-note">⚠️ 外部实机视频源在当前网络受限（如防盗链 403），已保留预览画面；请点击下方按钮访问原帖或直接试玩。</div>`;
+          const errMsg = isZh()
+            ? "⚠️ 外部实机视频源在当前网络受限（如防盗链 403），已保留预览画面；请点击下方按钮访问原帖或直接试玩。"
+            : "⚠️ External video stream is restricted on this network (e.g. HTTP 403 hotlink protection). Use the buttons below to play live or open the original post.";
+          wrap.innerHTML = `${fallbackVisual}<div class="video-err-note">${esc(errMsg)}</div>`;
         }, { once: true });
       }
 
@@ -1405,7 +1604,6 @@
         const c = caseMap.get(caseId);
         if (!c) return;
 
-        // If this case has a public prompt and data/prompts.js hasn't loaded yet, fetch it first!
         if (c.prompt_id && !promptMap.has(c.prompt_id) && !options._promptsChecked) {
           ensurePromptsLoaded(() => {
             openModal(caseId, openerEl, Object.assign({}, options, { _promptsChecked: true }));
@@ -1413,6 +1611,7 @@
           return;
         }
 
+        const zh = isZh();
         stopHoverVideo();
         const wasAlreadyOpen = isModalOpen();
         if (savedBodyOverflow === null) {
@@ -1423,8 +1622,9 @@
         }
         modalGeneration += 1;
         activeModalCaseId = c.id;
+        activeModalMode = mode;
         if (!fromHistory) {
-          syncUrlCaseParam(c.id, wasAlreadyOpen);
+          syncUrlParams(c.id, wasAlreadyOpen);
         }
         pauseAndClearModalBody();
 
@@ -1443,18 +1643,22 @@
         const authorClean = String(c.author || "creator").replace(/^@+/, "");
         const isGhPost = isGitHubSourceUrl(c.url);
         const postBtnLabel = isGhPost
-          ? `📦 查看项目仓库 (@${esc(authorClean)})`
+          ? (zh ? `📦 查看项目仓库 (@${esc(authorClean)})` : `📦 View Project Repository (@${esc(authorClean)})`)
           : (c.credited_creator
-              ? `↗ 访问发帖人 X 原帖 (@${esc(authorClean)} · 原作: ${esc(c.credited_creator)})`
-              : `↗ 访问作者 X 原帖 (@${esc(authorClean)})`);
+              ? (zh
+                  ? `↗ 访问发帖人 X 原帖 (@${esc(authorClean)} · 原作: ${esc(c.credited_creator)})`
+                  : `↗ Open X Post (@${esc(authorClean)} · Creator: ${esc(c.credited_creator)})`)
+              : (zh
+                  ? `↗ 访问作者 X 原帖 (@${esc(authorClean)})`
+                  : `↗ Open Creator's X Post (@${esc(authorClean)})`));
 
         const promptFirst = Boolean(mode === "prompt" && (pInfo || c.prompt_id));
 
         let mediaHtml = "";
         if (promptFirst && videoUrl) {
           mediaHtml = `<div class="deferred-video-box" id="deferredVideoWrap">
-            <span style="font-size:12.5px;color:var(--text-muted);">🎬 已为你优先置顶完整 Prompt 正文（未自动加载视频以节省流量）</span>
-            <button type="button" class="btn" id="btnExpandVideo">▶ 展开加载实机演示视频</button>
+            <span style="font-size:12.5px;color:var(--text-muted);">${zh ? "🎬 已为你优先置顶完整 Prompt 正文（未自动加载视频以节省流量）" : "🎬 Verbatim prompt pinned at top (video deferred to save bandwidth)"}</span>
+            <button type="button" class="btn" id="btnExpandVideo">${zh ? "▶ 展开加载实机演示视频" : "▶ Load demo video"}</button>
           </div>`;
         } else if (videoUrl) {
           const posterAttr = previewUrl !== "assets/banner.svg" ? ` poster="${esc(previewUrl)}"` : "";
@@ -1466,53 +1670,63 @@
         let demoModalBtn = "";
         if (demoUrl) {
           if (demoKind === "benchmark") {
-            demoModalBtn = `<a class="btn" href="${esc(demoUrl)}" target="_blank" rel="noopener">📊 查看评测排行榜 ↗</a>`;
+            demoModalBtn = `<a class="btn" href="${esc(demoUrl)}" target="_blank" rel="noopener">${zh ? "📊 查看评测排行榜 ↗" : "📊 View Benchmark Leaderboard ↗"}</a>`;
           } else if (demoKind === "hub") {
-            demoModalBtn = `<a class="btn" href="${esc(demoUrl)}" target="_blank" rel="noopener">🗂️ 打开作者测试集主页 ↗</a>`;
+            demoModalBtn = `<a class="btn" href="${esc(demoUrl)}" target="_blank" rel="noopener">${zh ? "🗂️ 打开作者测试集主页 ↗" : "🗂️ Open Creator's Demo Hub ↗"}</a>`;
           } else {
-            demoModalBtn = `<a class="btn btn-play" href="${esc(demoUrl)}" target="_blank" rel="noopener">🎮 在新标签页启动在线试玩 ↗</a>`;
+            demoModalBtn = `<a class="btn btn-play" href="${esc(demoUrl)}" target="_blank" rel="noopener">${zh ? "🎮 在新标签页启动在线试玩 ↗" : "🎮 Launch Live Playable Demo ↗"}</a>`;
           }
         }
-        const repoModalLbl = repoKind === "shared_tool" ? "🛠️ 查看共用技能仓库" : "&lt;/&gt; 查看开源源码仓库";
+        const repoModalLbl = repoKind === "shared_tool"
+          ? (zh ? "🛠️ 查看共用技能仓库" : "🛠️ View Shared Skill Repo")
+          : (zh ? "&lt;/&gt; 查看开源源码仓库" : "&lt;/&gt; View Source Repository");
+
+        const copyPromptIdleLbl = zh ? "📋 一键复制完整 Prompt" : "📋 Copy Full Prompt";
+        const copyPromptOkLbl = zh ? "✅ 已复制完整 Prompt！" : "✅ Full prompt copied!";
+        const copyShareIdleLbl = zh ? "🔗 复制作品链接" : "🔗 Copy Share Link";
+        const copyShareOkLbl = zh ? "✅ 作品直链已复制！" : "✅ Share link copied!";
 
         let promptHtml = "";
         if (pInfo) {
-          const kindBadge = (pInfo.entry_kind && pInfo.entry_kind !== "作品生成提示词" && pInfo.entry_kind !== "生成指令")
+          const kindBadge = (zh && pInfo.entry_kind && pInfo.entry_kind !== "作品生成提示词" && pInfo.entry_kind !== "生成指令")
             ? `<div style="font-size:12px;color:#93c5fd;margin-bottom:6px;">🏷️ 条目类型：${esc(pInfo.entry_kind)}</div>`
             : "";
-          const evLine = pInfo.evidence
+          const evLine = (zh && pInfo.evidence)
             ? `<div style="font-size:11.5px;color:#94a3b8;margin-bottom:8px;">📌 来源存证：${esc(pInfo.evidence)}</div>`
             : "";
+          const tipText = zh ? pInfo.tip : (c.description_en || pInfo.tip);
+          const tipPrefix = zh ? "💡 复用看点：" : "💡 Highlights: ";
           promptHtml = `
           <div class="prompt-box">
             <div class="prompt-hdr">
-              <strong>📄 公开原版 Prompt（免费）：${esc(pInfo.title)}</strong>
-              <button type="button" class="btn btn-prompt" id="btnCopyPrompt">📋 一键复制完整 Prompt</button>
+              <strong>${zh ? "📄 公开原版 Prompt（免费）：" : "📄 Verbatim Creator Prompt (Free): "}${esc(pInfo.title)}</strong>
+              <button type="button" class="btn btn-prompt" id="btnCopyPrompt">${copyPromptIdleLbl}</button>
             </div>
             ${kindBadge}
-            ${pInfo.tip ? `<p class="prompt-tip">💡 复用看点：${esc(pInfo.tip)}</p>` : ""}
+            ${tipText ? `<p class="prompt-tip">${tipPrefix}${esc(tipText)}</p>` : ""}
             ${evLine}
             <pre class="prompt-pre" id="promptRawText">${esc(pInfo.prompt)}</pre>
           </div>`;
         } else if (c.prompt_id) {
           promptHtml = `<div class="prompt-box">
-            <p style="font-size:13px;color:#ddd6fe;">📄 该作品包含公开原版 Prompt，请前往 <a href="prompts/community-prompts.md#${esc(c.prompt_id)}" style="color:#93c5fd;text-decoration:underline;">社区公开 Prompt 原文库</a> 查看。</p>
+            <p style="font-size:13px;color:#ddd6fe;">${zh ? "📄 该作品包含公开原版 Prompt，请前往" : "📄 Public creator prompt available in"} <a href="prompts/community-prompts.md#${esc(c.prompt_id)}" style="color:#93c5fd;text-decoration:underline;">${zh ? "社区公开 Prompt 原文库" : "Verbatim Community Prompts"}</a>.</p>
           </div>`;
         } else if (tInfo) {
           const priceLabel = activeSkillPrices.join(" / ");
+          const teaserHref = `prompts.html?w=${encodeURIComponent(c.id)}&ref=explorer${zh ? "&lang=zh" : ""}`;
           promptHtml = `
           <div class="teaser-fade-box">
             <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
-              <strong style="color:#fbcfe8;font-size:13.5px;">✨ Masterpiece Skill 逆向复刻工程配方预览（推荐：${esc(tInfo.recommended_model)}）</strong>
-              <span style="font-size:12px;color:#93c5fd;">解锁核心：${esc(tInfo.unlock_highlights)}</span>
+              <strong style="color:#fbcfe8;font-size:13.5px;">${zh ? `✨ Masterpiece Skill 逆向复刻工程配方预览（推荐：${esc(tInfo.recommended_model)}）` : `✨ Masterpiece Skill Engineering Playbook Preview (Model: ${esc(tInfo.recommended_model)})`}</strong>
+              <span style="font-size:12px;color:#93c5fd;">${zh ? "解锁核心：" : "Modules: "}${esc(tInfo.unlock_highlights)}</span>
             </div>
             <div class="teaser-snippet-wrap">
               <pre class="prompt-pre" style="max-height:none;overflow:hidden;padding-bottom:32px;">${esc(tInfo.preview_snippet)}</pre>
               <div class="teaser-snippet-fade"></div>
             </div>
             <div class="teaser-fade-mask">
-              <span style="font-size:12px;color:#fde68a;font-weight:700;">🔒 完整工程指令还剩约 ${esc(tInfo.remaining_words)} 字（含完整模块拆解、核心算法参数与验收标准）</span>
-              <a class="btn btn-skill" href="prompts.html?w=${encodeURIComponent(c.id)}&ref=explorer">⚡ 解锁全套 Masterpiece Skill (${esc(priceLabel)}) →</a>
+              <span style="font-size:12px;color:#fde68a;font-weight:700;">${zh ? `🔒 完整工程指令还剩约 ${esc(tInfo.remaining_words)} 字` : `🔒 ~${esc(tInfo.remaining_words)} more words in full playbook`}</span>
+              <a class="btn btn-skill" href="${esc(teaserHref)}">${zh ? `⚡ 解锁全套 Masterpiece Skill (${esc(priceLabel)}) →` : `⚡ Unlock Masterpiece Skill (${esc(priceLabel)}) →`}</a>
             </div>
           </div>`;
         }
@@ -1522,12 +1736,13 @@
             ${demoModalBtn}
             <a class="btn" href="${esc(safeUrl(c.url, "external_nav") || "#")}" target="_blank" rel="noopener">${postBtnLabel}</a>
             ${repoUrl && c.repo_url !== c.url ? `<a class="btn" href="${esc(repoUrl)}" target="_blank" rel="noopener">${repoModalLbl}</a>` : ""}
-            <button type="button" class="btn" id="btnCopyShareLink">🔗 复制作品链接</button>
+            <button type="button" class="btn" id="btnCopyShareLink">${copyShareIdleLbl}</button>
           </div>`;
 
+        const descHtml = `<p style="font-size:14px;color:#e2e8f0;">${esc(getCaseDesc(c))}</p>`;
         document.getElementById("modalBody").innerHTML = promptFirst
-          ? `${promptHtml}<p style="font-size:14px;color:#e2e8f0;">${esc(c.description)}</p>${actionsBarHtml}${mediaHtml}`
-          : `${mediaHtml}<p style="font-size:14px;color:#e2e8f0;">${esc(c.description)}</p>${actionsBarHtml}${promptHtml}`;
+          ? `${promptHtml}${descHtml}${actionsBarHtml}${mediaHtml}`
+          : `${mediaHtml}${descHtml}${actionsBarHtml}${promptHtml}`;
 
         attachModalVideoErrorFallback(c, previewUrl);
 
@@ -1544,12 +1759,12 @@
 
         const copyBtn = document.getElementById("btnCopyPrompt");
         if (copyBtn && pInfo) {
-          copyBtn.onclick = () => copyTextWithFallback(pInfo.prompt, copyBtn, "📋 一键复制完整 Prompt", "✅ 已复制完整 Prompt！");
+          copyBtn.onclick = () => copyTextWithFallback(pInfo.prompt, copyBtn, copyPromptIdleLbl, copyPromptOkLbl);
         }
 
         const shareBtn = document.getElementById("btnCopyShareLink");
         if (shareBtn) {
-          shareBtn.onclick = () => copyTextWithFallback(buildCaseShareUrl(c.id), shareBtn, "🔗 复制作品链接", "✅ 作品直链已复制！");
+          shareBtn.onclick = () => copyTextWithFallback(buildCaseShareUrl(c.id), shareBtn, copyShareIdleLbl, copyShareOkLbl);
         }
 
         document.body.style.overflow = "hidden";
@@ -1587,10 +1802,20 @@
       });
 
       window.addEventListener("popstate", () => {
-        const curCase = new URLSearchParams(window.location.search).get("case");
+        const qs = new URLSearchParams(window.location.search);
+        const rawL = (qs.get("lang") || "").trim().toLowerCase();
+        const nextLang = (rawL === "zh" || rawL === "zh-cn" || rawL === "cn") ? "zh" : "en";
+        if (nextLang !== state.lang) {
+          state.lang = nextLang;
+          applyStaticLocale();
+          update();
+        }
+        const curCase = qs.get("case");
         if (curCase && /^[a-z0-9-]{1,80}$/.test(curCase) && caseMap.has(curCase)) {
           if (activeModalCaseId !== curCase || !isModalOpen()) {
             openModal(curCase, null, { fromHistory: true });
+          } else if (isModalOpen()) {
+            openModal(curCase, null, { fromHistory: true, mode: activeModalMode });
           }
         } else if (isModalOpen()) {
           closeModal({ fromHistory: true });
@@ -1631,6 +1856,18 @@
         if (catBar) catBar.scrollLeft = 0;
         update({ scrollToTop: true });
       }
+
+      // 1-Click Language Switcher (English <-> Simplified Chinese)
+      document.getElementById("btnLangToggle").addEventListener("click", () => {
+        state.lang = state.lang === "zh" ? "en" : "zh";
+        try { sessionStorage.setItem("ag4_lang", state.lang); } catch (e) { /* ignore */ }
+        syncUrlParams(isModalOpen() ? activeModalCaseId : null, false);
+        applyStaticLocale();
+        update();
+        if (isModalOpen() && activeModalCaseId) {
+          openModal(activeModalCaseId, null, { fromHistory: true, mode: activeModalMode });
+        }
+      });
 
       // Delegated filter bar listeners
       document.getElementById("modelTiles").addEventListener("click", (e) => {
@@ -1733,7 +1970,6 @@
                   mediaEl.classList.add("playing");
                 }
               }).catch((err) => {
-                // Ignore intentional cancellation when mouse moved away; handle real network/403/decode failure
                 if (activeMediaEl !== mediaEl || token !== hoverAttemptToken) return;
                 if (err && err.name === "AbortError") return;
                 markCardPreviewFailed(mediaEl);
@@ -1861,6 +2097,7 @@
         }
       });
 
+      applyStaticLocale();
       update();
 
       // Deep link support (?case=<id>) — direct share & prompts.html redirect

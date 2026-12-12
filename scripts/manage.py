@@ -51,8 +51,8 @@ TEASERS_JS_PATH = ROOT / "data" / "teasers.js"
 PROMPTS_DOC = ROOT / "prompts" / "community-prompts.md"
 SKILL_SRC_DIR = ROOT / "pro-product" / "gemini-masterpiece-skill"
 THREAD_AUDIT_PATH = ROOT / "pro-product" / "x_thread_audit.json"
-README_ZH_PATH = ROOT / "README.md"
-README_EN_PATH = ROOT / "README.en.md"
+README_EN_PATH = ROOT / "README.md"
+README_ZH_PATH = ROOT / "README.zh-CN.md"
 CATALOG_DIR = ROOT / "catalog"
 BUILD_LOCK_PATH = ROOT / "pro-product" / ".build.lock"
 SCAN_LOCK_PATH = ROOT / "pro-product" / ".scan_threads.lock"
@@ -73,20 +73,20 @@ VALID_REPO_KINDS = {"direct", "shared_tool"}
 
 FIXED_BUILD_OUTPUT_RELPATHS = {
     "README.md",
-    "README.en.md",
+    "README.zh-CN.md",
     "catalog/playable-demos.md",
     "catalog/by-model.md",
     "data/cases.js",
     "data/prompts.js",
     "data/teasers.js",
 }
-EXPECTED_TOTAL_BUILD_OUTPUTS = 15  # 2 READMEs + 10 catalog Markdown files + 3 JS bundles
+EXPECTED_TOTAL_BUILD_OUTPUTS = 15  # 2 READMEs (EN default + ZH-CN) + 10 catalog Markdown files + 3 JS bundles
 
 PUBLIC_DOC_ROOT_FILES = {
     "index.html",
     "prompts.html",
     "README.md",
-    "README.en.md",
+    "README.zh-CN.md",
     "CONTRIBUTING.md",
     "LICENSE",
 }
@@ -596,10 +596,12 @@ def render_card_td(c: dict, rel_prefix: str = "", lang: str = "zh", col_width: s
         for m in c["models"]
     )
 
+    is_gh_source = bool(re.match(r"^https?://(?:www\.)?(?:github|gitlab)\.com/", str(c.get("url") or ""), re.I))
     meta_parts = []
     if c.get("author"):
         author_clean = str(c["author"]).lstrip("@")
-        author_url = html.escape(f"https://x.com/{quote(author_clean, safe='')}", quote=True)
+        author_host = "https://github.com" if is_gh_source else "https://x.com"
+        author_url = html.escape(f"{author_host}/{quote(author_clean, safe='')}", quote=True)
         if c.get("credited_creator"):
             cred_esc = html.escape(str(c["credited_creator"]))
             lbl_by = f'<a href="{author_url}">@{html.escape(author_clean)}</a> (原作: {cred_esc})' if lang == "zh" else f'<a href="{author_url}">@{html.escape(author_clean)}</a> (Creator: {cred_esc})'
@@ -614,9 +616,13 @@ def render_card_td(c: dict, rel_prefix: str = "", lang: str = "zh", col_width: s
     if lang == "zh":
         desc_text = html.escape(c["description"].strip())
     else:
-        models_str = " / ".join(f"Gemini 4 {m}" for m in c["models"])
-        tech_str = ", ".join(c.get("tech_stack", []))
-        desc_text = html.escape(f"Built with {models_str}" + (f" ({tech_str})." if tech_str else "."))
+        raw_en = (c.get("description_en") or "").strip()
+        if raw_en:
+            desc_text = html.escape(raw_en)
+        else:
+            models_str = " / ".join(f"Gemini 4 {m}" for m in c["models"])
+            tech_str = ", ".join(c.get("tech_stack", []))
+            desc_text = html.escape(f"Built with {models_str}" + (f" ({tech_str})." if tech_str else "."))
 
     actions = []
     if c.get("demo_url"):
@@ -633,7 +639,10 @@ def render_card_td(c: dict, rel_prefix: str = "", lang: str = "zh", col_width: s
             actions.append(f'<a href="{d_esc}"><b>{lbl}</b></a>')
 
     vid_href = html.escape(str(c["url"]), quote=True)
-    lbl_vid = "▶ 原帖视频" if lang == "zh" else "▶ Video / Post"
+    if is_gh_source:
+        lbl_vid = "📦 项目仓库" if lang == "zh" else "📦 Repository"
+    else:
+        lbl_vid = "▶ 原帖视频" if lang == "zh" else "▶ Video / Post"
     actions.append(f'<a href="{vid_href}">{lbl_vid}</a>')
 
     if c.get("repo_url") and c["repo_url"] != c["url"]:
@@ -704,7 +713,12 @@ def build_visual_readme(data: dict, lang: str = "zh", teasers_data: dict = None)
     prompt_distinct_count = count_distinct_prompt_bodies(prompts_map)
     if teasers_data is None:
         teasers_data = load_teasers()
-    gallery_href = resolve_gallery_href(teasers_data, rel_prefix="")
+    base_gallery_href = resolve_gallery_href(teasers_data, rel_prefix="")
+    gallery_href = (
+        f"{base_gallery_href}{'&' if '?' in base_gallery_href else '?'}lang=zh"
+        if lang == "zh"
+        else base_gallery_href
+    )
     gallery_href_esc = html.escape(gallery_href, quote=True)
 
     model_counts = Counter(c["primary_model"] for c in cases)
@@ -713,15 +727,15 @@ def build_visual_readme(data: dict, lang: str = "zh", teasers_data: dict = None)
     is_zh = lang == "zh"
 
     lang_switch = (
-        "**简体中文** · [English](README.en.md)"
+        "[🇺🇸 English](README.md) · **🇨🇳 简体中文**"
         if is_zh
-        else "[简体中文](README.md) · **English**"
+        else "**🇺🇸 English** · [🇨🇳 简体中文](README.zh-CN.md)"
     )
 
     tagline = (
         "用 Gemini 4（Neon · Carbon · Hydrogen · Argon）创造的可玩游戏、3D 世界、机械爆炸图与着色器画廊"
         if is_zh
-        else "Playable games, 3D worlds, mechanical cutaways, and shaders built with Google Gemini 4"
+        else "Playable games, 3D worlds, mechanical cutaways, and shaders built with Google Gemini 4 (Neon · Carbon · Hydrogen · Argon)"
     )
 
     lines = [
@@ -739,7 +753,7 @@ def build_visual_readme(data: dict, lang: str = "zh", teasers_data: dict = None)
         "[![License: MIT](https://img.shields.io/badge/License-MIT-lightgrey.svg)](LICENSE)",
         "",
         f"{lang_switch} · "
-        f"[🌐 {'打开交互式检索画廊 (index.html)' if is_zh else 'Interactive Web Gallery (index.html)'}]({gallery_href}) · "
+        f"[🌐 {'打开中文交互画廊' if is_zh else 'Interactive Web Gallery'}]({gallery_href}) · "
         f"[🧭 {'模型选型指南' if is_zh else 'Model Guide'}](docs/model-guide.md) · "
         f"[🛠️ {'Prompt 模板手册' if is_zh else 'Prompt Playbook'}](docs/prompt-playbook.md) · "
         f"[📜 {'原版 Prompt 库' if is_zh else 'Verbatim Prompts'}](prompts/community-prompts.md)",
@@ -789,7 +803,7 @@ def build_visual_readme(data: dict, lang: str = "zh", teasers_data: dict = None)
     for m in models:
         mid = m["id"]
         cnt = model_counts[mid]
-        pos = m["positioning"] if is_zh else en_pos[mid]
+        pos = m["positioning"] if is_zh else (m.get("positioning_en") or en_pos[mid])
         link_lbl = f"浏览 {cnt} 个主模型案例 →" if is_zh else f"Browse {cnt} primary works →"
         lines.append(
             f'<td width="25%" valign="top">'
@@ -890,7 +904,7 @@ def build_visual_readme(data: dict, lang: str = "zh", teasers_data: dict = None)
             f'<a id="{cid}"></a>',
             f"## {sec_heading}",
             "",
-            (cat["description"] if is_zh else f"Curated {cat['title_en'].lower()} generated with Gemini 4."),
+            (cat["description"] if is_zh else (cat.get("description_en") or f"Curated {cat['title_en'].lower()} generated with Gemini 4.")),
             "",
             render_card_grid(top_9, cols=3, rel_prefix="", lang=lang, teasers_data=teasers_data),
             "",
@@ -964,15 +978,40 @@ def build_visual_readme(data: dict, lang: str = "zh", teasers_data: dict = None)
             '<a id="guides-ecosystem"></a>',
             "## 📚 Playbooks, Interactive Gallery & Ecosystem",
             "",
-            f"- **[🌐 Interactive Web Gallery (`index.html`)]({gallery_href})** — Zero-dependency single-page explorer (works offline via double-click or on GitHub Pages) with hover video previews, multi-tag filtering, `Ctrl+K / ⌘K` instant search, and 1-click prompt copy.",
-            "- **[🧭 Gemini 4 Model Selection Guide](docs/model-guide.md)** — Benchmarks, speed/cost trade-offs, and task matrix across Neon, Carbon, Hydrogen, and Argon.",
-            "- **[🛠️ Creative Coding Prompt Playbook](docs/prompt-playbook.md)** — 6 core principles and 7 fill-in-the-blank templates for Three.js games, exploded views, GLSL shaders, and deterministic 60fps films.",
-            f"- **[📜 Verbatim Community Prompts ({prompt_ref_count} case refs · {prompt_distinct_count} distinct prompts)](prompts/community-prompts.md)** — Real public prompts shared by creators.",
-            "- **[🌐 Gemini 4 Ecosystem Directory](docs/ecosystem.md)** — Upstream community archives (`ammaarreshi/argon-games`, `cheercheung`, `sandbase-lab`, `Evolink-AI`, `yihui-dev`, `mailes`, `LeaddeOpenLab`), blogs, and arenas.",
+            "<table><tr>",
+            '<td width="50%" valign="top">',
+            "<b>🧭 Core Playbooks &amp; Verbatim Prompts</b><br><br>",
+            f'• <a href="{gallery_href_esc}"><b>🌐 Interactive Web Gallery (index.html)</b></a> — Zero-dependency bilingual explorer (English default + 1-click 简体中文 toggle; works offline via double-click or on GitHub Pages) across all {total_count} works with hover video previews, faceted search, and 1-click prompt copy.<br>',
+            "• <a href=\"docs/model-guide.md\"><b>Gemini 4 Model Selection Guide</b></a> — Benchmarks, speed/cost trade-offs, Dec 15 Argon→Carbon routing, and task decision matrix across Neon, Carbon, Hydrogen, and Argon.<br>",
+            "• <a href=\"docs/prompt-playbook.md\"><b>Creative Coding Prompt Playbook (7 Templates)</b></a> — Proven single-HTML 3D game, mechanical cutaway, pure GLSL, voxel diorama, and deterministic 60fps film blueprints.<br>",
+            f"• <a href=\"prompts/community-prompts.md\"><b>Verbatim Community Prompts ({prompt_ref_count} case refs · {prompt_distinct_count} distinct prompts)</b></a> — Authentic public prompts shared by creators with source provenance.<br>",
+            "• <a href=\"docs/ecosystem.md\"><b>Gemini 4 Ecosystem Directory</b></a> — Community archives, official release posts, and live benchmark arenas.",
+            "</td>",
+            '<td width="50%" valign="top">',
+            "<b>🌐 Related Community Archives &amp; Credits</b><br><br>",
+            "• <a href=\"https://github.com/ammaarreshi/argon-games\">ammaarreshi/argon-games</a> — 6 complete playable Three.js + GLSL 3D games.<br>",
+            "• <a href=\"https://github.com/cheercheung/awesome-gemini-4-neon-use-cases\">cheercheung/awesome-gemini-4-neon-use-cases</a> — Multilingual Neon community use-case archive.<br>",
+            "• <a href=\"https://github.com/sandbase-lab/awesome-gemini-4-carbon\">sandbase-lab/awesome-gemini-4-carbon</a> — Carbon video &amp; public prompt collection.<br>",
+            "• <a href=\"https://github.com/cheercheung/awesome-gemini-4-carbon-guide-and-use-cases\">cheercheung/awesome-gemini-4-carbon-guide-and-use-cases</a> — Carbon mechanical &amp; voxel community guide.<br>",
+            "• <a href=\"https://github.com/Evolink-AI/awesome-gemini-4-hydrogen-use-cases\">Evolink-AI/awesome-gemini-4-hydrogen-use-cases</a> — Hydrogen interactive apps &amp; parallel workflows.<br>",
+            "• <a href=\"https://github.com/sandbase-lab/awesome-gemini4-argon\">sandbase-lab/awesome-gemini4-argon</a> · <a href=\"https://github.com/yihui-dev/awesome-gemini4-argon-videos\">yihui-dev</a> · <a href=\"https://github.com/mailes/awesome-gemini-4-argon\">mailes</a> · <a href=\"https://github.com/LeaddeOpenLab/awesome-gemini4-video-prompts\">LeaddeOpenLab</a>",
+            "</td>",
+            "</tr></table>",
+            "",
+            "### 🛠️ Local CLI & Maintenance (`scripts/manage.py`)",
+            "",
+            "```bash",
+            "python scripts/manage.py serve              # Serve allowlisted public gallery at http://127.0.0.1:8080",
+            "python scripts/manage.py stats              # Print model, media & category dataset breakdown",
+            "python scripts/manage.py search \"shader\"    # Search works locally from terminal (--model / --playable)",
+            "python scripts/manage.py validate           # Validate JSON Schema, catalog bounds, exact case & links",
+            "python scripts/manage.py build              # Atomically rebuild English/Chinese READMEs, catalogs & JS bundles",
+            "python scripts/manage.py build --release    # Run strict pre-release Pages & checkout gate before publishing",
+            "```",
             "",
             "## 🤝 Contributing & License",
             "",
-            "PRs and issues welcome! See [CONTRIBUTING.md](CONTRIBUTING.md). Licensed under the [MIT License](LICENSE); all indexed creations and third-party media belong to their respective creators and rights holders.",
+            "PRs and issues are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) to submit a showcase work, live playable link, or verbatim creator prompt. Index, documentation, and tooling are released under the [MIT License](LICENSE); all indexed creations, preview thumbnails, character designs, and demo videos remain the intellectual property of their respective creators and rights holders.",
         ])
 
     return "\n".join(lines) + "\n"
@@ -1071,7 +1110,7 @@ def build_catalog_files(data: dict, teasers_data: dict = None) -> dict:
         "",
         f"> 共收录 **{len(playable)}** 个提供**作品直达浏览器试玩地址**（共 {len(distinct_demo_urls)} 个独立试玩目的地址）或**独立开源代码仓库**的 Gemini 4 代表作（不含纯评测榜单与共用平台首页）。点击缩略图即可启动试玩或查看源码。",
         "",
-        f"[← 返回主目录 (README.md)](../README.md) · [🌐 打开交互式检索画廊]({cat_gallery_href}) · [🤖 按模型浏览](by-model.md) · [📜 真实 Prompt 原文库](../prompts/community-prompts.md)",
+        f"[← English Home (README.md)](../README.md) · [🇨🇳 中文主页 (README.zh-CN.md)](../README.zh-CN.md) · [🌐 打开交互式检索画廊]({cat_gallery_href}) · [🤖 按模型浏览](by-model.md) · [📜 真实 Prompt 原文库](../prompts/community-prompts.md)",
         "",
         render_card_grid(playable, cols=3, rel_prefix="../", lang="zh", teasers_data=teasers_data),
         "",
@@ -1091,7 +1130,7 @@ def build_catalog_files(data: dict, teasers_data: dict = None) -> dict:
             "",
             f"> {cat['description']} 共收录 **{len(cat_cases)}** 个视觉卡片（精选代表作 {len(feat)} 个，扩展归档 {len(rest)} 个）。",
             "",
-            f"[← 返回主目录 (README.md)](../README.md) · [🌐 打开交互式检索画廊]({cat_gallery_href}) · [🕹️ 在线可玩画廊](playable-demos.md) · [🤖 按模型索引](by-model.md)",
+            f"[← English Home (README.md)](../README.md) · [🇨🇳 中文主页 (README.zh-CN.md)](../README.zh-CN.md) · [🌐 打开交互式检索画廊]({cat_gallery_href}) · [🕹️ 在线可玩画廊](playable-demos.md) · [🤖 按模型索引](by-model.md)",
             "",
             "## 快速跳转",
             "",
@@ -1137,7 +1176,7 @@ def build_catalog_files(data: dict, teasers_data: dict = None) -> dict:
         "",
         f"> 按主生成模型（`Neon` / `Carbon` / `Hydrogen` / `Argon`）分组整理全部 **{len(cases)}** 个案例（跨模型同题对比中的参与模型可通过 [🌐 交互式网页画廊]({cat_gallery_href}) 按参与模型筛选）。",
         "",
-        f"[← 返回主目录 (README.md)](../README.md) · [🌐 打开交互式检索画廊]({cat_gallery_href}) · [🧭 模型选型指南](../docs/model-guide.md) · [🕹️ 在线可玩画廊](playable-demos.md)",
+        f"[← English Home (README.md)](../README.md) · [🇨🇳 中文主页 (README.zh-CN.md)](../README.zh-CN.md) · [🌐 打开交互式检索画廊]({cat_gallery_href}) · [🧭 模型选型指南](../docs/model-guide.md) · [🕹️ 在线可玩画廊](playable-demos.md)",
         "",
     ]
     toc_m = [
@@ -1198,6 +1237,7 @@ def render_js_bundle(data: dict, teasers_data: dict = None) -> str:
     selling_enabled = normalize_checkout_channels(t_cfg)["enabled"]
     slim_teasers = teasers_bundle if selling_enabled else {"config": t_cfg, "teasers": {}}
     media_stats = compute_media_breakdown(data["cases"])
+    compact_cases = [{k: v for k, v in c.items() if v is not None} for c in data["cases"]]
     payload = {
         "version": data["version"],
         "updated_at": data["updated_at"],
@@ -1206,7 +1246,7 @@ def render_js_bundle(data: dict, teasers_data: dict = None) -> str:
         "free_prompt_distinct_count": count_distinct_prompt_bodies(prompts_bundle),
         "categories": data["categories"],
         "models": data["models"],
-        "cases": data["cases"],
+        "cases": compact_cases,
         "skill_teasers": slim_teasers,
     }
     js = "// Auto-generated by scripts/manage.py build — DO NOT EDIT MANUALLY\n"
@@ -1241,6 +1281,7 @@ def render_teasers_js_bundle(data: dict, teasers_data: dict = None) -> str:
                 "credited_creator": c.get("credited_creator"),
                 "category": c["category"],
                 "description": c["description"],
+                "description_en": c.get("description_en", ""),
                 "tech_stack": c.get("tech_stack", []),
                 "demo_url": c.get("demo_url"),
                 "demo_kind": c.get("demo_kind"),
@@ -1595,7 +1636,7 @@ def validate_cases(data: dict) -> list:
                 if not isinstance(cat, dict):
                     errors.append(f"{p}: must be an object")
                     continue
-                for rk in ("id", "title_en", "title_zh", "emoji", "description", "catalog_file"):
+                for rk in ("id", "title_en", "title_zh", "emoji", "description", "description_en", "catalog_file"):
                     if rk not in cat or not isinstance(cat.get(rk), str) or not cat[rk].strip():
                         errors.append(f"{p}.{rk}: must be a non-empty string")
                 cid = cat.get("id")
@@ -1625,7 +1666,7 @@ def validate_cases(data: dict) -> list:
                 if not isinstance(m, dict):
                     errors.append(f"{p}: must be an object")
                     continue
-                for rk in ("id", "name", "released", "positioning"):
+                for rk in ("id", "name", "released", "positioning", "positioning_en"):
                     if rk not in m or not isinstance(m.get(rk), str) or not m[rk].strip():
                         errors.append(f"{p}.{rk}: must be a non-empty string")
                 mid = m.get("id")
@@ -1671,7 +1712,7 @@ def validate_cases(data: dict) -> list:
             errors.append(f"{p}: must be an object")
             continue
 
-        for req_k in ("id", "title", "url", "models", "primary_model", "category", "description", "featured"):
+        for req_k in ("id", "title", "url", "models", "primary_model", "category", "description", "description_en", "featured"):
             if req_k not in c:
                 errors.append(f"{p}.{req_k}: missing required property")
 
@@ -1741,6 +1782,12 @@ def validate_cases(data: dict) -> list:
         desc = c.get("description")
         if not isinstance(desc, str) or len(desc.strip()) < 6:
             errors.append(f"{p}.description ({cid_label}): must be a string of minLength 6, got {desc!r}")
+
+        desc_en = c.get("description_en")
+        if not isinstance(desc_en, str) or len(desc_en.strip()) < 10:
+            errors.append(f"{p}.description_en ({cid_label}): must be a string of minLength 10, got {desc_en!r}")
+        elif re.search(r"[\u4e00-\u9fff]", desc_en):
+            errors.append(f"{p}.description_en ({cid_label}): must not contain untranslated CJK characters")
 
         if "tech_stack" in c and c["tech_stack"] is not None:
             ts = c["tech_stack"]
@@ -2142,7 +2189,7 @@ def gated_build(
         return 1
 
     n_catalog = len(outputs) - 5
-    print(f"Built visual README.md, README.en.md, {n_catalog} visual catalog files, data/cases.js, data/prompts.js, and data/teasers.js.")
+    print(f"Built visual README.md (EN), README.zh-CN.md (ZH), {n_catalog} visual catalog files, data/cases.js, data/prompts.js, and data/teasers.js.")
     return 0
 
 
@@ -2201,7 +2248,7 @@ def cmd_search(args) -> int:
         if args.playable and not (is_playable_demo(c) or is_direct_repo(c)):
             continue
         haystack = " ".join([
-            c["id"], c["title"], c["description"], c.get("author", ""),
+            c["id"], c["title"], c["description"], c.get("description_en", ""), c.get("author", ""),
             " ".join(c.get("tech_stack", []))
         ]).lower()
         if q in haystack:
@@ -2233,6 +2280,15 @@ def cmd_add(args) -> int:
     desc = (args.desc or "").strip()
     if desc and not desc.endswith(("。", "！", ".")):
         desc += "。"
+    raw_desc_en = getattr(args, "desc_en", None)
+    if isinstance(raw_desc_en, str) and raw_desc_en.strip():
+        desc_en = raw_desc_en.strip()
+        if not desc_en.endswith((".", "!")):
+            desc_en += "."
+    else:
+        m_lbl = "/".join(models) if models else "Gemini 4"
+        t_lbl = f" ({', '.join(tech[:3])})" if tech else ""
+        desc_en = f"Interactive {title_clean or 'showcase'} created with Gemini 4 {m_lbl}{t_lbl}."
 
     new_case = {
         "id": cand_id,
@@ -2243,6 +2299,7 @@ def cmd_add(args) -> int:
         "primary_model": primary_m,
         "category": (args.category or "").strip(),
         "description": desc,
+        "description_en": desc_en,
         "tech_stack": tech,
         "demo_url": args.demo.strip() if args.demo else None,
         "repo_url": args.repo.strip() if args.repo else None,
@@ -3394,6 +3451,7 @@ def main() -> int:
     p_add.add_argument("--models", required=True, help="Comma-separated models, e.g. Neon")
     p_add.add_argument("--category", required=True, help="Category ID")
     p_add.add_argument("--desc", required=True, help="Concise Chinese description")
+    p_add.add_argument("--desc-en", default="", help="Concise English description")
     p_add.add_argument("--author", default="", help="Creator handle")
     p_add.add_argument("--tech", default="", help="Comma-separated tech tags")
     p_add.add_argument("--demo", default="", help="Optional live playable demo URL")

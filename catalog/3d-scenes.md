@@ -3,7 +3,7 @@
 
 > 基于 Three.js、WebGL2、WebGPU 与 Blender 构建的自然景观、太空漫游、历史复原与沉浸式数字空间。 共收录 **201** 个视觉卡片（精选代表作 22 个，扩展归档 179 个）。
 
-[← 返回主目录 (README.md)](../README.md) · [🌐 打开交互式检索画廊](https://ecrivaine.github.io/awesome-gemini-4/index.html) · [🕹️ 在线可玩画廊](playable-demos.md) · [🤖 按模型索引](by-model.md)
+[← English Home (README.md)](../README.md) · [🇨🇳 中文主页 (README.zh-CN.md)](../README.zh-CN.md) · [🌐 打开交互式检索画廊](https://ecrivaine.github.io/awesome-gemini-4/index.html) · [🕹️ 在线可玩画廊](playable-demos.md) · [🤖 按模型索引](by-model.md)
 
 ## 快速跳转
 

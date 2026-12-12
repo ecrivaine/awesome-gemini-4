@@ -2,7 +2,7 @@
 
 > 共收录 **174** 个提供**作品直达浏览器试玩地址**（共 153 个独立试玩目的地址）或**独立开源代码仓库**的 Gemini 4 代表作（不含纯评测榜单与共用平台首页）。点击缩略图即可启动试玩或查看源码。
 
-[← 返回主目录 (README.md)](../README.md) · [🌐 打开交互式检索画廊](https://ecrivaine.github.io/awesome-gemini-4/index.html) · [🤖 按模型浏览](by-model.md) · [📜 真实 Prompt 原文库](../prompts/community-prompts.md)
+[← English Home (README.md)](../README.md) · [🇨🇳 中文主页 (README.zh-CN.md)](../README.zh-CN.md) · [🌐 打开交互式检索画廊](https://ecrivaine.github.io/awesome-gemini-4/index.html) · [🤖 按模型浏览](by-model.md) · [📜 真实 Prompt 原文库](../prompts/community-prompts.md)
 
 <table>
 <tr>
@@ -23,9 +23,9 @@
 <td width="33%" valign="top">
 <a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-tennis/"><img src="https://raw.githubusercontent.com/ammaarreshi/argon-games/main/docs/screenshots/argon-tennis.png" width="100%" alt="Argon Tennis"></a><br>
 <img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-tennis/">Argon Tennis</a></b><br>
-<sub><a href="https://x.com/ammaar">@ammaar</a> · <code>Three.js</code> <code>GLSL</code> <code>Web Audio</code></sub><br>
+<sub><a href="https://github.com/ammaar">@ammaar</a> · <code>Three.js</code> <code>GLSL</code> <code>Web Audio</code></sub><br>
 <sub>高速 3D 街机网球游戏，支持上旋/切削/高吊球物理、慢动作强力发球、1v1 联机，并可通过扫码将手机陀螺仪或摄像头手势变成体感球拍。</sub><br>
-<sub><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-tennis/"><b>🕹️ 立即试玩</b></a> · <a href="https://github.com/ammaarreshi/argon-games/tree/main/argon-tennis">▶ 原帖视频</a></sub>
+<sub><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-tennis/"><b>🕹️ 立即试玩</b></a> · <a href="https://github.com/ammaarreshi/argon-games/tree/main/argon-tennis">📦 项目仓库</a></sub>
 </td>
 </tr>
 <tr>
@@ -1327,9 +1327,9 @@
 <td width="33%" valign="top">
 <a href="https://terraearth-seven.vercel.app"><img src="../assets/banner.svg" width="100%" alt="TerraEarth: WebXR Planetary &amp; Universe Flight Game"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://terraearth-seven.vercel.app">TerraEarth: WebXR Planetary &amp; Universe Flight Game</a></b><br>
-<sub><a href="https://x.com/madrinth0">@madrinth0</a> · <code>WebXR</code> <code>Three.js</code></sub><br>
+<sub><a href="https://github.com/madrinth0">@madrinth0</a> · <code>WebXR</code> <code>Three.js</code></sub><br>
 <sub>完全由 Gemini 4 Neon 编写并开源的浏览器 WebXR 跨尺度飞行探索游戏《TerraEarth》，支持在桌面与 VR 头显中从城市街区一路无缝飞向行星轨道与星系宇宙。</sub><br>
-<sub><a href="https://terraearth-seven.vercel.app"><b>🕹️ 立即试玩</b></a> · <a href="https://github.com/madrinth0/TerraEarth">▶ 原帖视频</a></sub>
+<sub><a href="https://terraearth-seven.vercel.app"><b>🕹️ 立即试玩</b></a> · <a href="https://github.com/madrinth0/TerraEarth">📦 项目仓库</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://lionmanlabs.top/ui/shanye/"><img src="../assets/banner.svg" width="100%" alt="Four Chinese website interface designs"></a><br>

@@ -1,6 +1,8 @@
 # 贡献与维护指南 (Contributing & Maintenance Guide)
 
-感谢你对 **Awesome Gemini** 案例库的关注与贡献！本仓库致力于建设最完整、最系统、可持续维护的 **Gemini 4 全系（Neon / Carbon / Hydrogen / Argon）** 创意编程、3D 场景、游戏、Shader 与工程对比参考库。
+[← English Home (README.md)](README.md) · [🇨🇳 中文主页 (README.zh-CN.md)](README.zh-CN.md)
+
+感谢你对 **Awesome Gemini 4** 案例库的关注与贡献！本仓库致力于建设最完整、最系统、可持续维护的 **Gemini 4 全系（Neon / Carbon / Hydrogen / Argon）** 创意编程、3D 场景、游戏、Shader 与工程对比参考库。
 
 ---
 
@@ -15,7 +17,8 @@ awesome-gemini-4/
 │   └── schema.json                # JSON Schema 字段规范说明
 ├── scripts/
 │   └── manage.py                  # 零第三方依赖 Python 维护脚本（校验 / 生成 / 统计 / 检索 / 新增）
-├── README.md                      # 自动生成：主入口精选展示与分类导航
+├── README.md                      # 自动生成：默认英文主入口展示与分类导航
+├── README.zh-CN.md                # 自动生成：简体中文主入口展示与分类导航
 ├── catalog/                       # 自动生成：按分类、按模型、按可玩状态的完整索引库
 ├── prompts/
 │   └── community-prompts.md       # 手工维护：社区公开的真实原版 Prompt 归档

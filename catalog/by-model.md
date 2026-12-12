@@ -3,7 +3,7 @@
 
 > 按主生成模型（`Neon` / `Carbon` / `Hydrogen` / `Argon`）分组整理全部 **973** 个案例（跨模型同题对比中的参与模型可通过 [🌐 交互式网页画廊](https://ecrivaine.github.io/awesome-gemini-4/index.html) 按参与模型筛选）。
 
-[← 返回主目录 (README.md)](../README.md) · [🌐 打开交互式检索画廊](https://ecrivaine.github.io/awesome-gemini-4/index.html) · [🧭 模型选型指南](../docs/model-guide.md) · [🕹️ 在线可玩画廊](playable-demos.md)
+[← English Home (README.md)](../README.md) · [🇨🇳 中文主页 (README.zh-CN.md)](../README.zh-CN.md) · [🌐 打开交互式检索画廊](https://ecrivaine.github.io/awesome-gemini-4/index.html) · [🧭 模型选型指南](../docs/model-guide.md) · [🕹️ 在线可玩画廊](playable-demos.md)
 
 [Gemini 4 Neon (435)](#gemini-4-neon) · [Gemini 4 Carbon (312)](#gemini-4-carbon) · [Gemini 4 Hydrogen (106)](#gemini-4-hydrogen) · [Gemini 4 Argon (120)](#gemini-4-argon)
 
@@ -1106,9 +1106,9 @@
 <td width="33%" valign="top">
 <a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-tennis/"><img src="https://raw.githubusercontent.com/ammaarreshi/argon-games/main/docs/screenshots/argon-tennis.png" width="100%" alt="Argon Tennis"></a><br>
 <img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-tennis/">Argon Tennis</a></b><br>
-<sub><a href="https://x.com/ammaar">@ammaar</a> · <code>Three.js</code> <code>GLSL</code> <code>Web Audio</code></sub><br>
+<sub><a href="https://github.com/ammaar">@ammaar</a> · <code>Three.js</code> <code>GLSL</code> <code>Web Audio</code></sub><br>
 <sub>高速 3D 街机网球游戏，支持上旋/切削/高吊球物理、慢动作强力发球、1v1 联机，并可通过扫码将手机陀螺仪或摄像头手势变成体感球拍。</sub><br>
-<sub><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-tennis/"><b>🕹️ 立即试玩</b></a> · <a href="https://github.com/ammaarreshi/argon-games/tree/main/argon-tennis">▶ 原帖视频</a></sub>
+<sub><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-tennis/"><b>🕹️ 立即试玩</b></a> · <a href="https://github.com/ammaarreshi/argon-games/tree/main/argon-tennis">📦 项目仓库</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/grand-theft-argon/"><img src="https://raw.githubusercontent.com/ammaarreshi/argon-games/main/docs/screenshots/grand-theft-argon.png" width="100%" alt="Grand Theft Argon"></a><br>

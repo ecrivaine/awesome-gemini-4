@@ -2,7 +2,7 @@
 
 > 汇总整理全球社区围绕 **Gemini 4（Neon / Carbon / Hydrogen / Argon）** 建立的专题仓库、官方技术报告、在线实验场与权威评测榜单，方便交叉查阅与持续追踪。
 
-[← 返回主目录 (README.md)](../README.md) · [🧭 模型选型指南](model-guide.md) · [🛠️ Prompt 实战手册](prompt-playbook.md) · [📜 真实 Prompt 原文库](../prompts/community-prompts.md)
+[← English Home (README.md)](../README.md) · [🇨🇳 中文主页 (README.zh-CN.md)](../README.zh-CN.md) · [🧭 模型选型指南](model-guide.md) · [🛠️ Prompt 实战手册](prompt-playbook.md) · [📜 真实 Prompt 原文库](../prompts/community-prompts.md)
 
 ---
 

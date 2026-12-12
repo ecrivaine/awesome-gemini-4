@@ -3,7 +3,7 @@
 
 > Neon / Carbon / Hydrogen / Argon 与 Claude Fable 5.2 / Opus 5.5、GPT-6 系列在同一 Prompt 下的实机对比与权威榜单表现。 共收录 **240** 个视觉卡片（精选代表作 21 个，扩展归档 219 个）。
 
-[← 返回主目录 (README.md)](../README.md) · [🌐 打开交互式检索画廊](https://ecrivaine.github.io/awesome-gemini-4/index.html) · [🕹️ 在线可玩画廊](playable-demos.md) · [🤖 按模型索引](by-model.md)
+[← English Home (README.md)](../README.md) · [🇨🇳 中文主页 (README.zh-CN.md)](../README.zh-CN.md) · [🌐 打开交互式检索画廊](https://ecrivaine.github.io/awesome-gemini-4/index.html) · [🕹️ 在线可玩画廊](playable-demos.md) · [🤖 按模型索引](by-model.md)
 
 ## 快速跳转
 

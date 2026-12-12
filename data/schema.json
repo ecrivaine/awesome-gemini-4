@@ -11,13 +11,14 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["id", "title_en", "title_zh", "emoji", "description", "catalog_file"],
+        "required": ["id", "title_en", "title_zh", "emoji", "description", "description_en", "catalog_file"],
         "properties": {
           "id": { "type": "string" },
           "title_en": { "type": "string" },
           "title_zh": { "type": "string" },
           "emoji": { "type": "string" },
           "description": { "type": "string" },
+          "description_en": { "type": "string" },
           "catalog_file": { "type": "string" }
         }
       }
@@ -26,12 +27,13 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["id", "name", "released", "positioning"],
+        "required": ["id", "name", "released", "positioning", "positioning_en"],
         "properties": {
           "id": { "type": "string", "enum": ["Neon", "Carbon", "Hydrogen", "Argon"] },
           "name": { "type": "string" },
           "released": { "type": "string" },
-          "positioning": { "type": "string" }
+          "positioning": { "type": "string" },
+          "positioning_en": { "type": "string" }
         }
       }
     },
@@ -39,7 +41,7 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["id", "title", "url", "models", "primary_model", "category", "description", "featured"],
+        "required": ["id", "title", "url", "models", "primary_model", "category", "description", "description_en", "featured"],
         "properties": {
           "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
           "title": { "type": "string", "minLength": 2 },
@@ -66,6 +68,7 @@
             ]
           },
           "description": { "type": "string", "minLength": 6 },
+          "description_en": { "type": "string", "minLength": 10 },
           "tech_stack": {
             "type": "array",
             "items": { "type": "string" }
