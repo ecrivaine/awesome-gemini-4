@@ -102,8 +102,9 @@
       padding: 4px 14px; border-radius: 999px;
     }
 
-    /* Buy / Unlock Zone */
+    /* Buy / Unlock Zone (default hidden before JS confirms enabled channels) */
     .buy-zone {
+      display: none;
       margin-top: 20px;
       padding: 20px;
       border-radius: 14px;
@@ -160,8 +161,11 @@
     .f-box p { font-size: 13px; color: var(--muted); }
 
     /* 220-Playbook Interactive Browser */
+    .browser-top {
+      margin-top: 18px;
+    }
     .browser-bar {
-      display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 14px;
+      display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 10px;
     }
     .search-input {
       flex: 1; min-width: min(220px, 100%);
@@ -169,7 +173,13 @@
       padding: 9px 14px; border-radius: 10px; font-size: 13.5px; outline: none;
     }
     .search-input:focus { border-color: var(--neon); }
-    .cat-tabs { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 14px; }
+    .jump-grid-link {
+      font-size: 12.5px; font-weight: 700; color: #fbcfe8;
+      background: rgba(236,72,153,0.14); border: 1px solid rgba(236,72,153,0.4);
+      padding: 8px 13px; border-radius: 10px; white-space: nowrap;
+    }
+    .jump-grid-link:hover { border-color: var(--neon); color: #fff; }
+    .cat-tabs { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 6px; }
     .cat-tab {
       cursor: pointer; font-size: 12px; padding: 5px 11px; border-radius: 999px;
       background: var(--card); border: 1px solid var(--border); color: #cbd5e1;
@@ -195,6 +205,7 @@
       width: 78px; aspect-ratio: 16/9; object-fit: cover; border-radius: 7px;
       flex-shrink: 0; background: #000; border: 1px solid var(--border);
     }
+    img[src="assets/banner.svg"] { object-fit: contain; background: var(--bg); }
     .t-item-title { font-size: 13px; font-weight: 700; color: #fff; line-height: 1.35; margin-bottom: 3px; }
     .t-item-sub { font-size: 11.5px; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 
@@ -233,6 +244,15 @@
   <main class="wrap">
     <div class="query-notice" id="queryNotice" role="status"></div>
 
+    <!-- Top Quick Search & Domain Filter (visible immediately on first screen) -->
+    <div class="browser-top" id="browserTop">
+      <div class="browser-bar">
+        <input type="search" class="search-input" id="tSearch" aria-label="搜索独家复刻配方" placeholder="🔍 搜索 220 篇独家复刻配方（作品名、@作者、Shader / WebGPU / Voxel…）">
+        <a class="jump-grid-link" href="#teaserGridSection">匹配 <span id="browserCount">220</span> 篇 ↓</a>
+      </div>
+      <div class="cat-tabs" id="catTabs"></div>
+    </div>
+
     <!-- Dynamic Contextual Preview Card (populates when ?w=<case_id> or clicked below) -->
     <section class="teaser-card" id="teaserCard">
       <div class="teaser-head">
@@ -255,7 +275,7 @@
         </div>
       </div>
 
-      <div class="buy-zone" id="buyZone">
+      <div class="buy-zone" id="buyZone" style="display:none;">
         <p class="anchor-copy">
           社区创作者往往耗费数小时与 <b>$20–$500+ Token</b> 反复试错才能调通零报错单文件效果。现在一次性解锁全部 <b id="packCountCopy">220</b> <b>篇独家逆向复刻 Playbook + 跨平台 Agent Skill</b>：仅需 <b id="priceTag">$9 / ¥39</b>。
         </p>
@@ -275,14 +295,10 @@
       </div>
     </section>
 
-    <h2 class="sec-h2">
-      <span>🔍 在线试读全部 <span id="browserCount">220</span> 篇独家作品复刻引子</span>
-      <span style="font-size:12.5px;font-weight:500;color:var(--muted);">点击任意作品卡片即可在上方查看对应前段工程指令预览</span>
+    <h2 class="sec-h2" id="teaserGridSection" style="scroll-margin-top:76px;">
+      <span>🔍 全部独家作品复刻引子列表</span>
+      <span style="font-size:12.5px;font-weight:500;color:var(--muted);">点击任意作品卡片即可在上方查看前段工程指令预览并同步直链</span>
     </h2>
-    <div class="browser-bar">
-      <input type="search" class="search-input" id="tSearch" aria-label="搜索独家复刻配方" placeholder="搜索作品标题、@作者、Shader / WebGPU / Voxel / 机械拆解等关键词……">
-    </div>
-    <div class="cat-tabs" id="catTabs"></div>
     <div class="teaser-grid" id="teaserGrid"></div>
 
     <h1 class="hero-h1">Gemini 4 Masterpiece Skill：220 个标杆作品拆解成的超级工程武器库</h1>
@@ -311,7 +327,7 @@
     </div>
   </main>
 
-  <script src="data/teasers.js?v=2.0"></script>
+  <script src="data/teasers.js?v=2.1"></script>
   <script>
     (function () {
       // External thumbnail fallback to local banner SVG
@@ -490,6 +506,7 @@
           showNotice(`ℹ️ 当前复刻配方包暂未开放购买，欢迎前往 <a href="index.html">交互式检索画廊</a> 免费浏览全部案例与公开 Prompt。`, false);
         }
       } else {
+        document.getElementById("buyZone").style.display = "block";
         document.getElementById("priceTag").textContent = visiblePrices.join(" / ");
       }
 
@@ -566,9 +583,25 @@
         }
       }
 
-      function renderTeaser(cid, scrollTopCard) {
+      function syncTeaserUrlParam(cid, replace) {
+        if (!cid) return;
+        try {
+          const u = new URL(window.location.href);
+          if (u.searchParams.get("w") === cid) return;
+          u.searchParams.set("w", cid);
+          const nextHref = u.pathname + u.search + u.hash;
+          if (replace) history.replaceState({ w: cid }, "", nextHref);
+          else history.pushState({ w: cid }, "", nextHref);
+        } catch (e) { /* ignore under strict file:// origin policies */ }
+      }
+
+      function renderTeaser(cid, scrollTopCard, opts) {
         if (!teaserMap.has(cid)) return;
+        const options = opts || {};
         activeId = cid;
+        if (options.syncUrl) {
+          syncTeaserUrlParam(cid, Boolean(options.replaceUrl));
+        }
         const t = teaserMap.get(cid);
         const c = caseMap.get(cid) || {};
         const thumbEl = document.getElementById("tThumb");
@@ -624,23 +657,30 @@
       catTabsEl.innerHTML = tabsHtml.join("");
 
       const gridEl = document.getElementById("teaserGrid");
-      function renderGrid() {
-        const q = searchQuery.trim().replace(/^@+/, "").toLowerCase();
+      function renderGrid(autoPreviewFirstMatch) {
+        const tokens = searchQuery.trim().toLowerCase().split(/\s+/).map((tok) => tok.replace(/^@+/, "")).filter(Boolean);
         const filtered = keys.filter((k) => {
           const c = caseMap.get(k) || {};
           const t = teaserMap.get(k) || {};
           if (activeCat !== "all" && c.category !== activeCat) return false;
-          if (!q) return true;
+          if (!tokens.length) return true;
           const hay = `${k} ${c.title || ""} ${c.author || ""} ${c.description || ""} ${(c.tech_stack || []).join(" ")} ${t.unlock_highlights || ""}`.toLowerCase();
-          return hay.includes(q);
+          return tokens.every((tok) => hay.includes(tok));
         });
         document.getElementById("browserCount").textContent = String(filtered.length);
+        if (autoPreviewFirstMatch && filtered.length > 0 && !filtered.includes(activeId)) {
+          renderTeaser(filtered[0], false, { syncUrl: true, replaceUrl: true });
+        }
         gridEl.innerHTML = filtered.map((k) => {
           const c = caseMap.get(k) || {};
           const t = teaserMap.get(k) || {};
           const isAct = k === activeId ? " active" : "";
+          const rawPrev = safeUrl(c.preview_url, "remote_media") || "assets/banner.svg";
+          const thumbSrc = /^https:\/\/pbs\.twimg\.com\/media\/[A-Za-z0-9_-]+\.(?:jpg|png)$/i.test(rawPrev)
+            ? `${rawPrev}?name=small`
+            : rawPrev;
           return `<button type="button" class="t-item${isAct}" data-id="${esc(k)}">
-            <img src="${esc(safeUrl(c.preview_url, "remote_media") || "assets/banner.svg")}" loading="lazy" alt="">
+            <img src="${esc(thumbSrc)}" loading="lazy" alt="">
             <div>
               <div class="t-item-title">${esc(c.title || k)}</div>
               <div class="t-item-sub">${esc(t.unlock_highlights || c.description || "")}</div>
@@ -652,7 +692,14 @@
       gridEl.addEventListener("click", (e) => {
         const item = e.target.closest(".t-item");
         if (item && item.dataset.id) {
-          renderTeaser(item.dataset.id, true);
+          renderTeaser(item.dataset.id, true, { syncUrl: true });
+        }
+      });
+
+      window.addEventListener("popstate", () => {
+        const curW = new URLSearchParams(window.location.search).get("w");
+        if (curW && teaserMap.has(curW) && curW !== activeId) {
+          renderTeaser(curW, false, { syncUrl: false });
         }
       });
 
@@ -661,7 +708,7 @@
         if (!btn) return;
         activeCat = btn.dataset.cat;
         catTabsEl.querySelectorAll(".cat-tab").forEach((b) => b.classList.toggle("active", b === btn));
-        renderGrid();
+        renderGrid(true);
       });
 
       // IME-safe debounced search
@@ -672,7 +719,7 @@
         if (searchTimer) clearTimeout(searchTimer);
         searchTimer = setTimeout(() => {
           searchQuery = searchEl.value || "";
-          renderGrid();
+          renderGrid(true);
         }, 140);
       }
       searchEl.addEventListener("compositionstart", () => { isImeComposing = true; });
@@ -688,12 +735,12 @@
         if (e.key === "Escape" && searchEl.value) {
           searchEl.value = "";
           searchQuery = "";
-          renderGrid();
+          renderGrid(false);
         }
       });
 
-      renderGrid();
-      renderTeaser(activeId, false);
+      renderGrid(false);
+      renderTeaser(activeId, false, { syncUrl: false });
     })();
   </script>
 </body>

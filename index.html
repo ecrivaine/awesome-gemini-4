@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Awesome Gemini — Gemini 4 交互式创意案例与 Prompt 画廊</title>
+  <title>Awesome Gemini 4 — 交互式创意作品与 Prompt 画廊</title>
   <style>
     :root {
       --bg: #070913;
       --bg-elev: #0e1425;
-      --bg-card: #121a30;
-      --bg-card-hover: #17223f;
+      --bg-card: #11182b;
+      --bg-card-hover: #16203a;
       --border: rgba(148, 163, 184, 0.14);
       --border-strong: rgba(148, 163, 184, 0.28);
       --text: #f1f5f9;
@@ -19,217 +19,373 @@
       --hydrogen: #06b6d4;
       --argon: #f59e0b;
       --green: #10b981;
-      --radius: 14px;
+      --purple: #a78bfa;
+      --radius: 13px;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", Inter, sans-serif;
-      background: radial-gradient(circle at 18% 0%, rgba(236,72,153,0.12), transparent 42%),
-                  radial-gradient(circle at 82% 8%, rgba(59,130,246,0.14), transparent 45%),
+      background: radial-gradient(circle at 15% 0%, rgba(236,72,153,0.10), transparent 38%),
+                  radial-gradient(circle at 85% 4%, rgba(59,130,246,0.11), transparent 40%),
                   var(--bg);
       color: var(--text);
       min-height: 100vh;
       line-height: 1.5;
     }
     a { color: inherit; text-decoration: none; }
-    button { font-family: inherit; }
+    button, select, input { font-family: inherit; }
 
-    /* Top Hero */
-    .hero {
+    /* Compact Top Bar */
+    .topbar {
       max-width: 1440px;
       margin: 0 auto;
-      padding: 28px 24px 18px;
+      padding: 13px 24px 10px;
       display: flex;
-      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 20px;
+      gap: 14px;
     }
-    .hero-brand { display: flex; align-items: center; gap: 16px; }
-    .hero-star {
-      width: 44px; height: 44px; flex-shrink: 0;
-      filter: drop-shadow(0 0 14px rgba(236,72,153,0.45));
+    .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .brand-star {
+      width: 24px; height: 24px; flex-shrink: 0;
+      filter: drop-shadow(0 0 10px rgba(236,72,153,0.45));
     }
-    .hero-title {
-      font-size: 28px; font-weight: 800; letter-spacing: -0.5px;
-      background: linear-gradient(90deg, #fff, #cbd5e1);
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    .brand-title {
+      font-size: 19px; font-weight: 800; letter-spacing: -0.35px; color: #fff; white-space: nowrap;
     }
-    .hero-sub { font-size: 13.5px; color: var(--text-muted); margin-top: 2px; }
-    .element-strip { display: flex; gap: 10px; flex-wrap: wrap; }
-    .elem-tile {
+    .brand-div { width: 1px; height: 14px; background: var(--border-strong); flex-shrink: 0; }
+    .brand-sub { font-size: 12.5px; color: var(--text-muted); white-space: nowrap; }
+
+    /* Desktop Model Pills */
+    .model-strip { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .model-pill {
       cursor: pointer; user-select: none;
-      padding: 8px 14px; border-radius: 12px;
-      background: var(--bg-elev); border: 1px solid var(--border);
-      color: var(--text); text-align: left;
-      display: flex; align-items: center; gap: 10px;
-      transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+      padding: 5px 12px; border-radius: 999px;
+      background: transparent; border: 1px solid transparent;
+      color: var(--text-muted); font-size: 12.5px; font-weight: 600;
+      display: inline-flex; align-items: center; gap: 6px;
+      transition: color 0.15s, border-color 0.15s, background 0.15s;
     }
-    .elem-tile:hover { transform: translateY(-1px); border-color: var(--border-strong); }
-    .elem-tile:focus-visible { outline: 2px solid var(--carbon); outline-offset: 2px; }
-    .elem-tile.active[data-m="Neon"] { background: rgba(236,72,153,0.16); border-color: var(--neon); box-shadow: 0 0 18px rgba(236,72,153,0.22); }
-    .elem-tile.active[data-m="Carbon"] { background: rgba(59,130,246,0.16); border-color: var(--carbon); box-shadow: 0 0 18px rgba(59,130,246,0.22); }
-    .elem-tile.active[data-m="Hydrogen"] { background: rgba(6,182,212,0.16); border-color: var(--hydrogen); box-shadow: 0 0 18px rgba(6,182,212,0.22); }
-    .elem-tile.active[data-m="Argon"] { background: rgba(245,158,11,0.16); border-color: var(--argon); box-shadow: 0 0 18px rgba(245,158,11,0.22); }
-    .elem-tile.active[data-m="ALL"] { background: rgba(255,255,255,0.1); border-color: #e2e8f0; }
-    .elem-sym { font-size: 18px; font-weight: 800; line-height: 1; }
-    .elem-meta { font-size: 11px; color: var(--text-muted); line-height: 1.2; }
-    .elem-meta strong { display: block; color: var(--text); font-size: 12px; }
+    .model-pill:hover { color: var(--text); background: rgba(255,255,255,0.04); }
+    .model-pill:focus-visible { outline: 2px solid var(--carbon); outline-offset: 2px; }
+    .model-pill.active {
+      background: var(--bg-elev); color: #fff; border-color: var(--border-strong);
+    }
+    .model-pill.active[data-m="Neon"] { background: rgba(236,72,153,0.15); border-color: var(--neon); color: #fbcfe8; }
+    .model-pill.active[data-m="Carbon"] { background: rgba(59,130,246,0.16); border-color: var(--carbon); color: #bfdbfe; }
+    .model-pill.active[data-m="Hydrogen"] { background: rgba(6,182,212,0.16); border-color: var(--hydrogen); color: #a5f3fc; }
+    .model-pill.active[data-m="Argon"] { background: rgba(245,158,11,0.16); border-color: var(--argon); color: #fde68a; }
+    .m-dot { width: 7px; height: 7px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
+    .dot-Neon { background: var(--neon); }
+    .dot-Carbon { background: var(--carbon); }
+    .dot-Hydrogen { background: var(--hydrogen); }
+    .dot-Argon { background: var(--argon); }
 
     /* Sticky Filter Bar */
     .toolbar-wrap {
       position: sticky; top: 0; z-index: 40;
-      background: rgba(7, 9, 19, 0.88);
+      background: rgba(7, 9, 19, 0.90);
       backdrop-filter: blur(16px);
-      border-top: 1px solid var(--border);
       border-bottom: 1px solid var(--border);
     }
     .toolbar {
-      max-width: 1440px; margin: 0 auto; padding: 12px 24px;
-      display: flex; flex-direction: column; gap: 10px;
+      max-width: 1440px; margin: 0 auto; padding: 8px 24px 0;
+      display: flex; flex-direction: column; gap: 8px;
     }
     .toolbar-row {
-      display: flex; flex-wrap: wrap; align-items: center; gap: 10px; justify-content: space-between;
+      display: flex; align-items: center; gap: 10px; justify-content: space-between; flex-wrap: wrap;
     }
-    .search-box {
-      position: relative; flex: 1; min-width: min(250px, 100%); max-width: 440px;
+    .search-group {
+      display: flex; align-items: center; gap: 8px; flex: 1; min-width: min(260px, 100%); max-width: 520px;
     }
+    .search-box { position: relative; flex: 1; min-width: 0; }
     .search-box input {
-      width: 100%; padding: 9px 74px 9px 36px;
+      width: 100%; height: 36px; padding: 6px 68px 6px 34px;
       border-radius: 10px; border: 1px solid var(--border-strong);
       background: var(--bg-elev); color: var(--text); font-size: 13.5px; outline: none;
     }
-    .search-box input:focus { border-color: var(--carbon); box-shadow: 0 0 0 3px rgba(59,130,246,0.2); }
-    .search-icon { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--text-muted); font-size: 14px; pointer-events: none; }
-    .search-kbd {
-      position: absolute; right: 10px; top: 50%; transform: translateY(-50%);
-      font-size: 11px; color: var(--text-muted); background: rgba(255,255,255,0.06);
-      padding: 2px 6px; border-radius: 5px; border: 1px solid var(--border); pointer-events: none;
+    .search-box input:focus { border-color: var(--carbon); box-shadow: 0 0 0 3px rgba(59,130,246,0.18); }
+    .search-icon {
+      position: absolute; left: 11px; top: 50%; transform: translateY(-50%);
+      color: var(--text-muted); font-size: 13.5px; pointer-events: none;
     }
-    .toggles { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .search-clear {
+      position: absolute; right: 8px; top: 50%; transform: translateY(-50%);
+      width: 22px; height: 22px; border-radius: 6px; border: none;
+      background: rgba(255,255,255,0.08); color: var(--text-muted);
+      font-size: 14px; line-height: 1; cursor: pointer; display: none;
+      align-items: center; justify-content: center;
+    }
+    .search-clear:hover { color: #fff; background: rgba(255,255,255,0.16); }
+    .search-kbd {
+      position: absolute; right: 9px; top: 50%; transform: translateY(-50%);
+      font-size: 11px; color: var(--text-muted); background: rgba(255,255,255,0.05);
+      padding: 1px 6px; border-radius: 5px; border: 1px solid var(--border);
+      pointer-events: none; display: none;
+    }
+    @media (hover: hover) and (pointer: fine) {
+      .search-kbd.visible { display: inline-block; }
+    }
+
+    .mobile-select {
+      display: none; height: 36px; padding: 0 26px 0 10px;
+      border-radius: 10px; border: 1px solid var(--border-strong);
+      background-color: var(--bg-elev); color: var(--text); font-size: 12.5px; font-weight: 600;
+      cursor: pointer; outline: none; flex-shrink: 0;
+    }
+    .mobile-select:focus-visible { border-color: var(--carbon); outline: 2px solid var(--carbon); }
+
+    .toggles { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
     .pill {
       cursor: pointer; user-select: none;
-      font-size: 12.5px; font-weight: 600; padding: 6px 12px;
-      border-radius: 999px; background: var(--bg-elev);
+      height: 34px; font-size: 12.5px; font-weight: 600; padding: 0 11px;
+      border-radius: 9px; background: var(--bg-elev);
       border: 1px solid var(--border); color: var(--text-muted);
-      transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
-      display: inline-flex; align-items: center; gap: 5px; white-space: nowrap;
+      transition: border-color 0.15s, color 0.15s, background 0.15s;
+      display: inline-flex; align-items: center; justify-content: center; gap: 5px; white-space: nowrap;
     }
     .pill:hover { color: var(--text); border-color: var(--border-strong); }
     .pill:focus-visible { outline: 2px solid var(--carbon); outline-offset: 2px; }
-    .pill.active { background: rgba(59,130,246,0.2); color: #fff; border-color: var(--carbon); }
-    .pill.toggle-play.active { background: rgba(16,185,129,0.2); border-color: var(--green); color: #a7f3d0; }
-    .pill.toggle-prompt.active { background: rgba(245,158,11,0.2); border-color: var(--argon); color: #fde68a; }
-    .pill.toggle-feat.active { background: rgba(236,72,153,0.2); border-color: var(--neon); color: #fbcfe8; }
-    .cat-bar { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: thin; }
-    .cat-bar .pill { white-space: nowrap; font-size: 12px; padding: 5px 11px; }
-    .count-badge {
-      font-size: 11px; opacity: 0.75; background: rgba(255,255,255,0.08);
-      padding: 0 6px; border-radius: 99px;
-    }
+    .pill.active { background: rgba(59,130,246,0.18); color: #fff; border-color: var(--carbon); }
+    .pill.toggle-feat.active { background: rgba(236,72,153,0.16); border-color: var(--neon); color: #fbcfe8; }
+    .pill.toggle-play.active { background: rgba(16,185,129,0.18); border-color: var(--green); color: #a7f3d0; }
+    .pill.toggle-repo.active { background: rgba(59,130,246,0.18); border-color: var(--carbon); color: #bfdbfe; }
+    .pill.toggle-prompt.active { background: rgba(167,139,250,0.18); border-color: var(--purple); color: #ddd6fe; }
+    .t-cnt { font-size: 11.5px; color: var(--text-muted); font-weight: 500; }
+    .pill.active .t-cnt { color: inherit; opacity: 0.9; }
 
-    /* Main Content & Grid */
-    .container { max-width: 1440px; margin: 0 auto; padding: 20px 24px 60px; }
-    .status-bar {
-      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
-      margin-bottom: 16px; font-size: 13px; color: var(--text-muted);
+    /* Desktop Category Tabs Row (All 8 visible at 1366px & 1440px without overflow) */
+    .cat-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
     }
+    .cat-bar {
+      display: flex; align-items: center; gap: 4px; overflow-x: auto; scrollbar-width: none;
+    }
+    .cat-bar::-webkit-scrollbar { display: none; }
+    .cat-tab {
+      cursor: pointer; user-select: none;
+      background: transparent; border: none; border-bottom: 2px solid transparent;
+      color: var(--text-muted); font-size: 12.5px; font-weight: 600;
+      padding: 8px 10px 9px; white-space: nowrap;
+      display: inline-flex; align-items: center; gap: 5px;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    .cat-tab:hover { color: var(--text); }
+    .cat-tab:focus-visible { outline: 2px solid var(--carbon); outline-offset: -2px; border-radius: 6px; }
+    .cat-tab.active { color: #fff; border-bottom-color: var(--purple); }
+    .cat-cnt { font-size: 11.5px; color: #64748b; font-weight: 500; }
+    .cat-tab.active .cat-cnt { color: #cbd5e1; }
+
+    .desktop-meta {
+      display: flex; align-items: center; gap: 10px; font-size: 12.5px; color: var(--text-muted);
+      white-space: nowrap; padding-bottom: 3px; flex-shrink: 0;
+    }
+    .link-reset {
+      cursor: pointer; background: none; border: none; color: #a5b4fc;
+      font-size: 12.5px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px;
+      padding: 2px 4px;
+    }
+    .link-reset:hover { color: #fff; }
+    .link-reset:focus-visible { outline: 2px solid var(--carbon); border-radius: 4px; }
+
+    /* Mobile Meta & Domain Row */
+    .mobile-meta-row {
+      display: none; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 2px 0 8px; font-size: 12.5px;
+    }
+    .mobile-count { font-weight: 700; color: var(--text); }
+    .mobile-meta-right { display: flex; align-items: center; gap: 8px; }
+    .mobile-cat-select {
+      height: 30px; padding: 0 6px; border-radius: 7px; border: 1px solid transparent;
+      background: transparent; color: var(--text-muted); font-size: 12.5px; font-weight: 600;
+      cursor: pointer; max-width: 165px;
+    }
+    .mobile-cat-select:focus-visible { outline: 2px solid var(--carbon); }
+
+    /* Main Content & 4-Column Responsive Grid */
+    .container { max-width: 1440px; margin: 0 auto; padding: 16px 24px 56px; }
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(min(330px, 100%), 1fr));
-      gap: 20px;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
     }
+    @media (max-width: 1240px) {
+      .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (max-width: 900px) {
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
     .card {
       background: var(--bg-card);
       border: 1px solid var(--border);
       border-radius: var(--radius);
       overflow: hidden;
       display: flex; flex-direction: column;
-      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
     }
     .card:hover {
-      transform: translateY(-3px);
+      transform: translateY(-2px);
       border-color: var(--border-strong);
       background: var(--bg-card-hover);
-      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.42);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.40);
     }
     .card-media {
       position: relative; width: 100%; aspect-ratio: 16 / 9;
-      background: #05070f; overflow: hidden; cursor: pointer;
+      background: #060913; overflow: hidden; cursor: pointer;
       border: none; padding: 0; display: block; text-align: left; color: inherit;
     }
     .card-media:focus-visible { outline: 2px solid var(--carbon); outline-offset: -2px; }
     .card-media img {
       width: 100%; height: 100%; object-fit: cover; display: block;
-      transition: transform 0.35s ease;
+      transition: transform 0.32s ease;
     }
-    .card:hover .card-media img { transform: scale(1.03); }
+    .card-media img[src="assets/banner.svg"] { object-fit: contain; background: var(--bg-elev); }
+    .card:hover .card-media img:not([src="assets/banner.svg"]) { transform: scale(1.03); }
     .card-media video {
       position: absolute; inset: 0; width: 100%; height: 100%;
       object-fit: cover; opacity: 0; pointer-events: none;
-      transition: opacity 0.25s ease;
+      transition: opacity 0.22s ease; z-index: 2;
     }
     .card-media.playing video { opacity: 1; }
+
+    /* Generated Identity Poster for Video-Only / Missing-Cover Works */
+    .gen-cover {
+      width: 100%; height: 100%; padding: 38px 14px 12px;
+      display: flex; flex-direction: column; justify-content: space-between;
+      position: relative; overflow: hidden;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+      background-size: 22px 22px;
+    }
+    .gen-cover::before {
+      content: ""; position: absolute; inset: 0; pointer-events: none;
+    }
+    .gen-cover-Neon::before { background: radial-gradient(circle at 82% 18%, rgba(236,72,153,0.26), transparent 62%); }
+    .gen-cover-Carbon::before { background: radial-gradient(circle at 82% 18%, rgba(59,130,246,0.26), transparent 62%); }
+    .gen-cover-Hydrogen::before { background: radial-gradient(circle at 82% 18%, rgba(6,182,212,0.26), transparent 62%); }
+    .gen-cover-Argon::before { background: radial-gradient(circle at 82% 18%, rgba(245,158,11,0.24), transparent 62%); }
+    .gen-cover-cat {
+      position: relative; font-size: 11px; font-weight: 700; color: #94a3b8;
+      letter-spacing: 0.3px;
+    }
+    .gen-cover-title {
+      position: relative; font-size: 15px; font-weight: 800; color: #f8fafc; line-height: 1.32;
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+    }
+    .gen-cover-foot {
+      position: relative; font-size: 11px; color: #94a3b8;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+
     .media-badges {
-      position: absolute; top: 10px; left: 10px; right: 10px;
+      position: absolute; top: 9px; left: 9px; right: 9px; z-index: 3;
       display: flex; justify-content: space-between; align-items: flex-start;
       pointer-events: none;
     }
-    .model-group { display: flex; gap: 5px; flex-wrap: wrap; }
+    .model-group { display: flex; gap: 4px; flex-wrap: wrap; }
     .m-chip {
-      font-size: 10.5px; font-weight: 800; letter-spacing: 0.4px;
-      padding: 3px 8px; border-radius: 6px;
-      text-transform: uppercase;
+      font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+      background: rgba(9, 13, 24, 0.86); border: 1px solid rgba(255,255,255,0.14);
+      display: inline-flex; align-items: center; gap: 5px; color: #f1f5f9;
+      backdrop-filter: blur(4px);
     }
-    .m-Neon { background: rgba(45,15,40,0.92); color: #fbcfe8; border: 1px solid var(--neon); }
-    .m-Carbon { background: rgba(15,31,61,0.92); color: #bfdbfe; border: 1px solid var(--carbon); }
-    .m-Hydrogen { background: rgba(8,40,50,0.92); color: #a5f3fc; border: 1px solid var(--hydrogen); }
-    .m-Argon { background: rgba(46,26,9,0.92); color: #fde68a; border: 1px solid var(--argon); }
-    .live-pill {
-      font-size: 10.5px; font-weight: 700; padding: 3px 8px; border-radius: 6px;
-      background: rgba(6, 78, 59, 0.92); color: #a7f3d0; border: 1px solid var(--green);
-    }
+    .m-Neon { border-color: rgba(236,72,153,0.55); color: #fbcfe8; }
+    .m-Carbon { border-color: rgba(59,130,246,0.55); color: #bfdbfe; }
+    .m-Hydrogen { border-color: rgba(6,182,212,0.55); color: #a5f3fc; }
+    .m-Argon { border-color: rgba(245,158,11,0.55); color: #fde68a; }
+
     .hover-hint {
-      position: absolute; bottom: 8px; right: 8px;
-      font-size: 10.5px; padding: 2px 7px; border-radius: 5px;
-      background: rgba(0,0,0,0.72); color: #e2e8f0; pointer-events: none;
+      position: absolute; bottom: 8px; right: 8px; z-index: 3;
+      font-size: 10.5px; font-weight: 600; padding: 2px 8px; border-radius: 6px;
+      background: rgba(5, 8, 17, 0.78); color: #e2e8f0;
+      border: 1px solid rgba(255,255,255,0.12); pointer-events: none;
+    }
+    .card-media.preview-unavailable .hover-hint {
+      background: rgba(15, 23, 42, 0.90); color: #cbd5e1; border-color: rgba(148,163,184,0.3);
     }
 
-    .card-body { padding: 14px 16px 16px; display: flex; flex-direction: column; flex: 1; gap: 8px; }
-    .card-title { font-size: 15.5px; font-weight: 700; color: #fff; line-height: 1.35; }
+    .card-body { padding: 13px 14px 14px; display: flex; flex-direction: column; flex: 1; gap: 7px; }
+    .card-title {
+      font-size: 15px; font-weight: 700; color: #fff; line-height: 1.35;
+      display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden;
+    }
     .card-title a:hover { text-decoration: underline; }
-    .card-sub { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 12px; color: var(--text-muted); }
+    .card-sub {
+      display: flex; flex-wrap: wrap; gap: 5px; align-items: center;
+      font-size: 11.5px; color: var(--text-muted);
+    }
     .card-author { color: #93c5fd; font-weight: 500; }
     .card-author:hover { text-decoration: underline; }
     .tech-tag {
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 11px; padding: 1px 6px; border-radius: 4px; border: none;
+      font-size: 10.5px; padding: 1px 6px; border-radius: 4px; border: none;
       background: rgba(255,255,255,0.06); color: #cbd5e1; cursor: pointer;
     }
     .tech-tag:hover { background: rgba(59,130,246,0.25); color: #fff; }
     .tech-tag:focus-visible { outline: 2px solid var(--carbon); outline-offset: 1px; }
-    .card-desc { font-size: 13px; color: #cbd5e1; flex: 1; }
-    .card-actions {
-      display: flex; flex-wrap: wrap; gap: 7px; padding-top: 8px;
-      border-top: 1px solid rgba(148,163,184,0.1); margin-top: 4px;
+    .card-desc {
+      font-size: 12.5px; color: #cbd5e1; flex: 1; line-height: 1.5;
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
     }
+    .card-actions {
+      display: flex; align-items: center; justify-content: space-between; gap: 6px;
+      padding-top: 8px; margin-top: 2px; border-top: 1px solid rgba(148,163,184,0.09);
+    }
+    .card-actions-left { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
     .btn {
       cursor: pointer; font-size: 12px; font-weight: 600;
-      padding: 5px 10px; border-radius: 7px;
+      padding: 5px 10px; border-radius: 8px;
       background: rgba(255,255,255,0.06); border: 1px solid var(--border);
       color: var(--text); transition: background 0.15s, border-color 0.15s;
-      display: inline-flex; align-items: center; gap: 4px;
+      display: inline-flex; align-items: center; gap: 4px; white-space: nowrap;
     }
-    .btn:hover { background: rgba(255,255,255,0.13); border-color: var(--border-strong); }
+    .btn:hover { background: rgba(255,255,255,0.12); border-color: var(--border-strong); }
     .btn:focus-visible { outline: 2px solid var(--carbon); outline-offset: 2px; }
-    .btn-play { background: rgba(16,185,129,0.16); border-color: rgba(16,185,129,0.45); color: #a7f3d0; }
-    .btn-play:hover { background: rgba(16,185,129,0.28); }
-    .btn-prompt { background: rgba(245,158,11,0.15); border-color: rgba(245,158,11,0.45); color: #fde68a; }
-    .btn-prompt:hover { background: rgba(245,158,11,0.28); }
-    .btn-skill { background: rgba(236,72,153,0.16); border-color: rgba(236,72,153,0.5); color: #fbcfe8; }
-    .btn-skill:hover { background: rgba(236,72,153,0.3); }
+    .btn-play {
+      background: #6ee7b7; border-color: #6ee7b7; color: #052e16; font-weight: 700;
+    }
+    .btn-play:hover { background: #a7f3d0; border-color: #a7f3d0; color: #052e16; }
+    .btn-prompt {
+      background: rgba(167,139,250,0.16); border-color: rgba(167,139,250,0.42); color: #ddd6fe;
+    }
+    .btn-prompt:hover { background: rgba(167,139,250,0.28); }
+    .btn-skill {
+      background: rgba(236,72,153,0.16); border-color: rgba(236,72,153,0.48); color: #fbcfe8;
+    }
+    .btn-skill:hover { background: rgba(236,72,153,0.28); }
+    .ext-link {
+      font-size: 12px; color: var(--text-muted); font-weight: 500; white-space: nowrap;
+      padding: 4px 4px; flex-shrink: 0;
+    }
+    .ext-link:hover { color: #fff; text-decoration: underline; }
 
-    /* Teaser Fade Box inside Modal (non-clipping responsive flow) */
+    /* Empty State & Single-Condition Conflict Rescue */
+    .empty-state {
+      grid-column: 1 / -1;
+      padding: 52px 20px; text-align: center;
+      background: rgba(14, 20, 37, 0.55); border: 1px dashed var(--border-strong);
+      border-radius: 16px; display: flex; flex-direction: column; align-items: center; gap: 12px;
+    }
+    .empty-icon {
+      width: 44px; height: 44px; border-radius: 12px;
+      background: rgba(167,139,250,0.12); border: 1px solid rgba(167,139,250,0.3);
+      display: flex; align-items: center; justify-content: center; font-size: 20px; color: #c4b5fd;
+    }
+    .empty-title { font-size: 17px; font-weight: 800; color: #fff; }
+    .empty-desc { font-size: 13.5px; color: var(--text-muted); max-width: 460px; }
+    .rescue-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 4px; }
+    .btn-rescue {
+      cursor: pointer; font-size: 13px; font-weight: 700; padding: 9px 18px;
+      border-radius: 10px; background: #c4b5fd; color: #1e1b4b; border: none;
+      transition: transform 0.14s, background 0.14s;
+    }
+    .btn-rescue:hover { background: #ddd6fe; transform: translateY(-1px); }
+    .btn-rescue:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+
+    /* Teaser Fade Box inside Modal */
     .teaser-fade-box {
       background: #060913; border: 1px solid rgba(236,72,153,0.4);
       border-radius: 12px; padding: 16px;
@@ -249,20 +405,28 @@
       gap: 10px; flex-wrap: wrap;
     }
 
-    .load-more-wrap { text-align: center; margin-top: 32px; }
+    .load-more-wrap { text-align: center; margin-top: 28px; }
     .btn-large {
-      cursor: pointer; font-size: 14px; font-weight: 700; padding: 11px 28px;
+      cursor: pointer; font-size: 13.5px; font-weight: 700; padding: 10px 26px;
       border-radius: 10px; background: var(--bg-elev); color: #fff;
       border: 1px solid var(--border-strong);
     }
     .btn-large:hover { border-color: var(--carbon); background: rgba(59,130,246,0.18); }
+
+    .site-footer {
+      margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+      font-size: 12px; color: var(--text-muted);
+    }
+    .site-footer a { color: #93c5fd; }
+    .site-footer a:hover { text-decoration: underline; }
 
     /* Native <dialog> Modal Theater & Prompt Drawer */
     dialog.modal-dialog {
       margin: auto; padding: 0;
       background: #0d1324; color: var(--text);
       border: 1px solid var(--border-strong);
-      border-radius: 18px; max-width: 960px; width: calc(100% - 28px); max-height: 90vh;
+      border-radius: 16px; max-width: 940px; width: calc(100% - 24px); max-height: 90vh;
       overflow-y: auto; box-shadow: 0 25px 70px rgba(0,0,0,0.75);
     }
     dialog.modal-dialog::backdrop {
@@ -273,7 +437,7 @@
     }
     .modal-panel { width: 100%; }
     .modal-hdr {
-      padding: 16px 22px; border-bottom: 1px solid var(--border);
+      padding: 14px 20px; border-bottom: 1px solid var(--border);
       display: flex; justify-content: space-between; align-items: center; gap: 12px;
       position: sticky; top: 0; background: #0d1324; z-index: 5;
     }
@@ -282,53 +446,69 @@
       color: #fff; width: 32px; height: 32px; border-radius: 8px; font-size: 18px; flex-shrink: 0;
     }
     .modal-close:focus-visible { outline: 2px solid var(--carbon); outline-offset: 2px; }
-    .modal-body { padding: 22px; display: flex; flex-direction: column; gap: 16px; }
+    .modal-body { padding: 20px; display: flex; flex-direction: column; gap: 14px; }
     .modal-video-wrap {
       width: 100%; border-radius: 12px; overflow: hidden; background: #000;
-      max-height: 500px; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      max-height: 480px; display: flex; flex-direction: column; align-items: center; justify-content: center;
     }
-    .modal-video-wrap video, .modal-video-wrap img { max-width: 100%; max-height: 500px; object-fit: contain; }
+    .modal-video-wrap video, .modal-video-wrap img { max-width: 100%; max-height: 480px; object-fit: contain; }
+    .deferred-video-box {
+      padding: 12px 14px; border-radius: 11px; background: var(--bg-elev);
+      border: 1px solid var(--border); display: flex; align-items: center;
+      justify-content: space-between; gap: 10px; flex-wrap: wrap;
+    }
     .video-err-note {
       width: 100%; padding: 8px 12px; font-size: 12.5px; color: #fde68a;
       background: rgba(245, 158, 11, 0.14); border-top: 1px solid rgba(245, 158, 11, 0.35);
       text-align: center;
     }
     .prompt-box {
-      background: #070a14; border: 1px solid rgba(245,158,11,0.35);
-      border-radius: 12px; padding: 16px;
+      background: #070a14; border: 1px solid rgba(167,139,250,0.40);
+      border-radius: 12px; padding: 15px;
     }
     .prompt-hdr {
       display: flex; justify-content: space-between; align-items: center;
       margin-bottom: 10px; gap: 10px; flex-wrap: wrap;
     }
-    .prompt-tip { font-size: 12.5px; color: #fde68a; margin-bottom: 10px; }
+    .prompt-tip { font-size: 12.5px; color: #ddd6fe; margin-bottom: 10px; }
     .prompt-pre {
       white-space: pre-wrap; word-break: break-word;
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 12.5px; color: #e2e8f0; max-height: 300px; overflow-y: auto;
-      padding: 12px; background: rgba(255,255,255,0.03); border-radius: 8px;
+      font-size: 12.5px; color: #e2e8f0; max-height: 340px; overflow-y: auto;
+      padding: 12px; background: rgba(255,255,255,0.035); border-radius: 8px;
     }
 
-    @media (max-width: 640px) {
-      .hero { padding: 18px 16px 12px; gap: 12px; }
-      .hero-title { font-size: 22px; }
-      .toolbar { padding: 9px 16px; gap: 8px; }
-      .toolbar-row { gap: 8px; }
-      .search-box { max-width: none; flex-basis: 100%; }
-      .toggles { flex-wrap: nowrap; overflow-x: auto; width: 100%; padding-bottom: 2px; scrollbar-width: none; }
-      .toggles::-webkit-scrollbar { display: none; }
-      .container { padding: 16px 16px 48px; }
-      .status-hint { display: none; }
-      .modal-hdr { padding: 14px 16px; }
-      .modal-body { padding: 16px; }
+    /* Compact Mobile First-Screen Optimization (<= 768px) */
+    @media (max-width: 768px) {
+      .topbar { padding: 11px 14px 6px; }
+      .brand-title { font-size: 17.5px; }
+      .brand-div { display: none; }
+      .brand-sub { margin-left: auto; font-size: 12px; }
+      .brand { width: 100%; }
+      .model-strip { display: none; }
+      .toolbar { padding: 6px 14px 0; gap: 7px; }
+      .toolbar-row { gap: 7px; }
+      .search-group { max-width: none; width: 100%; flex-basis: 100%; }
+      .search-box input { padding-right: 34px; font-size: 14px; }
+      .mobile-select { display: inline-block; }
+      .toggles { width: 100%; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+      .toggles .pill { padding: 0 4px; font-size: 12px; height: 34px; }
+      .toggles .t-cnt { display: none; }
+      .toggles #navSkillPackPill { grid-column: 1 / -1; }
+      .cat-row { display: none; }
+      .mobile-meta-row { display: flex; }
+      .container { padding: 10px 14px 44px; }
+      .grid { grid-template-columns: 1fr; gap: 14px; }
+      .modal-hdr { padding: 12px 14px; }
+      .modal-body { padding: 14px; }
     }
   </style>
 </head>
 <body>
 
-  <header class="hero">
-    <div class="hero-brand">
-      <svg class="hero-star" viewBox="0 0 56 56" aria-hidden="true">
+  <header class="topbar">
+    <div class="brand">
+      <svg class="brand-star" viewBox="0 0 56 56" aria-hidden="true">
         <defs>
           <linearGradient id="sg" x1="0%" y1="0%" x2="100%" y2="100%">
             <stop offset="0%" stop-color="#ff4ecd"/>
@@ -338,69 +518,92 @@
         </defs>
         <path d="M28 0 C29.5 19.5 36.5 26.5 56 28 C36.5 29.5 29.5 36.5 28 56 C26.5 36.5 19.5 29.5 0 28 C19.5 26.5 26.5 19.5 28 0 Z" fill="url(#sg)"/>
       </svg>
-      <div>
-        <h1 class="hero-title">Awesome Gemini Explorer</h1>
-        <p class="hero-sub">悬停卡片可直接预览实机视频 · 多维筛选 Neon / Carbon / Hydrogen / Argon 创意作品与原版 Prompt</p>
-      </div>
+      <h1 class="brand-title">Awesome Gemini 4</h1>
+      <span class="brand-div" aria-hidden="true"></span>
+      <span class="brand-sub">创意作品库</span>
     </div>
 
-    <div class="element-strip" id="modelTiles"></div>
+    <div class="model-strip" id="modelTiles" role="group" aria-label="按模型筛选"></div>
   </header>
 
-  <div class="toolbar-wrap">
+  <div class="toolbar-wrap" id="stickyToolbar">
     <div class="toolbar">
       <div class="toolbar-row">
-        <div class="search-box">
-          <span class="search-icon">🔍</span>
-          <input type="text" id="searchInput" aria-label="搜索作品名、技术栈或作者" placeholder="搜索作品名、技术栈 (GLSL / Voxel / Three.js)、@作者...">
-          <span class="search-kbd" id="searchKbd">⌘K</span>
+        <div class="search-group">
+          <div class="search-box">
+            <span class="search-icon" aria-hidden="true">🔍</span>
+            <input type="text" id="searchInput" aria-label="搜索作品名、技术栈或作者" placeholder="搜作品、技术或作者 (如 GLSL Three.js)">
+            <button type="button" class="search-clear" id="btnClearSearch" aria-label="清空搜索词">✕</button>
+            <span class="search-kbd visible" id="searchKbd">Ctrl K</span>
+          </div>
+          <select id="mobileModelSelect" class="mobile-select" aria-label="按模型筛选">
+            <option value="ALL">模型 ▾</option>
+            <option value="Neon">Neon</option>
+            <option value="Carbon">Carbon</option>
+            <option value="Hydrogen">Hydrogen</option>
+            <option value="Argon">Argon</option>
+          </select>
         </div>
+
         <div class="toggles">
-          <button type="button" class="pill toggle-feat" id="btnFeatured">⭐ 仅看精选</button>
-          <button type="button" class="pill toggle-play" id="btnPlayable">🕹️ 在线可玩 / 源码</button>
-          <button type="button" class="pill toggle-prompt" id="btnPrompt">📝 免费公开 Prompt</button>
-          <a class="pill" id="navSkillPackPill" href="prompts.html" style="border-color:rgba(236,72,153,0.55);color:#fbcfe8;background:rgba(236,72,153,0.14);">✨ Masterpiece Skill 配方包</a>
-          <button type="button" class="pill" id="btnReset" style="display:none;">✕ 重置筛选</button>
+          <button type="button" class="pill toggle-feat" id="btnFeatured" aria-pressed="false">☆ 精选 <span class="t-cnt" id="cntFeatured"></span></button>
+          <button type="button" class="pill toggle-play" id="btnPlayable" aria-pressed="false">🎮 可试玩 <span class="t-cnt" id="cntPlayable"></span></button>
+          <button type="button" class="pill toggle-repo" id="btnRepo" aria-pressed="false">&lt;/&gt; 源码 <span class="t-cnt" id="cntRepo"></span></button>
+          <button type="button" class="pill toggle-prompt" id="btnPrompt" aria-pressed="false">📄 Prompt <span class="t-cnt" id="cntPrompt"></span></button>
+          <a class="pill" id="navSkillPackPill" href="prompts.html" style="display:none;border-color:rgba(236,72,153,0.55);color:#fbcfe8;background:rgba(236,72,153,0.14);">✨ 配方包</a>
         </div>
       </div>
-      <div class="cat-bar" id="catBar"></div>
+
+      <!-- Desktop Single-Row Short Category Tabs + Result Status -->
+      <div class="cat-row">
+        <div class="cat-bar" id="catBar" role="group" aria-label="按作品领域筛选"></div>
+        <div class="desktop-meta">
+          <span id="resultSummary" role="status" aria-live="polite">加载中...</span>
+          <button type="button" class="link-reset" id="btnReset" style="display:none;">全部重置</button>
+        </div>
+      </div>
+
+      <!-- Mobile Compact Result Status + Domain Dropdown + Always-Reachable Reset -->
+      <div class="mobile-meta-row">
+        <span class="mobile-count" id="mobileResultSummary" role="status" aria-live="polite">加载中...</span>
+        <div class="mobile-meta-right">
+          <select id="mobileCatSelect" class="mobile-cat-select" aria-label="按作品领域筛选"></select>
+          <button type="button" class="link-reset" id="btnMobileReset" style="display:none;">全部重置</button>
+        </div>
+      </div>
     </div>
   </div>
 
-  <main class="container">
-    <div class="status-bar">
-      <span id="resultSummary">加载中...</span>
-      <span class="status-hint">💡 提示：桌面端鼠标悬停在带 <code>▶ 悬停预览</code> 标记的卡片上即可静音播放视频</span>
-    </div>
+  <main class="container" id="mainContainer">
     <div class="grid" id="cardGrid"></div>
     <div class="load-more-wrap" id="loadMoreWrap" style="display:none;">
       <button type="button" class="btn-large" id="btnLoadMore">加载更多案例</button>
     </div>
+
+    <footer class="site-footer" id="siteFooter">
+      <span id="footerStatsNote">资料说明加载中…</span>
+      <span>
+        <a href="README.md">📖 README 目录</a> ·
+        <a href="docs/model-guide.md">🧭 模型选型指南</a> ·
+        <a href="prompts/community-prompts.md">📜 公开 Prompt 原文库</a>
+      </span>
+    </footer>
   </main>
 
   <!-- Native <dialog> Detail / Video / Prompt Modal -->
   <dialog class="modal-dialog" id="modalBackdrop" aria-labelledby="modalTitle">
     <div class="modal-panel">
       <div class="modal-hdr">
-        <div id="modalTitle" style="font-weight:700;font-size:17px;"></div>
+        <div id="modalTitle" style="font-weight:700;font-size:16.5px;min-width:0;"></div>
         <button type="button" class="modal-close" id="modalClose" title="关闭 (Esc)" aria-label="关闭弹窗">✕</button>
       </div>
       <div class="modal-body" id="modalBody"></div>
     </div>
   </dialog>
 
-  <script src="data/cases.js?v=2.0"></script>
+  <script src="data/cases.js?v=2.1"></script>
   <script>
     (function () {
-      // Global fallback for unreachable external thumbnails (R2 / GitHub raw) without inline onerror handlers
-      document.addEventListener("error", (e) => {
-        const t = e.target;
-        if (t && t.tagName === "IMG" && !t.dataset.fallback) {
-          t.dataset.fallback = "1";
-          t.src = "assets/banner.svg";
-        }
-      }, true);
-
       const isApple = /Mac|iPhone|iPad|iPod/i.test(navigator.platform || navigator.userAgent || "");
       const kbdEl = document.getElementById("searchKbd");
       if (kbdEl) kbdEl.textContent = isApple ? "⌘K" : "Ctrl K";
@@ -410,30 +613,6 @@
         document.getElementById("resultSummary").textContent = "未找到 data/cases.js，请先运行 python scripts/manage.py build";
         return;
       }
-
-      const caseMap = new Map(DATA.cases.map((c) => [c.id, c]));
-      const promptMap = new Map(Object.entries(DATA.prompts || {}));
-      const tCfg = (DATA.skill_teasers && DATA.skill_teasers.config) || {};
-      const teaserMap = new Map(Object.entries((DATA.skill_teasers && DATA.skill_teasers.teasers) || {}));
-
-      const state = {
-        model: "ALL",
-        category: "ALL",
-        query: "",
-        onlyFeatured: false,
-        onlyPlayable: false,
-        onlyPrompt: false,
-        pageSize: 36,
-        visibleCount: 36
-      };
-
-      const ELEM_INFO = {
-        ALL: { num: "✦", sym: "All", label: "全部模型" },
-        Neon: { num: "10", sym: "Ne", label: "Neon" },
-        Carbon: { num: "6", sym: "C", label: "Carbon" },
-        Hydrogen: { num: "1", sym: "H", label: "Hydrogen" },
-        Argon: { num: "18", sym: "Ar", label: "Argon" }
-      };
 
       const esc = (s) => String(s || "").replace(/[&<>"']/g, (c) => ({
         "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
@@ -477,6 +656,169 @@
 
       const isPlayableDemo = (c) => Boolean(c && safeUrl(c.demo_url, "external_nav") && (c.demo_kind || "playable") === "playable");
       const isDirectRepo = (c) => Boolean(c && safeUrl(c.repo_url, "external_nav") && c.repo_url !== c.url && (c.repo_kind || "direct") === "direct");
+      const isGitHubSourceUrl = (u) => /^https?:\/\/(?:www\.)?(?:github|gitlab)\.com\//i.test(String(u || ""));
+
+      const caseMap = new Map(DATA.cases.map((c) => [c.id, c]));
+      const promptMap = new Map(Object.entries(DATA.prompts || window.AWESOME_GEMINI_PROMPTS || {}));
+      const tCfg = (DATA.skill_teasers && DATA.skill_teasers.config) || {};
+      const teaserMap = new Map(Object.entries((DATA.skill_teasers && DATA.skill_teasers.teasers) || {}));
+
+      // On-demand same-directory script loader for data/prompts.js (preserves file:// double-click offline compatibility)
+      let promptsScriptLoading = false;
+      let promptsWaiters = [];
+      function ensurePromptsLoaded(cb) {
+        if (promptMap.size > 0 || window.AWESOME_GEMINI_PROMPTS) {
+          if (promptMap.size === 0 && window.AWESOME_GEMINI_PROMPTS) {
+            Object.entries(window.AWESOME_GEMINI_PROMPTS).forEach(([k, v]) => promptMap.set(k, v));
+          }
+          cb(true);
+          return;
+        }
+        promptsWaiters.push(cb);
+        if (promptsScriptLoading) return;
+        promptsScriptLoading = true;
+        const s = document.createElement("script");
+        s.src = "data/prompts.js?v=2.1";
+        s.onload = () => {
+          promptsScriptLoading = false;
+          if (window.AWESOME_GEMINI_PROMPTS) {
+            Object.entries(window.AWESOME_GEMINI_PROMPTS).forEach(([k, v]) => promptMap.set(k, v));
+          }
+          const q = promptsWaiters.slice();
+          promptsWaiters = [];
+          q.forEach((fn) => fn(true));
+        };
+        s.onerror = () => {
+          promptsScriptLoading = false;
+          const q = promptsWaiters.slice();
+          promptsWaiters = [];
+          q.forEach((fn) => fn(false));
+        };
+        document.head.appendChild(s);
+      }
+
+      const CAT_SHORT_LABELS = {
+        "games": "游戏",
+        "3d-scenes": "3D 场景",
+        "voxels-architecture": "体素建筑",
+        "mechanical-cutaways": "机械工程",
+        "shaders-particles": "着色器",
+        "svg-motion-film": "动效短片",
+        "apps-tools-agents": "交互应用",
+        "comparisons": "同题对比"
+      };
+      const catMetaMap = new Map(DATA.categories.map((cat) => [cat.id, cat]));
+
+      function buildGeneratedCoverHtml(c) {
+        const cat = catMetaMap.get(c.category);
+        const catLabel = cat ? `${cat.emoji} ${CAT_SHORT_LABELS[c.category] || cat.title_zh}` : c.category;
+        const authorClean = String(c.author || "").replace(/^@+/, "");
+        const stackPart = (c.tech_stack || []).slice(0, 2).join(" · ");
+        const footText = [authorClean ? `@${authorClean}` : "", stackPart].filter(Boolean).join(" · ");
+        return `<div class="gen-cover gen-cover-${esc(c.primary_model)}">
+          <div class="gen-cover-cat">${esc(catLabel)}</div>
+          <div class="gen-cover-title">${esc(c.title)}</div>
+          <div class="gen-cover-foot">${esc(footText)}</div>
+        </div>`;
+      }
+
+      // Replace broken external cover <img> with each work's generated identity cover (never 5 identical cropped banners)
+      document.addEventListener("error", (e) => {
+        const t = e.target;
+        if (t && t.tagName === "IMG" && !t.dataset.fallback) {
+          t.dataset.fallback = "1";
+          const mediaBtn = t.closest(".card-media");
+          const cid = mediaBtn && mediaBtn.dataset.id;
+          const c = cid ? caseMap.get(cid) : null;
+          if (mediaBtn && c) {
+            t.insertAdjacentHTML("afterend", buildGeneratedCoverHtml(c));
+            t.remove();
+          } else {
+            t.src = "assets/banner.svg";
+          }
+        }
+      }, true);
+
+      // Build curated gallery order for default unfiltered view:
+      // Row 1 covers all 4 models; Top 8 cover all 8 domains with fast covers, playable demos & public prompts;
+      // Top 36 interleave all 8 categories while deferring heavy raw .png covers past the initial prefetch window.
+      const HERO_TOP8_IDS = [
+        "neon-fighter-jets-game",                 // Neon · games · playable
+        "argon-resin-miniature-island",           // Argon · shaders-particles · prompt
+        "carbon-robotic-eye-exploded",            // Carbon · mechanical-cutaways
+        "hydrogen-webgl2-human-cell-encyclopedia",// Hydrogen · apps-tools-agents · playable
+        "comp-cafe-racer-xray-explode",           // Carbon · comparisons · playable
+        "argon-octopus-reel-to-reel-dj",          // Argon · svg-motion-film · prompt
+        "carbon-voxel-trains-airships",           // Carbon · voxels-architecture
+        "argon-dinosaur-island-live"              // Argon · 3d-scenes · playable + prompt
+      ];
+
+      // Precompute searchable haystack + curated rank once for snappy multi-word filtering
+      const searchHayMap = new Map();
+      DATA.cases.forEach((c) => {
+        const hay = `${c.title} ${c.id} ${c.description} ${c.author || ""} ${c.credited_creator || ""} ${(c.models || []).join(" ")} ${(c.tech_stack || []).join(" ")}`.toLowerCase();
+        searchHayMap.set(c.id, hay);
+      });
+
+      const curatedCases = (function buildCuratedGalleryOrder() {
+        const used = new Set();
+        const result = [];
+        HERO_TOP8_IDS.forEach((id) => {
+          const c = caseMap.get(id);
+          if (c && !used.has(id)) {
+            used.add(id);
+            result.push(c);
+          }
+        });
+
+        // Round-robin featured works with fast non-PNG covers across all 8 categories for slots 9..36
+        const catIds = DATA.categories.map((cat) => cat.id);
+        const buckets = new Map(catIds.map((cid) => [cid, []]));
+        DATA.cases.forEach((c) => {
+          if (used.has(c.id)) return;
+          const prev = c.preview_url || "assets/banner.svg";
+          const isFastThumb = prev !== "assets/banner.svg" && !/\.png(?:\?|$)/i.test(prev);
+          if (isFastThumb && (c.featured || isPlayableDemo(c) || c.prompt_id)) {
+            const b = buckets.get(c.category);
+            if (b) b.push(c);
+          }
+        });
+        let addedInRound = true;
+        while (result.length < 36 && addedInRound) {
+          addedInRound = false;
+          for (let i = 0; i < catIds.length && result.length < 36; i++) {
+            const b = buckets.get(catIds[i]);
+            if (b && b.length > 0) {
+              const pick = b.shift();
+              used.add(pick.id);
+              result.push(pick);
+              addedInRound = true;
+            }
+          }
+        }
+
+        // Append remaining non-PNG cases, then raw PNG cases so all 973 works remain present
+        const restFast = [];
+        const restHeavy = [];
+        DATA.cases.forEach((c) => {
+          if (used.has(c.id)) return;
+          if (/\.png(?:\?|$)/i.test(c.preview_url || "")) restHeavy.push(c);
+          else restFast.push(c);
+        });
+        return result.concat(restFast, restHeavy);
+      })();
+
+      const state = {
+        model: "ALL",
+        category: "ALL",
+        query: "",
+        onlyFeatured: false,
+        onlyPlayable: false,
+        onlyRepo: false,
+        onlyPrompt: false,
+        pageSize: 36,
+        visibleCount: 36
+      };
 
       function getNormalizedCheckoutPrices(cfg) {
         if (!cfg || cfg.enabled === false) return [];
@@ -499,26 +841,42 @@
       const activeSkillPrices = getNormalizedCheckoutPrices(tCfg);
       const skillSellingActive = activeSkillPrices.length > 0;
       const navSkillPillEl = document.getElementById("navSkillPackPill");
-      if (navSkillPillEl && !skillSellingActive) {
-        navSkillPillEl.style.display = "none";
+      if (navSkillPillEl) {
+        navSkillPillEl.style.display = skillSellingActive ? "" : "none";
       }
 
-      // Singleton hover video player (desktop fine-pointer only, 170ms delay, full decoder release on leave/modal)
+      // Singleton hover video player with session failure cache (distinguishes user mouseout cancel vs 403/error)
       const canHover = Boolean(window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches);
       const sharedHoverVideo = document.createElement("video");
       sharedHoverVideo.preload = "none";
       sharedHoverVideo.muted = true;
       sharedHoverVideo.loop = true;
       sharedHoverVideo.playsInline = true;
+      const failedVideoIds = new Set();
+      window.__FAILED_VIDEOS = failedVideoIds;
       let hoverTimer = null;
       let activeMediaEl = null;
+      let hoverAttemptToken = 0;
 
       const modalEl = document.getElementById("modalBackdrop");
       function isModalOpen() {
         return Boolean(modalEl.open || modalEl.classList.contains("fallback-open"));
       }
 
+      function markCardPreviewFailed(mediaEl) {
+        if (!mediaEl) return;
+        const cid = mediaEl.dataset.id;
+        if (cid) failedVideoIds.add(cid);
+        mediaEl.classList.remove("playing");
+        mediaEl.classList.add("preview-unavailable");
+        const hintEl = mediaEl.querySelector(".hover-hint");
+        if (hintEl) {
+          hintEl.textContent = mediaEl.dataset.playable === "1" ? "🎮 点此查看详情或试玩" : "↗ 预览受限 · 查看原帖";
+        }
+      }
+
       function stopHoverVideo() {
+        hoverAttemptToken += 1;
         if (hoverTimer) {
           clearTimeout(hoverTimer);
           hoverTimer = null;
@@ -527,6 +885,7 @@
           activeMediaEl.classList.remove("playing");
           activeMediaEl = null;
         }
+        sharedHoverVideo.onerror = null;
         sharedHoverVideo.pause();
         if (sharedHoverVideo.hasAttribute("src")) {
           sharedHoverVideo.removeAttribute("src");
@@ -537,22 +896,59 @@
         }
       }
 
-      function getFiltered() {
-        const q = state.query.trim().replace(/^@+/, "").toLowerCase();
-        return DATA.cases.filter((c) => {
-          if (state.model !== "ALL" && !c.models.includes(state.model)) return false;
-          if (state.category !== "ALL" && c.category !== state.category) return false;
-          if (state.onlyFeatured && !c.featured) return false;
-          if (state.onlyPlayable && !(isPlayableDemo(c) || isDirectRepo(c))) return false;
-          if (state.onlyPrompt && !c.prompt_id) return false;
-          if (q) {
-            const hay = `${c.title} ${c.description} ${c.author || ""} ${c.credited_creator || ""} ${(c.tech_stack || []).join(" ")}`.toLowerCase();
-            if (!hay.includes(q)) return false;
-          }
-          return true;
-        });
+      function tokenizeQuery(rawQ) {
+        const cleaned = String(rawQ || "").trim().toLowerCase();
+        if (!cleaned) return { phrase: "", tokens: [] };
+        const tokens = cleaned.split(/\s+/).map((t) => t.replace(/^@+/, "")).filter(Boolean);
+        const phrase = tokens.join(" ");
+        return { phrase, tokens };
       }
 
+      function matchesCase(c, qObj, opts) {
+        const o = opts || {};
+        if (!o.skipModel && state.model !== "ALL" && !c.models.includes(state.model)) return false;
+        if (!o.skipCategory && state.category !== "ALL" && c.category !== state.category) return false;
+        if (!o.skipFeatured && state.onlyFeatured && !c.featured) return false;
+        if (!o.skipPlayable && state.onlyPlayable && !isPlayableDemo(c)) return false;
+        if (!o.skipRepo && state.onlyRepo && !isDirectRepo(c)) return false;
+        if (!o.skipPrompt && state.onlyPrompt && !c.prompt_id) return false;
+        if (!o.skipQuery && qObj.tokens.length > 0) {
+          const hay = searchHayMap.get(c.id) || "";
+          for (let i = 0; i < qObj.tokens.length; i++) {
+            if (!hay.includes(qObj.tokens[i])) return false;
+          }
+        }
+        return true;
+      }
+
+      function getFiltered() {
+        const qObj = tokenizeQuery(state.query);
+        const hasAnyFilter = (
+          state.model !== "ALL" ||
+          state.category !== "ALL" ||
+          qObj.tokens.length > 0 ||
+          state.onlyFeatured ||
+          state.onlyPlayable ||
+          state.onlyRepo ||
+          state.onlyPrompt
+        );
+        const sourceList = hasAnyFilter ? DATA.cases : curatedCases;
+        const matched = sourceList.filter((c) => matchesCase(c, qObj));
+        if (qObj.tokens.length > 1) {
+          // Prioritize exact contiguous phrase matches ahead of multi-word scattered matches
+          const phraseHits = [];
+          const tokenHits = [];
+          matched.forEach((c) => {
+            const hay = searchHayMap.get(c.id) || "";
+            if (hay.includes(qObj.phrase)) phraseHits.push(c);
+            else tokenHits.push(c);
+          });
+          return phraseHits.concat(tokenHits);
+        }
+        return matched;
+      }
+
+      // Compute baseline model stats & media breakdown for footer
       const mCounts = { ALL: DATA.cases.length, Neon: 0, Carbon: 0, Hydrogen: 0, Argon: 0 };
       const primaryCounts = { Neon: 0, Carbon: 0, Hydrogen: 0, Argon: 0 };
       let customThumbsCnt = 0, videoWithBannerCnt = 0, bannerOnlyCnt = 0;
@@ -564,74 +960,156 @@
         else if (c.video_url) videoWithBannerCnt++;
         else bannerOnlyCnt++;
       });
-
       const freeRefCnt = DATA.free_prompt_ref_count || DATA.cases.filter((c) => c.prompt_id).length;
-      const freeDistinctCnt = DATA.free_prompt_distinct_count || promptMap.size;
-      const btnPromptEl = document.getElementById("btnPrompt");
-      if (btnPromptEl && freeRefCnt) {
-        btnPromptEl.textContent = `📝 免费 Prompt (${freeRefCnt} 引用 / ${freeDistinctCnt} 正文)`;
+      const freeDistinctCnt = DATA.free_prompt_distinct_count || freeRefCnt;
+
+      const footerNoteEl = document.getElementById("footerStatsNote");
+      if (footerNoteEl) {
+        footerNoteEl.textContent =
+          `全库共 ${DATA.cases.length} 件实机作品（${customThumbsCnt} 张独立缩略图 · ${videoWithBannerCnt} 件视频配主题封面 · ${bannerOnlyCnt} 件纯文本主题封面） · 免费公开 Prompt ${freeRefCnt} 条引用（${freeDistinctCnt} 份不同正文）`;
       }
 
       let controlsMounted = false;
       function ensureControlsMounted() {
         if (controlsMounted) return;
         controlsMounted = true;
+
         const tilesEl = document.getElementById("modelTiles");
         tilesEl.innerHTML = ["ALL", "Neon", "Carbon", "Hydrogen", "Argon"].map((m) => {
-          const info = ELEM_INFO[m];
-          const subTxt = m === "ALL"
-            ? `${mCounts[m]} 案例`
-            : `主 ${primaryCounts[m]} · 涉 ${mCounts[m]}`;
-          return `<button type="button" class="elem-tile" data-m="${esc(m)}" aria-pressed="false">
-            <span class="elem-sym">${esc(info.sym)}</span>
-            <div class="elem-meta"><strong>${esc(info.num)} · ${esc(info.label)}</strong><span class="tile-cnt">${esc(subTxt)}</span></div>
-          </button>`;
+          const lbl = m === "ALL" ? "全部模型" : m;
+          const dot = m === "ALL" ? "" : `<span class="m-dot dot-${esc(m)}" aria-hidden="true"></span>`;
+          const tip = m === "ALL"
+            ? `全部 ${mCounts.ALL} 件作品`
+            : `Gemini 4 ${m}：主模型 ${primaryCounts[m]} 件 · 参与 ${mCounts[m]} 件`;
+          return `<button type="button" class="model-pill" data-m="${esc(m)}" aria-pressed="false" title="${esc(tip)}">${dot}${esc(lbl)}</button>`;
         }).join("");
 
         const catBar = document.getElementById("catBar");
-        let catHtml = `<button type="button" class="pill" data-cat="ALL" aria-pressed="false">全部领域 <span class="count-badge">${DATA.cases.length}</span></button>`;
+        let catHtml = `<button type="button" class="cat-tab" data-cat="ALL" aria-label="全部领域" aria-pressed="false">全部 <span class="cat-cnt">${DATA.cases.length}</span></button>`;
         DATA.categories.forEach((cat) => {
-          catHtml += `<button type="button" class="pill" data-cat="${esc(cat.id)}" aria-pressed="false">${esc(cat.emoji)} ${esc(cat.title_zh)} <span class="count-badge">0</span></button>`;
+          const shortLbl = CAT_SHORT_LABELS[cat.id] || cat.title_zh;
+          catHtml += `<button type="button" class="cat-tab" data-cat="${esc(cat.id)}" aria-label="${esc(cat.title_zh)}" aria-pressed="false">${esc(shortLbl)} <span class="cat-cnt">0</span></button>`;
         });
         catBar.innerHTML = catHtml;
+
+        const mCatSel = document.getElementById("mobileCatSelect");
+        let optHtml = `<option value="ALL">全部领域 (${DATA.cases.length})</option>`;
+        DATA.categories.forEach((cat) => {
+          const shortLbl = CAT_SHORT_LABELS[cat.id] || cat.title_zh;
+          optHtml += `<option value="${esc(cat.id)}">${esc(shortLbl)} (0)</option>`;
+        });
+        mCatSel.innerHTML = optHtml;
       }
 
       function renderControls(filtered) {
         ensureControlsMounted();
-        // Update states & counts IN PLACE so keyboard focus never drops to document.body (M8)
-        document.querySelectorAll("#modelTiles .elem-tile").forEach((btn) => {
+        const qObj = tokenizeQuery(state.query);
+
+        // Update model pills & mobile select in place (preserves keyboard focus)
+        document.querySelectorAll("#modelTiles .model-pill").forEach((btn) => {
           const isAct = btn.dataset.m === state.model;
           btn.classList.toggle("active", isAct);
           btn.setAttribute("aria-pressed", String(isAct));
         });
+        const mModSel = document.getElementById("mobileModelSelect");
+        if (mModSel) {
+          mModSel.value = state.model;
+          mModSel.options[0].textContent = state.model === "ALL" ? "模型 ▾" : "全部模型";
+        }
 
-        document.querySelectorAll("#catBar .pill").forEach((btn) => {
+        // Faceted category counts (apply query, model, and quick toggles; exclude category itself)
+        const catCounts = { ALL: 0 };
+        DATA.categories.forEach((cat) => { catCounts[cat.id] = 0; });
+        DATA.cases.forEach((c) => {
+          if (matchesCase(c, qObj, { skipCategory: true })) {
+            catCounts.ALL += 1;
+            if (catCounts[c.category] !== undefined) catCounts[c.category] += 1;
+          }
+        });
+
+        document.querySelectorAll("#catBar .cat-tab").forEach((btn) => {
           const cid = btn.dataset.cat;
           const isAct = cid === state.category;
           btn.classList.toggle("active", isAct);
           btn.setAttribute("aria-pressed", String(isAct));
-          const badge = btn.querySelector(".count-badge");
-          if (badge) {
-            const cnt = cid === "ALL"
-              ? DATA.cases.filter((c) => state.model === "ALL" || c.models.includes(state.model)).length
-              : DATA.cases.filter((c) => c.category === cid && (state.model === "ALL" || c.models.includes(state.model))).length;
-            badge.textContent = String(cnt);
-          }
+          const badge = btn.querySelector(".cat-cnt");
+          if (badge) badge.textContent = String(catCounts[cid] || 0);
         });
 
-        document.getElementById("btnFeatured").classList.toggle("active", state.onlyFeatured);
-        document.getElementById("btnPlayable").classList.toggle("active", state.onlyPlayable);
-        document.getElementById("btnPrompt").classList.toggle("active", state.onlyPrompt);
+        const mCatSel = document.getElementById("mobileCatSelect");
+        if (mCatSel) {
+          Array.from(mCatSel.options).forEach((opt) => {
+            const cid = opt.value;
+            const lbl = cid === "ALL" ? "全部领域" : (CAT_SHORT_LABELS[cid] || cid);
+            opt.textContent = `${lbl} (${catCounts[cid] || 0})`;
+          });
+          mCatSel.value = state.category;
+        }
 
-        const hasFilter = state.model !== "ALL" || state.category !== "ALL" || state.query || state.onlyFeatured || state.onlyPlayable || state.onlyPrompt;
-        document.getElementById("btnReset").style.display = hasFilter ? "inline-flex" : "none";
+        // Faceted toggle counts & aria-pressed states
+        let featCnt = 0, playCnt = 0, repoCnt = 0, promptCnt = 0;
+        DATA.cases.forEach((c) => {
+          if (matchesCase(c, qObj, { skipFeatured: true }) && c.featured) featCnt++;
+          if (matchesCase(c, qObj, { skipPlayable: true }) && isPlayableDemo(c)) playCnt++;
+          if (matchesCase(c, qObj, { skipRepo: true }) && isDirectRepo(c)) repoCnt++;
+          if (matchesCase(c, qObj, { skipPrompt: true }) && c.prompt_id) promptCnt++;
+        });
 
-        document.getElementById("resultSummary").innerHTML =
-          `当前匹配 <strong>${filtered.length}</strong> 个案例（全库 ${DATA.cases.length} 个：${customThumbsCnt} 张作品缩略图 · ${videoWithBannerCnt} 个仅视频配横幅 · ${bannerOnlyCnt} 个仅通用横幅）`;
+        const syncToggle = (btnId, cntId, activeVal, countVal) => {
+          const btn = document.getElementById(btnId);
+          const cntEl = document.getElementById(cntId);
+          if (btn) {
+            btn.classList.toggle("active", activeVal);
+            btn.setAttribute("aria-pressed", String(activeVal));
+          }
+          if (cntEl) cntEl.textContent = String(countVal);
+        };
+        syncToggle("btnFeatured", "cntFeatured", state.onlyFeatured, featCnt);
+        syncToggle("btnPlayable", "cntPlayable", state.onlyPlayable, playCnt);
+        syncToggle("btnRepo", "cntRepo", state.onlyRepo, repoCnt);
+        syncToggle("btnPrompt", "cntPrompt", state.onlyPrompt, promptCnt);
+
+        const hasFilter = (
+          state.model !== "ALL" ||
+          state.category !== "ALL" ||
+          Boolean(state.query.trim()) ||
+          state.onlyFeatured ||
+          state.onlyPlayable ||
+          state.onlyRepo ||
+          state.onlyPrompt
+        );
+        document.getElementById("btnReset").style.display = hasFilter ? "inline-block" : "none";
+        document.getElementById("btnMobileReset").style.display = hasFilter ? "inline-block" : "none";
+
+        const clearBtn = document.getElementById("btnClearSearch");
+        if (clearBtn && kbdEl) {
+          const hasText = Boolean(state.query.length > 0 || document.getElementById("searchInput").value.length > 0);
+          clearBtn.style.display = hasText ? "inline-flex" : "none";
+          kbdEl.classList.toggle("visible", !hasText);
+        }
+
+        const summaryTxt = `${filtered.length} 件作品`;
+        document.getElementById("resultSummary").textContent = summaryTxt;
+        document.getElementById("mobileResultSummary").textContent = summaryTxt;
+      }
+
+      function buildResponsiveImgAttrs(previewSrc) {
+        // 1. Local WebP thumbs with 480w / 800w pair
+        if (/^assets\/thumbs\/.+-800\.webp$/.test(previewSrc)) {
+          const w480 = previewSrc.replace(/-800\.webp$/, "-480.webp");
+          return `src="${esc(previewSrc)}" srcset="${esc(w480)} 480w, ${esc(previewSrc)} 800w" sizes="(max-width: 768px) 92vw, (max-width: 1240px) 31vw, 330px"`;
+        }
+        // 2. X/Twitter pbs.twimg.com/media/*.jpg supports native small (680w) & medium (1200w) variants
+        if (/^https:\/\/pbs\.twimg\.com\/media\/[A-Za-z0-9_-]+\.(?:jpg|png)$/i.test(previewSrc)) {
+          return `src="${esc(previewSrc)}?name=small" srcset="${esc(previewSrc)}?name=small 480w, ${esc(previewSrc)}?name=medium 800w" sizes="(max-width: 768px) 92vw, (max-width: 1240px) 31vw, 330px"`;
+        }
+        return `src="${esc(previewSrc)}"`;
       }
 
       function renderCardHtml(c) {
-        const badges = c.models.map((m) => `<span class="m-chip m-${esc(m)}">${esc(m)}</span>`).join("");
+        const badges = c.models.map((m) =>
+          `<span class="m-chip m-${esc(m)}"><span class="m-dot dot-${esc(m)}" aria-hidden="true"></span>${esc(m)}</span>`
+        ).join("");
         const demoUrl = safeUrl(c.demo_url, "external_nav");
         const demoKind = c.demo_kind || "playable";
         const playableOk = Boolean(demoUrl && demoKind === "playable");
@@ -639,16 +1117,28 @@
         const repoKind = c.repo_kind || "direct";
         const postUrl = safeUrl(c.url, "external_nav") || "#";
         const videoUrl = safeUrl(c.video_url, "remote_media");
-        const previewSrc = safeUrl(c.preview_url, "remote_media") || "assets/banner.svg";
-        const liveBadge = playableOk ? `<span class="live-pill">🕹️ 可试玩</span>` : "";
-        const hoverHint = (canHover && videoUrl) ? `<span class="hover-hint">▶ 悬停预览</span>` : "";
-        const techChips = (c.tech_stack || []).slice(0, 3).map((t) =>
+        const rawPreview = safeUrl(c.preview_url, "remote_media");
+        const useGenCover = !rawPreview || rawPreview === "assets/banner.svg";
+        const isVidFailed = failedVideoIds.has(c.id);
+
+        let hoverHintHtml = "";
+        if (canHover && videoUrl) {
+          const hintLbl = isVidFailed
+            ? (playableOk ? "🎮 点此查看详情或试玩" : "↗ 预览受限 · 查看原帖")
+            : "▶ 预览";
+          hoverHintHtml = `<span class="hover-hint">${esc(hintLbl)}</span>`;
+        }
+
+        const techChips = (c.tech_stack || []).slice(0, 2).map((t) =>
           `<button type="button" class="tech-tag" data-tech="${esc(t)}">${esc(t)}</button>`
         ).join("");
         const authorClean = String(c.author || "").replace(/^@+/, "");
         const credNote = c.credited_creator ? ` <span style="font-size:11px;color:#94a3b8;">(原作: ${esc(c.credited_creator)})</span>` : "";
+        const authorHref = isGitHubSourceUrl(c.url)
+          ? `https://github.com/${esc(encodeURIComponent(authorClean))}`
+          : `https://x.com/${esc(encodeURIComponent(authorClean))}`;
         const authorHtml = authorClean
-          ? `<a class="card-author" href="https://x.com/${esc(encodeURIComponent(authorClean))}" target="_blank" rel="noopener">@${esc(authorClean)}</a>${credNote}`
+          ? `<a class="card-author" href="${authorHref}" target="_blank" rel="noopener">@${esc(authorClean)}</a>${credNote}`
           : "";
         const hasTeaser = Boolean(!c.prompt_id && skillSellingActive && teaserMap.has(c.id));
         const primaryHref = playableOk ? demoUrl : postUrl;
@@ -656,41 +1146,113 @@
         let demoBtnHtml = "";
         if (demoUrl) {
           if (demoKind === "benchmark") {
-            demoBtnHtml = `<a class="btn" href="${esc(demoUrl)}" target="_blank" rel="noopener">📊 查看榜单</a>`;
+            demoBtnHtml = `<a class="btn" href="${esc(demoUrl)}" target="_blank" rel="noopener">📊 榜单 ↗</a>`;
           } else if (demoKind === "hub") {
-            demoBtnHtml = `<a class="btn" href="${esc(demoUrl)}" target="_blank" rel="noopener">🗂️ 测试集主页</a>`;
+            demoBtnHtml = `<a class="btn" href="${esc(demoUrl)}" target="_blank" rel="noopener">🗂️ 主页 ↗</a>`;
           } else {
-            demoBtnHtml = `<a class="btn btn-play" href="${esc(demoUrl)}" target="_blank" rel="noopener">🕹️ 立即试玩</a>`;
+            demoBtnHtml = `<a class="btn btn-play" href="${esc(demoUrl)}" target="_blank" rel="noopener">🎮 立即试玩 ↗</a>`;
           }
         }
-        const repoBtnLbl = repoKind === "shared_tool" ? "🛠️ 共用技能库" : "📦 源码";
+        const hasDirectRepoBtn = Boolean(repoUrl && c.repo_url !== c.url);
+        const repoBtnLbl = repoKind === "shared_tool" ? "🛠️ 技能库" : "&lt;/&gt; 源码";
+        const postLinkLbl = isGitHubSourceUrl(c.url) ? "仓库 ↗" : "原帖 ↗";
+
+        const mediaInnerHtml = useGenCover
+          ? buildGeneratedCoverHtml(c)
+          : `<img ${buildResponsiveImgAttrs(rawPreview)} width="640" height="360" alt="${esc(c.title)}" loading="lazy" decoding="async">`;
+
+        const detailBtnLabel = demoBtnHtml ? "作品详情" : (videoUrl ? "▷ 观看预览" : "作品详情");
 
         return `<article class="card" data-id="${esc(c.id)}">
-          <button type="button" class="card-media" data-video="${esc(videoUrl)}" data-id="${esc(c.id)}" aria-label="查看 ${esc(c.title)} 详情">
-            <img src="${esc(previewSrc)}" alt="${esc(c.title)}" loading="lazy">
+          <button type="button" class="card-media${isVidFailed ? " preview-unavailable" : ""}" data-video="${esc(videoUrl)}" data-id="${esc(c.id)}" data-playable="${playableOk ? "1" : "0"}" aria-label="查看 ${esc(c.title)} 详情">
+            ${mediaInnerHtml}
             <div class="media-badges">
               <div class="model-group">${badges}</div>
-              ${liveBadge}
             </div>
-            ${hoverHint}
+            ${hoverHintHtml}
           </button>
           <div class="card-body">
-            <h3 class="card-title"><a href="${esc(primaryHref)}" target="_blank" rel="noopener">${esc(c.title)}</a></h3>
-            <div class="card-sub">${authorHtml} ${techChips}</div>
+            <h3 class="card-title"><a href="${esc(primaryHref)}" target="_blank" rel="noopener" title="${esc(c.title)}">${esc(c.title)}</a></h3>
+            <div class="card-sub">${authorHtml}${techChips ? ` · ${techChips}` : ""}</div>
             <p class="card-desc">${esc(c.description)}</p>
             <div class="card-actions">
-              ${demoBtnHtml}
-              <button type="button" class="btn btn-detail" data-id="${esc(c.id)}">${videoUrl ? "🎬 影院预览" : "🔍 详情"}</button>
-              <a class="btn" href="${esc(postUrl)}" target="_blank" rel="noopener">↗ 原帖</a>
-              ${repoUrl && c.repo_url !== c.url ? `<a class="btn" href="${esc(repoUrl)}" target="_blank" rel="noopener">${repoBtnLbl}</a>` : ""}
-              ${c.prompt_id ? `<button type="button" class="btn btn-prompt btn-detail" data-id="${esc(c.id)}">📝 免费 Prompt</button>` : (hasTeaser ? `<button type="button" class="btn btn-skill btn-detail" data-id="${esc(c.id)}">✨ 复刻配方</button>` : "")}
+              <div class="card-actions-left">
+                ${demoBtnHtml}
+                ${c.prompt_id ? `<button type="button" class="btn btn-prompt btn-open-prompt" data-id="${esc(c.id)}">📄 Prompt</button>` : `<button type="button" class="btn btn-detail" data-id="${esc(c.id)}">${detailBtnLabel}</button>`}
+                ${c.prompt_id && !demoBtnHtml ? `<button type="button" class="btn btn-detail" data-id="${esc(c.id)}">详情</button>` : ""}
+                ${hasDirectRepoBtn ? `<a class="btn" href="${esc(repoUrl)}" target="_blank" rel="noopener">${repoBtnLbl}</a>` : ""}
+                ${hasTeaser ? `<button type="button" class="btn btn-skill btn-detail" data-id="${esc(c.id)}">✨ 配方</button>` : ""}
+              </div>
+              <a class="ext-link" href="${esc(postUrl)}" target="_blank" rel="noopener">${postLinkLbl}</a>
             </div>
           </div>
         </article>`;
       }
 
+      function buildEmptyStateHtml() {
+        const qObj = tokenizeQuery(state.query);
+        const qTrim = state.query.trim();
+        const relaxCandidates = [];
+
+        if (state.onlyPrompt) {
+          const cnt = DATA.cases.filter((c) => matchesCase(c, qObj, { skipPrompt: true })).length;
+          if (cnt > 0) relaxCandidates.push({ key: "onlyPrompt", count: cnt, note: qTrim ? `「${qTrim}」已收录，暂无公开 Prompt。` : "当前组合下暂无带公开 Prompt 的作品。", btn: `取消 Prompt 筛选，查看 ${cnt} 件作品 →` });
+        }
+        if (state.onlyPlayable) {
+          const cnt = DATA.cases.filter((c) => matchesCase(c, qObj, { skipPlayable: true })).length;
+          if (cnt > 0) relaxCandidates.push({ key: "onlyPlayable", count: cnt, note: qTrim ? `「${qTrim}」已收录，暂未附在线试玩地址。` : "当前组合下暂无在线可试玩作品。", btn: `取消「可试玩」筛选，查看 ${cnt} 件作品 →` });
+        }
+        if (state.onlyRepo) {
+          const cnt = DATA.cases.filter((c) => matchesCase(c, qObj, { skipRepo: true })).length;
+          if (cnt > 0) relaxCandidates.push({ key: "onlyRepo", count: cnt, note: qTrim ? `「${qTrim}」已收录，暂未附独立开源仓库。` : "当前组合下暂无独立源码仓库作品。", btn: `取消「源码」筛选，查看 ${cnt} 件作品 →` });
+        }
+        if (state.onlyFeatured) {
+          const cnt = DATA.cases.filter((c) => matchesCase(c, qObj, { skipFeatured: true })).length;
+          if (cnt > 0) relaxCandidates.push({ key: "onlyFeatured", count: cnt, note: "匹配的案例位于完整扩展归档中（非首页精选）。", btn: `取消「精选」限制，查看 ${cnt} 件作品 →` });
+        }
+        if (state.category !== "ALL") {
+          const cnt = DATA.cases.filter((c) => matchesCase(c, qObj, { skipCategory: true })).length;
+          if (cnt > 0) {
+            const catLbl = CAT_SHORT_LABELS[state.category] || state.category;
+            relaxCandidates.push({ key: "category", count: cnt, note: `当前限定在「${catLbl}」领域，其他领域有匹配结果。`, btn: `切换到全部领域，查看 ${cnt} 件作品 →` });
+          }
+        }
+        if (state.model !== "ALL") {
+          const cnt = DATA.cases.filter((c) => matchesCase(c, qObj, { skipModel: true })).length;
+          if (cnt > 0) relaxCandidates.push({ key: "model", count: cnt, note: `当前限定在 Gemini 4 ${state.model}，其他模型有匹配结果。`, btn: `切换到全部模型，查看 ${cnt} 件作品 →` });
+        }
+
+        const primary = relaxCandidates[0];
+        const descText = primary
+          ? primary.note
+          : (qTrim ? `未找到同时包含「${qTrim}」且符合当前筛选条件的作品。` : "当前多个筛选条件交集为空，请尝试放宽部分筛选。");
+
+        const rescueBtns = relaxCandidates.slice(0, 2).map((rc) =>
+          `<button type="button" class="btn-rescue" data-relax="${esc(rc.key)}">${esc(rc.btn)}</button>`
+        ).join("");
+
+        return `<div class="empty-state">
+          <div class="empty-icon" aria-hidden="true">🔍</div>
+          <div class="empty-title">没有符合条件的作品</div>
+          <p class="empty-desc">${esc(descText)}</p>
+          <div class="rescue-actions">
+            ${rescueBtns}
+            <button type="button" class="btn" data-relax="ALL">重置全部筛选</button>
+          </div>
+        </div>`;
+      }
+
       function renderGrid(filtered, appendFrom) {
         const grid = document.getElementById("cardGrid");
+        const loadWrap = document.getElementById("loadMoreWrap");
+
+        if (filtered.length === 0) {
+          stopHoverVideo();
+          grid.innerHTML = buildEmptyStateHtml();
+          loadWrap.style.display = "none";
+          return;
+        }
+
         const start = typeof appendFrom === "number" && appendFrom > 0 ? appendFrom : 0;
         const slice = filtered.slice(start, state.visibleCount);
         if (start === 0) {
@@ -700,20 +1262,21 @@
           grid.insertAdjacentHTML("beforeend", slice.map(renderCardHtml).join(""));
         }
 
-        const loadWrap = document.getElementById("loadMoreWrap");
         if (filtered.length > state.visibleCount) {
           loadWrap.style.display = "block";
           document.getElementById("btnLoadMore").textContent =
-            `加载更多（剩余 ${filtered.length - state.visibleCount} 个案例）`;
+            `加载更多（剩余 ${filtered.length - state.visibleCount} 件作品）`;
         } else {
           loadWrap.style.display = "none";
         }
       }
 
-      function copyTextWithFallback(text, btn) {
+      function copyTextWithFallback(text, btn, idleLabel, okLabel) {
+        const restoreLbl = idleLabel || "📋 一键复制完整 Prompt";
+        const successLbl = okLabel || "✅ 已复制到剪贴板！";
         const showOk = () => {
-          btn.textContent = "✅ 已复制到剪贴板！";
-          setTimeout(() => { btn.textContent = "📋 一键复制完整 Prompt"; }, 1800);
+          btn.textContent = successLbl;
+          setTimeout(() => { btn.textContent = restoreLbl; }, 1800);
         };
         const fallbackCopy = () => {
           try {
@@ -728,8 +1291,8 @@
             document.body.removeChild(ta);
             if (ok) { showOk(); return; }
           } catch (err) { /* ignore */ }
-          btn.textContent = "⚠️ 请手动全选下方文本复制";
-          setTimeout(() => { btn.textContent = "📋 一键复制完整 Prompt"; }, 2400);
+          btn.textContent = "⚠️ 请手动复制";
+          setTimeout(() => { btn.textContent = restoreLbl; }, 2200);
         };
         if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
           navigator.clipboard.writeText(text).then(showOk).catch(fallbackCopy);
@@ -738,11 +1301,39 @@
         }
       }
 
+      // Deep-link URL ?case=<id> synchronization & browser back/forward history management
+      let activeModalCaseId = null;
+      let suppressUrlClearOnClose = false;
+
+      function buildCaseShareUrl(caseId) {
+        try {
+          const u = new URL(window.location.href);
+          if (caseId) u.searchParams.set("case", caseId);
+          else u.searchParams.delete("case");
+          return u.toString();
+        } catch (e) {
+          return caseId ? `?case=${encodeURIComponent(caseId)}` : window.location.pathname;
+        }
+      }
+
+      function syncUrlCaseParam(caseId, replace) {
+        try {
+          const u = new URL(window.location.href);
+          const cur = u.searchParams.get("case");
+          if ((caseId || null) === (cur || null)) return;
+          if (caseId) u.searchParams.set("case", caseId);
+          else u.searchParams.delete("case");
+          const nextHref = u.pathname + u.search + u.hash;
+          if (replace) history.replaceState({ caseId: caseId || null }, "", nextHref);
+          else history.pushState({ caseId: caseId || null }, "", nextHref);
+        } catch (e) { /* file:// environments with strict origin policies ignore pushState errors */ }
+      }
+
       let lastOpenerEl = null;
       let modalGeneration = 0;
       let savedBodyOverflow = null;
       const bgRegions = [
-        document.querySelector("header.hero"),
+        document.querySelector("header.topbar"),
         document.querySelector(".toolbar-wrap"),
         document.querySelector("main.container")
       ].filter(Boolean);
@@ -770,15 +1361,19 @@
       }
 
       function finalizeModalClose(expectedGen) {
-        // Ignore stale async `close` events if a new modal generation has already opened (M8)!
         if (typeof expectedGen === "number" && expectedGen !== modalGeneration) return;
         if (isModalOpen()) return;
+        activeModalCaseId = null;
         pauseAndClearModalBody();
         setBackgroundInert(false);
         if (savedBodyOverflow !== null) {
           document.body.style.overflow = savedBodyOverflow;
           savedBodyOverflow = null;
         }
+        if (!suppressUrlClearOnClose) {
+          syncUrlCaseParam(null, false);
+        }
+        suppressUrlClearOnClose = false;
         const opener = lastOpenerEl;
         lastOpenerEl = null;
         if (opener && typeof opener.focus === "function" && document.contains(opener)) {
@@ -786,9 +1381,38 @@
         }
       }
 
-      function openModal(caseId, openerEl) {
+      function attachModalVideoErrorFallback(c, previewUrl) {
+        const modalVid = document.getElementById("modalVideoPlayer");
+        if (!modalVid) return;
+        modalVid.addEventListener("error", () => {
+          const wrap = document.getElementById("modalMediaWrap");
+          if (!wrap) return;
+          failedVideoIds.add(c.id);
+          modalVid.pause();
+          modalVid.removeAttribute("src");
+          modalVid.load();
+          const fallbackVisual = (!previewUrl || previewUrl === "assets/banner.svg")
+            ? `<div style="width:100%;max-width:560px;aspect-ratio:16/9;">${buildGeneratedCoverHtml(c)}</div>`
+            : `<img src="${esc(previewUrl)}" alt="${esc(c.title)}">`;
+          wrap.innerHTML = `${fallbackVisual}<div class="video-err-note">⚠️ 外部实机视频源在当前网络受限（如防盗链 403），已保留预览画面；请点击下方按钮访问原帖或直接试玩。</div>`;
+        }, { once: true });
+      }
+
+      function openModal(caseId, openerEl, opts) {
+        const options = opts || {};
+        const mode = options.mode || "preview";
+        const fromHistory = Boolean(options.fromHistory);
         const c = caseMap.get(caseId);
         if (!c) return;
+
+        // If this case has a public prompt and data/prompts.js hasn't loaded yet, fetch it first!
+        if (c.prompt_id && !promptMap.has(c.prompt_id) && !options._promptsChecked) {
+          ensurePromptsLoaded(() => {
+            openModal(caseId, openerEl, Object.assign({}, options, { _promptsChecked: true }));
+          });
+          return;
+        }
+
         stopHoverVideo();
         const wasAlreadyOpen = isModalOpen();
         if (savedBodyOverflow === null) {
@@ -798,13 +1422,17 @@
           lastOpenerEl = openerEl || document.activeElement;
         }
         modalGeneration += 1;
+        activeModalCaseId = c.id;
+        if (!fromHistory) {
+          syncUrlCaseParam(c.id, wasAlreadyOpen);
+        }
         pauseAndClearModalBody();
 
         const pInfo = c.prompt_id ? promptMap.get(c.prompt_id) : null;
         const tInfo = (!pInfo && skillSellingActive) ? teaserMap.get(c.id) : null;
 
         document.getElementById("modalTitle").innerHTML =
-          `${c.models.map((m) => `<span class="m-chip m-${esc(m)}" style="margin-right:6px;">${esc(m)}</span>`).join("")} ${esc(c.title)}`;
+          `${c.models.map((m) => `<span class="m-chip m-${esc(m)}" style="margin-right:6px;"><span class="m-dot dot-${esc(m)}"></span>${esc(m)}</span>`).join("")} ${esc(c.title)}`;
 
         const videoUrl = safeUrl(c.video_url, "remote_media");
         const previewUrl = safeUrl(c.preview_url, "remote_media") || "assets/banner.svg";
@@ -813,24 +1441,39 @@
         const repoUrl = safeUrl(c.repo_url, "external_nav");
         const repoKind = c.repo_kind || "direct";
         const authorClean = String(c.author || "creator").replace(/^@+/, "");
-        const postBtnLabel = c.credited_creator
-          ? `↗ 访问发帖人 X 原帖 (@${esc(authorClean)} · 原作/演示: ${esc(c.credited_creator)})`
-          : `↗ 访问作者 X 原帖 (@${esc(authorClean)})`;
-        const mediaHtml = videoUrl
-          ? `<div class="modal-video-wrap" id="modalMediaWrap"><video id="modalVideoPlayer" src="${esc(videoUrl)}" poster="${esc(previewUrl)}" controls autoplay loop playsinline></video></div>`
-          : `<div class="modal-video-wrap" id="modalMediaWrap"><img src="${esc(previewUrl)}" alt="${esc(c.title)}"></div>`;
+        const isGhPost = isGitHubSourceUrl(c.url);
+        const postBtnLabel = isGhPost
+          ? `📦 查看项目仓库 (@${esc(authorClean)})`
+          : (c.credited_creator
+              ? `↗ 访问发帖人 X 原帖 (@${esc(authorClean)} · 原作: ${esc(c.credited_creator)})`
+              : `↗ 访问作者 X 原帖 (@${esc(authorClean)})`);
+
+        const promptFirst = Boolean(mode === "prompt" && (pInfo || c.prompt_id));
+
+        let mediaHtml = "";
+        if (promptFirst && videoUrl) {
+          mediaHtml = `<div class="deferred-video-box" id="deferredVideoWrap">
+            <span style="font-size:12.5px;color:var(--text-muted);">🎬 已为你优先置顶完整 Prompt 正文（未自动加载视频以节省流量）</span>
+            <button type="button" class="btn" id="btnExpandVideo">▶ 展开加载实机演示视频</button>
+          </div>`;
+        } else if (videoUrl) {
+          const posterAttr = previewUrl !== "assets/banner.svg" ? ` poster="${esc(previewUrl)}"` : "";
+          mediaHtml = `<div class="modal-video-wrap" id="modalMediaWrap"><video id="modalVideoPlayer" src="${esc(videoUrl)}"${posterAttr} controls autoplay loop playsinline></video></div>`;
+        } else if (previewUrl !== "assets/banner.svg") {
+          mediaHtml = `<div class="modal-video-wrap" id="modalMediaWrap"><img src="${esc(previewUrl)}" alt="${esc(c.title)}"></div>`;
+        }
 
         let demoModalBtn = "";
         if (demoUrl) {
           if (demoKind === "benchmark") {
-            demoModalBtn = `<a class="btn" href="${esc(demoUrl)}" target="_blank" rel="noopener">📊 查看评测排行榜</a>`;
+            demoModalBtn = `<a class="btn" href="${esc(demoUrl)}" target="_blank" rel="noopener">📊 查看评测排行榜 ↗</a>`;
           } else if (demoKind === "hub") {
-            demoModalBtn = `<a class="btn" href="${esc(demoUrl)}" target="_blank" rel="noopener">🗂️ 打开作者测试集主页</a>`;
+            demoModalBtn = `<a class="btn" href="${esc(demoUrl)}" target="_blank" rel="noopener">🗂️ 打开作者测试集主页 ↗</a>`;
           } else {
-            demoModalBtn = `<a class="btn btn-play" href="${esc(demoUrl)}" target="_blank" rel="noopener">🕹️ 在新标签页启动在线试玩</a>`;
+            demoModalBtn = `<a class="btn btn-play" href="${esc(demoUrl)}" target="_blank" rel="noopener">🎮 在新标签页启动在线试玩 ↗</a>`;
           }
         }
-        const repoModalLbl = repoKind === "shared_tool" ? "🛠️ 查看共用技能仓库" : "📦 查看开源源码仓库";
+        const repoModalLbl = repoKind === "shared_tool" ? "🛠️ 查看共用技能仓库" : "&lt;/&gt; 查看开源源码仓库";
 
         let promptHtml = "";
         if (pInfo) {
@@ -843,13 +1486,17 @@
           promptHtml = `
           <div class="prompt-box">
             <div class="prompt-hdr">
-              <strong>📝 公开原版内容（免费）：${esc(pInfo.title)}</strong>
+              <strong>📄 公开原版 Prompt（免费）：${esc(pInfo.title)}</strong>
               <button type="button" class="btn btn-prompt" id="btnCopyPrompt">📋 一键复制完整 Prompt</button>
             </div>
             ${kindBadge}
             ${pInfo.tip ? `<p class="prompt-tip">💡 复用看点：${esc(pInfo.tip)}</p>` : ""}
             ${evLine}
             <pre class="prompt-pre" id="promptRawText">${esc(pInfo.prompt)}</pre>
+          </div>`;
+        } else if (c.prompt_id) {
+          promptHtml = `<div class="prompt-box">
+            <p style="font-size:13px;color:#ddd6fe;">📄 该作品包含公开原版 Prompt，请前往 <a href="prompts/community-prompts.md#${esc(c.prompt_id)}" style="color:#93c5fd;text-decoration:underline;">社区公开 Prompt 原文库</a> 查看。</p>
           </div>`;
         } else if (tInfo) {
           const priceLabel = activeSkillPrices.join(" / ");
@@ -870,53 +1517,63 @@
           </div>`;
         }
 
-        document.getElementById("modalBody").innerHTML = `
-          ${mediaHtml}
-          <p style="font-size:14.5px;color:#e2e8f0;">${esc(c.description)}</p>
-          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        const actionsBarHtml = `
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
             ${demoModalBtn}
             <a class="btn" href="${esc(safeUrl(c.url, "external_nav") || "#")}" target="_blank" rel="noopener">${postBtnLabel}</a>
             ${repoUrl && c.repo_url !== c.url ? `<a class="btn" href="${esc(repoUrl)}" target="_blank" rel="noopener">${repoModalLbl}</a>` : ""}
-          </div>
-          ${promptHtml}
-        `;
+            <button type="button" class="btn" id="btnCopyShareLink">🔗 复制作品链接</button>
+          </div>`;
 
-        const modalVid = document.getElementById("modalVideoPlayer");
-        if (modalVid) {
-          modalVid.addEventListener("error", () => {
-            const wrap = document.getElementById("modalMediaWrap");
+        document.getElementById("modalBody").innerHTML = promptFirst
+          ? `${promptHtml}<p style="font-size:14px;color:#e2e8f0;">${esc(c.description)}</p>${actionsBarHtml}${mediaHtml}`
+          : `${mediaHtml}<p style="font-size:14px;color:#e2e8f0;">${esc(c.description)}</p>${actionsBarHtml}${promptHtml}`;
+
+        attachModalVideoErrorFallback(c, previewUrl);
+
+        const expandVidBtn = document.getElementById("btnExpandVideo");
+        if (expandVidBtn && videoUrl) {
+          expandVidBtn.onclick = () => {
+            const wrap = document.getElementById("deferredVideoWrap");
             if (!wrap) return;
-            modalVid.pause();
-            modalVid.removeAttribute("src");
-            modalVid.load();
-            wrap.innerHTML = `<img src="${esc(previewUrl)}" alt="${esc(c.title)}"><div class="video-err-note">⚠️ 外部实机视频源暂不可达，已切换为预览截图；请点击下方链接访问原帖观看原片。</div>`;
-          }, { once: true });
+            const posterAttr = previewUrl !== "assets/banner.svg" ? ` poster="${esc(previewUrl)}"` : "";
+            wrap.outerHTML = `<div class="modal-video-wrap" id="modalMediaWrap"><video id="modalVideoPlayer" src="${esc(videoUrl)}"${posterAttr} controls autoplay loop playsinline></video></div>`;
+            attachModalVideoErrorFallback(c, previewUrl);
+          };
         }
 
         const copyBtn = document.getElementById("btnCopyPrompt");
         if (copyBtn && pInfo) {
-          copyBtn.onclick = () => copyTextWithFallback(pInfo.prompt, copyBtn);
+          copyBtn.onclick = () => copyTextWithFallback(pInfo.prompt, copyBtn, "📋 一键复制完整 Prompt", "✅ 已复制完整 Prompt！");
+        }
+
+        const shareBtn = document.getElementById("btnCopyShareLink");
+        if (shareBtn) {
+          shareBtn.onclick = () => copyTextWithFallback(buildCaseShareUrl(c.id), shareBtn, "🔗 复制作品链接", "✅ 作品直链已复制！");
         }
 
         document.body.style.overflow = "hidden";
         const closeBtnEl = document.getElementById("modalClose");
+        const focusTarget = (promptFirst && copyBtn) ? copyBtn : closeBtnEl;
         if (typeof modalEl.showModal === "function") {
           if (!modalEl.open) modalEl.showModal();
-          if (closeBtnEl) closeBtnEl.focus({ preventScroll: true });
+          if (focusTarget) focusTarget.focus({ preventScroll: true });
         } else {
           modalEl.classList.add("fallback-open");
           modalEl.setAttribute("role", "dialog");
           modalEl.setAttribute("aria-modal", "true");
           setBackgroundInert(true);
-          if (closeBtnEl) closeBtnEl.focus({ preventScroll: true });
+          if (focusTarget) focusTarget.focus({ preventScroll: true });
         }
       }
 
-      function closeModal() {
+      function closeModal(opts) {
+        if (opts && opts.fromHistory) {
+          suppressUrlClearOnClose = true;
+        }
         const genAtClose = modalGeneration;
         if (modalEl.open && typeof modalEl.close === "function") {
           modalEl.close();
-          // Also guard in case browser fires `close` asynchronously after a synchronous reopen
           setTimeout(() => finalizeModalClose(genAtClose), 0);
         } else if (modalEl.classList.contains("fallback-open")) {
           modalEl.classList.remove("fallback-open");
@@ -929,44 +1586,121 @@
         finalizeModalClose(modalGeneration);
       });
 
-      function update() {
+      window.addEventListener("popstate", () => {
+        const curCase = new URLSearchParams(window.location.search).get("case");
+        if (curCase && /^[a-z0-9-]{1,80}$/.test(curCase) && caseMap.has(curCase)) {
+          if (activeModalCaseId !== curCase || !isModalOpen()) {
+            openModal(curCase, null, { fromHistory: true });
+          }
+        } else if (isModalOpen()) {
+          closeModal({ fromHistory: true });
+        }
+      });
+
+      function scrollResultsIntoViewIfNeeded() {
+        const mainEl = document.getElementById("mainContainer");
+        const barEl = document.getElementById("stickyToolbar");
+        if (!mainEl) return;
+        const barH = barEl ? barEl.offsetHeight : 90;
+        const targetTop = Math.max(0, mainEl.offsetTop - barH - 4);
+        if (window.scrollY > targetTop + 40) {
+          window.scrollTo({ top: targetTop, behavior: "auto" });
+        }
+      }
+
+      function update(opts) {
         const filtered = getFiltered();
         renderControls(filtered);
         renderGrid(filtered, 0);
+        if (opts && opts.scrollToTop) {
+          scrollResultsIntoViewIfNeeded();
+        }
+      }
+
+      function resetAllFilters() {
+        state.model = "ALL";
+        state.category = "ALL";
+        state.query = "";
+        state.onlyFeatured = false;
+        state.onlyPlayable = false;
+        state.onlyRepo = false;
+        state.onlyPrompt = false;
+        document.getElementById("searchInput").value = "";
+        state.visibleCount = state.pageSize;
+        const catBar = document.getElementById("catBar");
+        if (catBar) catBar.scrollLeft = 0;
+        update({ scrollToTop: true });
       }
 
       // Delegated filter bar listeners
       document.getElementById("modelTiles").addEventListener("click", (e) => {
-        const btn = e.target.closest(".elem-tile");
+        const btn = e.target.closest(".model-pill");
         if (!btn) return;
         state.model = btn.dataset.m;
         state.visibleCount = state.pageSize;
-        update();
+        update({ scrollToTop: true });
+      });
+
+      document.getElementById("mobileModelSelect").addEventListener("change", (e) => {
+        state.model = e.target.value;
+        state.visibleCount = state.pageSize;
+        update({ scrollToTop: true });
       });
 
       document.getElementById("catBar").addEventListener("click", (e) => {
-        const btn = e.target.closest(".pill");
+        const btn = e.target.closest(".cat-tab");
         if (!btn) return;
         state.category = btn.dataset.cat;
         state.visibleCount = state.pageSize;
-        update();
+        update({ scrollToTop: true });
       });
 
-      // Delegated card grid clicks & singleton desktop hover video
+      document.getElementById("mobileCatSelect").addEventListener("change", (e) => {
+        state.category = e.target.value;
+        state.visibleCount = state.pageSize;
+        update({ scrollToTop: true });
+      });
+
+      // Delegated card grid clicks, empty-state single-condition rescue & singleton desktop hover video
       const cardGrid = document.getElementById("cardGrid");
       cardGrid.addEventListener("click", (e) => {
+        const relaxBtn = e.target.closest("[data-relax]");
+        if (relaxBtn) {
+          const key = relaxBtn.dataset.relax;
+          if (key === "ALL") {
+            resetAllFilters();
+          } else {
+            if (key === "onlyPrompt") state.onlyPrompt = false;
+            else if (key === "onlyPlayable") state.onlyPlayable = false;
+            else if (key === "onlyRepo") state.onlyRepo = false;
+            else if (key === "onlyFeatured") state.onlyFeatured = false;
+            else if (key === "category") state.category = "ALL";
+            else if (key === "model") state.model = "ALL";
+            state.visibleCount = state.pageSize;
+            update({ scrollToTop: true });
+          }
+          return;
+        }
+
         const techEl = e.target.closest(".tech-tag");
         if (techEl) {
           const inp = document.getElementById("searchInput");
           inp.value = techEl.dataset.tech;
           state.query = techEl.dataset.tech;
           state.visibleCount = state.pageSize;
-          update();
+          update({ scrollToTop: true });
           return;
         }
+
+        const promptBtn = e.target.closest(".btn-open-prompt");
+        if (promptBtn && promptBtn.dataset.id) {
+          openModal(promptBtn.dataset.id, promptBtn, { mode: "prompt" });
+          return;
+        }
+
         const trigger = e.target.closest(".card-media, .btn-detail");
         if (trigger && trigger.dataset.id) {
-          openModal(trigger.dataset.id, trigger);
+          openModal(trigger.dataset.id, trigger, { mode: "preview" });
         }
       });
 
@@ -976,15 +1710,36 @@
           if (mediaEl === activeMediaEl) return;
           stopHoverVideo();
           if (!mediaEl || !mediaEl.dataset.video || isModalOpen()) return;
+          const cid = mediaEl.dataset.id;
+          if (cid && failedVideoIds.has(cid)) return;
+
           activeMediaEl = mediaEl;
           const vidSrc = mediaEl.dataset.video;
+          const token = hoverAttemptToken;
+
           hoverTimer = setTimeout(() => {
-            if (activeMediaEl !== mediaEl || isModalOpen()) return;
+            if (activeMediaEl !== mediaEl || token !== hoverAttemptToken || isModalOpen()) return;
+            sharedHoverVideo.onerror = () => {
+              if (activeMediaEl !== mediaEl || token !== hoverAttemptToken) return;
+              markCardPreviewFailed(mediaEl);
+              stopHoverVideo();
+            };
             sharedHoverVideo.src = vidSrc;
             mediaEl.appendChild(sharedHoverVideo);
-            sharedHoverVideo.play().then(() => {
-              if (activeMediaEl === mediaEl) mediaEl.classList.add("playing");
-            }).catch(() => {});
+            const playPromise = sharedHoverVideo.play();
+            if (playPromise && typeof playPromise.then === "function") {
+              playPromise.then(() => {
+                if (activeMediaEl === mediaEl && token === hoverAttemptToken) {
+                  mediaEl.classList.add("playing");
+                }
+              }).catch((err) => {
+                // Ignore intentional cancellation when mouse moved away; handle real network/403/decode failure
+                if (activeMediaEl !== mediaEl || token !== hoverAttemptToken) return;
+                if (err && err.name === "AbortError") return;
+                markCardPreviewFailed(mediaEl);
+                stopHoverVideo();
+              });
+            }
           }, 170);
         });
 
@@ -999,17 +1754,23 @@
         if (document.hidden) stopHoverVideo();
       });
 
-      // IME-safe debounced search input
+      // IME-safe debounced search input + quick clear button
       const searchInput = document.getElementById("searchInput");
       let isImeComposing = false;
       let searchTimer = null;
       function scheduleSearch() {
+        const clearBtn = document.getElementById("btnClearSearch");
+        if (clearBtn && kbdEl) {
+          const hasText = searchInput.value.length > 0;
+          clearBtn.style.display = hasText ? "inline-flex" : "none";
+          kbdEl.classList.toggle("visible", !hasText);
+        }
         if (searchTimer) clearTimeout(searchTimer);
         searchTimer = setTimeout(() => {
           state.query = searchInput.value;
           state.visibleCount = state.pageSize;
-          update();
-        }, 140);
+          update({ scrollToTop: true });
+        }, 130);
       }
       searchInput.addEventListener("compositionstart", () => { isImeComposing = true; });
       searchInput.addEventListener("compositionend", () => {
@@ -1020,17 +1781,21 @@
         if (e.isComposing || isImeComposing) return;
         scheduleSearch();
       });
-
-      document.getElementById("btnFeatured").onclick = () => { state.onlyFeatured = !state.onlyFeatured; state.visibleCount = state.pageSize; update(); };
-      document.getElementById("btnPlayable").onclick = () => { state.onlyPlayable = !state.onlyPlayable; state.visibleCount = state.pageSize; update(); };
-      document.getElementById("btnPrompt").onclick = () => { state.onlyPrompt = !state.onlyPrompt; state.visibleCount = state.pageSize; update(); };
-      document.getElementById("btnReset").onclick = () => {
-        state.model = "ALL"; state.category = "ALL"; state.query = "";
-        state.onlyFeatured = false; state.onlyPlayable = false; state.onlyPrompt = false;
+      document.getElementById("btnClearSearch").onclick = () => {
         searchInput.value = "";
+        state.query = "";
         state.visibleCount = state.pageSize;
-        update();
+        update({ scrollToTop: true });
+        searchInput.focus();
       };
+
+      document.getElementById("btnFeatured").onclick = () => { state.onlyFeatured = !state.onlyFeatured; state.visibleCount = state.pageSize; update({ scrollToTop: true }); };
+      document.getElementById("btnPlayable").onclick = () => { state.onlyPlayable = !state.onlyPlayable; state.visibleCount = state.pageSize; update({ scrollToTop: true }); };
+      document.getElementById("btnRepo").onclick = () => { state.onlyRepo = !state.onlyRepo; state.visibleCount = state.pageSize; update({ scrollToTop: true }); };
+      document.getElementById("btnPrompt").onclick = () => { state.onlyPrompt = !state.onlyPrompt; state.visibleCount = state.pageSize; update({ scrollToTop: true }); };
+      document.getElementById("btnReset").onclick = resetAllFilters;
+      document.getElementById("btnMobileReset").onclick = resetAllFilters;
+
       document.getElementById("btnLoadMore").onclick = () => {
         const prevCount = state.visibleCount;
         state.visibleCount += state.pageSize;
@@ -1038,7 +1803,7 @@
       };
 
       // Modal close & drag-select guard on <dialog> backdrop
-      document.getElementById("modalClose").onclick = closeModal;
+      document.getElementById("modalClose").onclick = () => closeModal();
       let backdropMouseDown = false;
       modalEl.addEventListener("mousedown", (e) => {
         backdropMouseDown = (e.target === modalEl);
@@ -1057,7 +1822,7 @@
           }
           if (e.key === "Tab") {
             const focusables = Array.from(
-              modalEl.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), [tabindex]:not([tabindex="-1"])')
+              modalEl.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), [tabindex]:not([tabindex="-1"])')
             ).filter((el) => el.offsetParent !== null || modalEl.classList.contains("fallback-open"));
             if (focusables.length > 0) {
               const first = focusables[0];
@@ -1089,7 +1854,7 @@
             searchInput.value = "";
             state.query = "";
             state.visibleCount = state.pageSize;
-            update();
+            update({ scrollToTop: true });
           } else {
             searchInput.blur();
           }
@@ -1098,10 +1863,10 @@
 
       update();
 
-      // Deep link support (?case=<id>) — used by prompts.html free-prompt redirect & direct sharing
+      // Deep link support (?case=<id>) — direct share & prompts.html redirect
       const initCase = new URLSearchParams(location.search).get("case");
       if (initCase && /^[a-z0-9-]{1,80}$/.test(initCase) && caseMap.has(initCase)) {
-        openModal(initCase);
+        openModal(initCase, null, { fromHistory: true });
       }
     })();
   </script>

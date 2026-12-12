@@ -66,24 +66,24 @@
   <!-- Main Title -->
   <text x="116" y="125" font-family="system-ui, -apple-system, 'Segoe UI', Inter, Roboto, sans-serif" font-size="46" font-weight="800" letter-spacing="-0.8" fill="url(#titleGrad)">Awesome Gemini</text>
 
-  <!-- Subtitle -->
-  <text x="46" y="166" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="500" fill="#cbd5e1">
+  <!-- Keep both lines inside the left column when system fonts vary. Tiles start at x=650. -->
+  <text x="46" y="166" textLength="548" lengthAdjust="spacingAndGlyphs" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="500" fill="#cbd5e1">
     3D 游戏 · 体素世界 · 机械爆炸剖视 · GLSL 着色器 · SVG 动效 · 真实开源 Prompt
   </text>
-  <text x="46" y="192" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="13" fill="#94a3b8">
-    Every work source-linked with visual preview · Playable browser demos · Structured JSON + Interactive Web Gallery
+  <text x="46" y="192" textLength="510" lengthAdjust="spacingAndGlyphs" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="13" fill="#94a3b8">
+    Source links · Visual previews · Browser demos · JSON catalog · Interactive gallery
   </text>
 
-  <!-- Bottom Feature Chips -->
+  <!-- Counts are generated in the README badges below this banner. -->
   <g transform="translate(46, 210)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">
-    <rect x="0" y="0" width="128" height="24" rx="6" fill="#ec4899" fill-opacity="0.14" stroke="#ec4899" stroke-opacity="0.45"/>
-    <text x="64" y="16" text-anchor="middle" fill="#fbcfe8">652 Verified Works</text>
+    <rect x="0" y="0" width="144" height="24" rx="6" fill="#ec4899" fill-opacity="0.14" stroke="#ec4899" stroke-opacity="0.45"/>
+    <text x="72" y="16" text-anchor="middle" fill="#fbcfe8">Model Comparisons</text>
 
-    <rect x="138" y="0" width="126" height="24" rx="6" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-opacity="0.45"/>
-    <text x="201" y="16" text-anchor="middle" fill="#a7f3d0">37 Playable / Code</text>
+    <rect x="154" y="0" width="112" height="24" rx="6" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-opacity="0.45"/>
+    <text x="210" y="16" text-anchor="middle" fill="#a7f3d0">Demos &amp; Code</text>
 
-    <rect x="274" y="0" width="136" height="24" rx="6" fill="#f59e0b" fill-opacity="0.14" stroke="#f59e0b" stroke-opacity="0.45"/>
-    <text x="342" y="16" text-anchor="middle" fill="#fde68a">25 Verbatim Prompts</text>
+    <rect x="276" y="0" width="128" height="24" rx="6" fill="#f59e0b" fill-opacity="0.14" stroke="#f59e0b" stroke-opacity="0.45"/>
+    <text x="340" y="16" text-anchor="middle" fill="#fde68a">Public Prompts</text>
   </g>
 
   <!-- Right Side: 2x2 Periodic Table Element Tiles for Neon(10), Carbon(6), Hydrogen(1), Argon(18) -->
