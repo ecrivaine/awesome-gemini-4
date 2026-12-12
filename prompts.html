@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gemini 4 Masterpiece Skill — 220 篇爆款作品独家逆向复刻配方包</title>
+  <style>
+    :root {
+      --bg: #070913;
+      --card: #10172a;
+      --border: rgba(148, 163, 184, 0.18);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --neon: #ec4899;
+      --carbon: #3b82f6;
+      --amber: #f59e0b;
+      --green: #10b981;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: radial-gradient(circle at 20% 0%, rgba(236,72,153,0.16), transparent 45%),
+                  radial-gradient(circle at 80% 10%, rgba(59,130,246,0.16), transparent 45%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding-bottom: 80px;
+    }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; }
+    .topbar {
+      border-bottom: 1px solid var(--border);
+      background: rgba(7,9,19,0.9);
+      backdrop-filter: blur(12px);
+      position: sticky; top: 0; z-index: 20;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 0 22px; }
+    .nav {
+      min-height: 60px; height: auto; padding: 10px 0;
+      display: flex; align-items: center; justify-content: space-between;
+      font-size: 14px; gap: 8px 14px; flex-wrap: wrap;
+    }
+    .brand { font-weight: 800; font-size: 17px; display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+    .nav-links { display: flex; gap: 8px 16px; color: var(--muted); align-items: center; flex-wrap: wrap; }
+    .nav-links a:hover { color: #fff; }
+
+    /* Contextual Query Notice (unknown ID / free prompt redirect / disabled) */
+    .query-notice {
+      display: none; margin-top: 20px; padding: 14px 18px; border-radius: 12px;
+      font-size: 13.5px; line-height: 1.55;
+      background: rgba(245, 158, 11, 0.13); border: 1px solid rgba(245, 158, 11, 0.45); color: #fde68a;
+    }
+    .query-notice.free {
+      background: rgba(16, 185, 129, 0.14); border-color: rgba(16, 185, 129, 0.5); color: #a7f3d0;
+    }
+    .query-notice a { font-weight: 700; text-decoration: underline; color: #fff; }
+
+    /* Contextual Teaser Card */
+    .teaser-card {
+      margin-top: 24px;
+      background: linear-gradient(180deg, rgba(24,33,62,0.92), rgba(13,19,36,0.98));
+      border: 1px solid rgba(236,72,153,0.42);
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.55);
+      scroll-margin-top: 84px;
+    }
+    .teaser-head { display: flex; gap: 18px; align-items: center; margin-bottom: 18px; flex-wrap: wrap; }
+    .teaser-thumb {
+      width: 176px; aspect-ratio: 16/9; object-fit: cover;
+      border-radius: 10px; border: 1px solid var(--border); background: #000;
+    }
+    .teaser-eyebrow { font-size: 12px; font-weight: 700; color: #f472b6; text-transform: uppercase; letter-spacing: 0.6px; }
+    .teaser-title { font-size: 22px; font-weight: 800; margin: 3px 0; }
+    .teaser-meta { font-size: 12.5px; color: var(--muted); display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+    .teaser-meta a { color: #93c5fd; text-decoration: underline; }
+
+    .snippet-box {
+      position: relative;
+      background: #060913;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px 58px;
+      overflow: hidden;
+    }
+    .snippet-label {
+      font-size: 11.5px; font-weight: 700; color: #fde68a;
+      margin-bottom: 8px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    }
+    .snippet-text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px; color: #e2e8f0; line-height: 1.65;
+    }
+    .snippet-fade {
+      position: absolute; left: 0; right: 0; bottom: 0; min-height: 78px;
+      background: linear-gradient(180deg, rgba(6,9,19,0) 0%, rgba(6,9,19,0.94) 55%, #060913 100%);
+      display: flex; align-items: flex-end; justify-content: center; padding: 18px 12px 12px;
+    }
+    .more-pill {
+      font-size: 12px; font-weight: 700; color: #fde68a; text-align: center;
+      background: rgba(245,158,11,0.14); border: 1px solid rgba(245,158,11,0.4);
+      padding: 4px 14px; border-radius: 999px;
+    }
+
+    /* Buy / Unlock Zone */
+    .buy-zone {
+      margin-top: 20px;
+      padding: 20px;
+      border-radius: 14px;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid var(--border);
+    }
+    .anchor-copy { font-size: 15px; color: #e2e8f0; margin-bottom: 14px; }
+    .anchor-copy b { color: #fff; font-size: 17px; }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+    .btn-cta {
+      cursor: pointer; font-size: 15px; font-weight: 800;
+      padding: 12px 24px; border-radius: 11px; border: none;
+      display: inline-flex; align-items: center; gap: 8px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .btn-cta:hover { transform: translateY(-1px); }
+    .btn-cta:focus-visible { outline: 2px solid var(--carbon); outline-offset: 2px; }
+    .btn-global {
+      background: linear-gradient(135deg, #ec4899, #8b5cf6, #3b82f6);
+      color: #fff; box-shadow: 0 8px 24px rgba(236,72,153,0.35);
+    }
+    .btn-cn {
+      background: rgba(16,185,129,0.18); color: #a7f3d0;
+      border: 1px solid rgba(16,185,129,0.5);
+    }
+    .btn-x402 {
+      background: rgba(6,182,212,0.16); color: #a5f3fc;
+      border: 1px solid rgba(6,182,212,0.55);
+    }
+    .x402-hint {
+      margin-top: 12px; padding: 9px 12px; border-radius: 9px;
+      background: rgba(6,182,212,0.08); border: 1px dashed rgba(6,182,212,0.35);
+      font-size: 12px; color: #cbd5e1; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+    }
+    .x402-hint code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      color: #67e8f9; background: rgba(0,0,0,0.35); padding: 2px 7px; border-radius: 5px; word-break: break-all;
+    }
+    .trust-row {
+      display: flex; flex-wrap: wrap; gap: 16px; margin-top: 14px;
+      font-size: 12px; color: var(--muted);
+    }
+
+    /* Main Pitch Sections */
+    h1.hero-h1 { font-size: 32px; font-weight: 800; margin-top: 38px; letter-spacing: -0.5px; line-height: 1.28; }
+    .lead { font-size: 15.5px; color: #cbd5e1; margin-top: 12px; }
+    h2.sec-h2 { font-size: 20px; font-weight: 800; margin: 34px 0 14px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+    .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 14px; }
+    .f-box {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 18px;
+    }
+    .f-box h3 { font-size: 15px; margin-bottom: 6px; color: #fff; }
+    .f-box p { font-size: 13px; color: var(--muted); }
+
+    /* 220-Playbook Interactive Browser */
+    .browser-bar {
+      display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 14px;
+    }
+    .search-input {
+      flex: 1; min-width: min(220px, 100%);
+      background: #0b1020; border: 1px solid var(--border); color: #fff;
+      padding: 9px 14px; border-radius: 10px; font-size: 13.5px; outline: none;
+    }
+    .search-input:focus { border-color: var(--neon); }
+    .cat-tabs { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 14px; }
+    .cat-tab {
+      cursor: pointer; font-size: 12px; padding: 5px 11px; border-radius: 999px;
+      background: var(--card); border: 1px solid var(--border); color: #cbd5e1;
+    }
+    .cat-tab:hover, .cat-tab.active { border-color: var(--neon); color: #fff; background: rgba(236,72,153,0.18); }
+    .cat-tab:focus-visible { outline: 2px solid var(--neon); outline-offset: 2px; }
+
+    .teaser-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(min(285px, 100%), 1fr)); gap: 12px;
+      max-height: 560px; overflow-y: auto; padding-right: 4px;
+    }
+    .t-item {
+      cursor: pointer; width: 100%; text-align: left; color: inherit;
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 12px;
+      display: flex; gap: 11px; align-items: flex-start;
+      transition: border-color 0.15s ease, transform 0.12s ease;
+    }
+    .t-item:hover { border-color: rgba(236,72,153,0.55); transform: translateY(-1px); }
+    .t-item:focus-visible { outline: 2px solid var(--neon); outline-offset: 2px; }
+    .t-item.active { border-color: var(--neon); background: rgba(236,72,153,0.12); }
+    .t-item img {
+      width: 78px; aspect-ratio: 16/9; object-fit: cover; border-radius: 7px;
+      flex-shrink: 0; background: #000; border: 1px solid var(--border);
+    }
+    .t-item-title { font-size: 13px; font-weight: 700; color: #fff; line-height: 1.35; margin-bottom: 3px; }
+    .t-item-sub { font-size: 11.5px; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+    .free-banner {
+      margin-top: 32px; padding: 16px 20px; border-radius: 12px;
+      background: rgba(59,130,246,0.1); border: 1px solid rgba(59,130,246,0.35);
+      font-size: 13.5px; color: #dbeafe;
+    }
+    .free-banner a { text-decoration: underline; font-weight: 700; }
+
+    @media (max-width: 520px) {
+      .wrap { padding: 0 16px; }
+      .nav-links { font-size: 12.5px; gap: 6px 12px; }
+      .teaser-card { padding: 16px; }
+      .teaser-thumb { width: 100%; }
+      .snippet-box { padding: 14px 14px 66px; }
+      .buy-zone { padding: 16px; }
+      .btn-cta { width: 100%; justify-content: center; font-size: 14px; padding: 11px 16px; }
+      h1.hero-h1 { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="index.html">✦ Awesome Gemini</a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="index.html" id="navGalleryCount">🕹️ 交互画廊 (973)</a>
+        <a href="prompts/community-prompts.md" data-md-path="prompts/community-prompts.md" id="navFreeCount">📝 免费公开 Prompt (149)</a>
+        <a href="docs/prompt-playbook.md" data-md-path="docs/prompt-playbook.md">🛠️ 通用模板手册</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="query-notice" id="queryNotice" role="status"></div>
+
+    <!-- Dynamic Contextual Preview Card (populates when ?w=<case_id> or clicked below) -->
+    <section class="teaser-card" id="teaserCard">
+      <div class="teaser-head">
+        <img class="teaser-thumb" id="tThumb" src="assets/banner.svg" alt="">
+        <div style="flex:1;min-width:min(220px,100%);">
+          <div class="teaser-eyebrow">✨ 该作品的完整逆向复刻配方已收录于 Masterpiece Skill (<span id="totalPackBadge">220</span> 篇全量旗舰版)</div>
+          <h2 class="teaser-title" id="tTitle">Tide Atlas</h2>
+          <div class="teaser-meta" id="tMeta"></div>
+        </div>
+      </div>
+
+      <div class="snippet-box">
+        <div class="snippet-label">
+          <span>📜 工程级复刻 Prompt 试读预览</span>
+          <span id="tHighlights" style="color:#93c5fd;"></span>
+        </div>
+        <p class="snippet-text" id="tSnippet"></p>
+        <div class="snippet-fade">
+          <span class="more-pill" id="tMore">+ 剩余完整着色器、物理与合成声景参数</span>
+        </div>
+      </div>
+
+      <div class="buy-zone" id="buyZone">
+        <p class="anchor-copy">
+          社区创作者往往耗费数小时与 <b>$20–$500+ Token</b> 反复试错才能调通零报错单文件效果。现在一次性解锁全部 <b id="packCountCopy">220</b> <b>篇独家逆向复刻 Playbook + 跨平台 Agent Skill</b>：仅需 <b id="priceTag">$9 / ¥39</b>。
+        </p>
+        <div class="cta-row">
+          <a class="btn-cta btn-global" id="btnGlobal" href="#buyZone" data-placeholder="1">⚡ 信用卡 / Apple Pay (<span id="pUsd">$9</span>)</a>
+          <a class="btn-cta btn-cn" id="btnCn" href="#buyZone" data-placeholder="1">🇨🇳 微信 / 支付宝 (<span id="pCny">¥39</span>)</a>
+          <a class="btn-cta btn-x402" id="btnX402" href="#buyZone" data-placeholder="1">🤖 x402 链上秒付 / Agent 直购 (<span id="pUsdc">9 USDC</span>)</a>
+        </div>
+        <div class="x402-hint" id="x402AgentHint">
+          <span>⚡ <b>x402 零手续费通道</b>：人类可连 Base 钱包免 Gas 签名秒下 `.zip`，AI Agent 也可直接请求 <code>HTTP 402</code> 端点自动付费下载安装。</span>
+        </div>
+        <div class="trust-row">
+          <span>✅ 原生支持 Antigravity / Claude Code / Cursor / Gemini CLI</span>
+          <span>✅ 六大专卷 220 篇独家配方 + 工程规律手册 + 单 HTML 黄金底座</span>
+          <span id="trustPayMethods">✅ 信用卡 / 微信支付宝 / x402 Base USDC 付款后秒发 `.zip`</span>
+        </div>
+      </div>
+    </section>
+
+    <h2 class="sec-h2">
+      <span>🔍 在线试读全部 <span id="browserCount">220</span> 篇独家作品复刻引子</span>
+      <span style="font-size:12.5px;font-weight:500;color:var(--muted);">点击任意作品卡片即可在上方查看对应前段工程指令预览</span>
+    </h2>
+    <div class="browser-bar">
+      <input type="search" class="search-input" id="tSearch" aria-label="搜索独家复刻配方" placeholder="搜索作品标题、@作者、Shader / WebGPU / Voxel / 机械拆解等关键词……">
+    </div>
+    <div class="cat-tabs" id="catTabs"></div>
+    <div class="teaser-grid" id="teaserGrid"></div>
+
+    <h1 class="hero-h1">Gemini 4 Masterpiece Skill：220 个标杆作品拆解成的超级工程武器库</h1>
+    <p class="lead">
+      我们对全库 <span id="leadCasesCount">973</span> 个案例结合本地采集与串推台账进行了核查，在将已核实公开的 <span id="leadFreeCount">224 条作品引用（221 份不同正文）</span> 100% 免费直连并剔除一切转述归属待核条目的同时，精选另外 <b>220 款未公开提示词的代表作（与免费公开库 0 重叠）</b>逐一逆向拆解为结构化工程 Playbook 与即插即用的 <code>SKILL.md</code>。安装一次，说出你的创意，你的 Agent 会自动检索最匹配的 2–3 套标杆架构为你构建。
+    </p>
+
+    <h2 class="sec-h2">📦 旗舰技能包内包含什么？</h2>
+    <div class="feature-grid">
+      <div class="f-box">
+        <h3>1. 六大专卷共 220 篇 1:1 逆向 Playbook</h3>
+        <p>游戏与物理沙盒 <b>67 篇</b> · 机械爆炸拆解与体素建筑 <b>44 篇</b> · 3D 交互世界 <b>37 篇</b> · 着色器/全局光照/SVG 短片 <b>30 篇</b> · 巅峰评测基准 <b>22 篇</b> · 硬件/合成器模拟器 <b>20 篇</b>。</p>
+      </div>
+      <div class="f-box">
+        <h3>2. 智能路由 SKILL.md + INDEX 检索总表</h3>
+        <p>将整个 <code>gemini-masterpiece/</code> 文件夹放入 <code>~/.gemini/antigravity/skills/</code> 或 <code>~/.claude/skills/</code> 即刻激活；在 Cursor 中复制到 <code>.cursor/rules/gemini-masterpiece/</code> 后新建一条规则引用其中的 <code>SKILL.md</code> 即可通过 <code>INDEX.md</code> 自动调用。</p>
+      </div>
+      <div class="f-box">
+        <h3>3. PATTERNS 规律手册 + 零资产防翻车底座</h3>
+        <p>附赠从全库标杆作品提炼的《零外部贴图/音效合成、镜头语言、60fps 确定性渲染与自检协议》及标准 Three.js + Bloom 脚手架（<code>templates/single-html-threejs-starter.html</code>）。</p>
+      </div>
+    </div>
+
+    <div class="free-banner">
+      🤝 <strong>零重叠开源承诺：</strong>凡经本地归档与串推台账核实存在公开提示词的作品（共 <span id="freeBannerCount">224 条作品引用 · 221 份不同正文</span>），我们均标注为「📝 原版公开 Prompt（免费）」并 100% 免费直连；转述归属待核的作品亦绝不宣传为独家，本付费包与免费公开库 <b>0 重叠</b>。你可随时免费查阅 <a href="prompts/community-prompts.md" data-md-path="prompts/community-prompts.md" id="freeDocLink">《社区原版公开 Prompt 库》</a> 与 <a href="docs/prompt-playbook.md" data-md-path="docs/prompt-playbook.md">《通用填空模板手册》</a>。
+    </div>
+  </main>
+
+  <script src="data/teasers.js?v=2.0"></script>
+  <script>
+    (function () {
+      // External thumbnail fallback to local banner SVG
+      document.addEventListener("error", (e) => {
+        const t = e.target;
+        if (t && t.tagName === "IMG" && !t.dataset.fallback) {
+          t.dataset.fallback = "1";
+          t.src = "assets/banner.svg";
+        }
+      }, true);
+
+      const esc = (s) => String(s || "").replace(/[&<>"']/g, (c) => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[c]));
+
+      const normalizeLocalAsset = (u) => {
+        const s = String(u || "").trim();
+        if (!s || /[\s"'<>`\\\x00-\x1f\x7f]/.test(s)) return "";
+        let checkTarget = s;
+        if (s.includes("%")) {
+          try {
+            checkTarget = decodeURIComponent(s);
+          } catch (e) {
+            return "";
+          }
+          if (/[\s"'<>`\\\x00-\x1f\x7f]/.test(checkTarget)) return "";
+        }
+        if (checkTarget.startsWith("/") || checkTarget.includes(":")) return "";
+        const segs = checkTarget.split("/");
+        if (segs[0] !== "assets" || segs.length < 2) return "";
+        if (segs.some((seg) => !seg || seg === "." || seg === "..")) return "";
+        return s;
+      };
+
+      const safeUrl = (u, purpose = "external_nav") => {
+        if (typeof u !== "string") return "";
+        const s = u.trim();
+        if (!s || /[\s"'<>`\\\x00-\x1f\x7f]/.test(s)) return "";
+        if (purpose === "local_asset") return normalizeLocalAsset(s);
+        if (purpose === "remote_media" && s.startsWith("assets/")) return normalizeLocalAsset(s);
+        if (s.startsWith("assets/")) return "";
+        try {
+          const p = new URL(s);
+          if ((p.protocol === "http:" || p.protocol === "https:") && p.hostname && !p.username && !p.password) {
+            return s;
+          }
+        } catch (e) { /* reject relative or malformed URLs */ }
+        return "";
+      };
+      window.__SAFE_URL = safeUrl;
+
+      const DATA = window.AWESOME_GEMINI_TEASERS || window.AWESOME_GEMINI_DATA || { cases: [], categories: [], skill_teasers: {} };
+      const rawTeasers = (DATA.skill_teasers && DATA.skill_teasers.teasers) || {};
+      const CFG = (DATA.skill_teasers && DATA.skill_teasers.config) || {};
+      const teaserMap = new Map(Object.entries(rawTeasers));
+      const caseMap = new Map((DATA.cases || []).map((c) => [c.id, c]));
+      const freeTitleMap = new Map(
+        DATA.free_prompts
+          ? Object.entries(DATA.free_prompts)
+          : (DATA.cases || []).filter((c) => c.prompt_id).map((c) => [c.id, c.title])
+      );
+
+      const keys = Array.from(teaserMap.keys());
+      const totalTeasers = keys.length || 220;
+      document.getElementById("totalPackBadge").textContent = String(totalTeasers);
+      document.getElementById("packCountCopy").textContent = String(totalTeasers);
+
+      const totalCases = DATA.total_cases || (DATA.cases && DATA.cases.length) || 0;
+      if (totalCases) {
+        document.getElementById("navGalleryCount").textContent = `🕹️ 交互画廊 (${totalCases})`;
+        const lc = document.getElementById("leadCasesCount");
+        if (lc) lc.textContent = String(totalCases);
+      }
+      const freeCnt = DATA.free_prompt_count || Object.keys(DATA.prompts || {}).length || freeTitleMap.size;
+      const freeDistinct = DATA.free_prompt_distinct_count || freeCnt;
+      if (freeCnt) {
+        document.getElementById("navFreeCount").textContent = `📝 免费 Prompt (${freeCnt} 引用 / ${freeDistinct} 正文)`;
+        const fbSummary = `${freeCnt} 条作品引用 · ${freeDistinct} 份不同正文`;
+        document.getElementById("freeBannerCount").textContent = fbSummary;
+        const lf = document.getElementById("leadFreeCount");
+        if (lf) lf.textContent = fbSummary;
+        const fl = document.getElementById("freeDocLink");
+        if (fl) fl.textContent = `《社区原版公开 Prompt 库 (${freeCnt} 引用 / ${freeDistinct} 正文)》`;
+      }
+
+      // Rewrite .md links to GitHub blob URLs ONLY when repo_blob_base is a valid https://github.com/<owner>/<repo>/blob/<ref>/ base (M7)
+      const rawBlobBase = typeof CFG.repo_blob_base === "string" ? CFG.repo_blob_base.trim() : "";
+      const blobBase = safeUrl(rawBlobBase, "external_nav");
+      const validBlobBase = Boolean(
+        blobBase &&
+        /^https:\/\/github\.com\/[^/?#]+\/[^/?#]+\/blob\/[^/?#]+\/(?:[^?#]*\/)?$/.test(blobBase)
+      );
+      if (validBlobBase) {
+        document.querySelectorAll("[data-md-path]").forEach((a) => {
+          const rel = a.getAttribute("data-md-path");
+          if (rel) a.href = blobBase + rel;
+        });
+      }
+
+      const noticeEl = document.getElementById("queryNotice");
+      function showNotice(htmlMsg, isFree) {
+        noticeEl.className = isFree ? "query-notice free" : "query-notice";
+        noticeEl.innerHTML = htmlMsg;
+        noticeEl.style.display = "block";
+      }
+
+      const priceUsd = String(CFG.price_usd || "$9").trim();
+      const priceCny = String(CFG.price_cny || "¥39").trim();
+      const priceUsdc = String(CFG.price_usdc || "9 USDC").trim();
+      document.getElementById("pUsd").textContent = priceUsd;
+      document.getElementById("pCny").textContent = priceCny;
+      document.getElementById("pUsdc").textContent = priceUsdc;
+
+      const btnGlobal = document.getElementById("btnGlobal");
+      const btnCn = document.getElementById("btnCn");
+      const btnX402 = document.getElementById("btnX402");
+      const x402HintEl = document.getElementById("x402AgentHint");
+
+      // Unified checkout channel normalizer (M7: missing / null / "" / whitespace-only / non-https -> disabled & hidden!)
+      function normalizeAndBindChannel(btnEl, rawCfgVal) {
+        if (CFG.enabled === false || rawCfgVal === null || rawCfgVal === undefined) {
+          btnEl.style.display = "none";
+          return { state: "disabled", url: "" };
+        }
+        const trimmed = String(rawCfgVal).trim();
+        if (!trimmed) {
+          btnEl.style.display = "none";
+          return { state: "disabled", url: "" };
+        }
+        if (trimmed.startsWith("#setup")) {
+          btnEl.dataset.placeholder = "1";
+          btnEl.href = "#buyZone";
+          return { state: "placeholder", url: "" };
+        }
+        const valid = safeUrl(trimmed, "external_nav");
+        if (valid && valid.startsWith("https://")) {
+          btnEl.href = valid;
+          delete btnEl.dataset.placeholder;
+          return { state: "active", url: valid };
+        }
+        btnEl.style.display = "none";
+        return { state: "disabled", url: "" };
+      }
+
+      const chGlobal = normalizeAndBindChannel(btnGlobal, CFG.checkout_url_global);
+      const chCn = normalizeAndBindChannel(btnCn, CFG.checkout_url_cn);
+      const chX402 = normalizeAndBindChannel(btnX402, CFG.checkout_url_x402);
+      const liveX402Base = chX402.url;
+
+      if (chX402.state === "disabled") {
+        if (x402HintEl) x402HintEl.style.display = "none";
+      } else if (chX402.state === "active" && x402HintEl) {
+        x402HintEl.style.display = "";
+        x402HintEl.innerHTML = `<span>⚡ <b>x402 零手续费通道</b>：点击上方按钮连 Base 钱包免 Gas 秒下，或让装有 x402 钱包的 Agent 直接请求 <code>${esc(liveX402Base)}</code>（可选传 <code>X-Work-Ref</code>）自动购买并凭短期权益令牌续传下载。</span>`;
+      }
+
+      // Synchronize #priceTag, #buyZone visibility, and #trustPayMethods strictly from visible channels (M7)
+      const visiblePrices = [];
+      const visiblePayLabels = [];
+      if (chGlobal.state !== "disabled") {
+        visiblePrices.push(priceUsd);
+        visiblePayLabels.push("信用卡 / Apple Pay");
+      }
+      if (chCn.state !== "disabled") {
+        visiblePrices.push(priceCny);
+        visiblePayLabels.push("微信 / 支付宝");
+      }
+      if (chX402.state !== "disabled") {
+        visiblePrices.push(priceUsdc);
+        visiblePayLabels.push("x402 Base USDC");
+      }
+
+      if (CFG.enabled === false || visiblePrices.length === 0) {
+        document.getElementById("buyZone").style.display = "none";
+        if (CFG.enabled === false) {
+          showNotice(`ℹ️ 当前复刻配方包暂未开放购买，欢迎前往 <a href="index.html">交互式检索画廊</a> 免费浏览全部案例与公开 Prompt。`, false);
+        }
+      } else {
+        document.getElementById("priceTag").textContent = visiblePrices.join(" / ");
+      }
+
+      const trustPayEl = document.getElementById("trustPayMethods");
+      if (trustPayEl) {
+        trustPayEl.textContent = visiblePayLabels.length
+          ? `✅ ${visiblePayLabels.join(" · ")} 付款后秒发 .zip`
+          : "✅ 暂未开启在线收款通道";
+      }
+
+      const isLocalPreview = (
+        location.protocol === "file:" ||
+        location.hostname === "localhost" ||
+        location.hostname === "127.0.0.1"
+      );
+
+      [btnGlobal, btnCn, btnX402].forEach((el) => {
+        el.onclick = (e) => {
+          if (el.dataset.placeholder === "1") {
+            e.preventDefault();
+            if (isLocalPreview) {
+              alert(`【本地预览模式】\n已捕获转化点击（当前共 ${totalTeasers} 篇独家复刻配方）。\n\n正式上线前，请在 data/skill_teasers.json 填入对应通道 https:// 地址（不需要的通道可设为空字符串 "" 自动隐藏），并运行 python scripts/manage.py build --release 校验。`);
+            } else {
+              showNotice("⏳ 该收款通道正在配置升级中，请尝试其他按钮或稍后再试。", false);
+            }
+          }
+        };
+      });
+
+      const qs = new URLSearchParams(location.search);
+      const rawW = qs.get("w");
+      let activeId = keys[0] || "neon-tide-atlas";
+
+      if (rawW !== null) {
+        const cleanW = rawW.trim();
+        const isValidSlug = /^[a-z0-9-]{1,80}$/.test(cleanW);
+        if (isValidSlug && teaserMap.has(cleanW)) {
+          activeId = cleanW;
+        } else if (isValidSlug && freeTitleMap.has(cleanW)) {
+          const freeTitle = freeTitleMap.get(cleanW) || cleanW;
+          const targetHref = `index.html?case=${encodeURIComponent(cleanW)}`;
+          showNotice(
+            `🎉 好消息：作品 <b>${esc(freeTitle)}</b> 的原作者已公开完整原版 Prompt（100% 免费）！正在为你跳转，如未自动跳转请点击 <a href="${esc(targetHref)}">直接查看完整免费 Prompt →</a>`,
+            true
+          );
+          if (qs.get("stay") !== "1") {
+            setTimeout(() => { location.replace(targetHref); }, 150);
+          }
+        } else if (CFG.enabled !== false) {
+          showNotice(
+            `⚠️ 未找到编号为 <code>${esc(cleanW.slice(0, 80) || "(空)")}</code> 的独家复刻配方；下方已为你展示默认精选配方预览，你也可在列表中检索全部 ${totalTeasers} 篇作品。`,
+            false
+          );
+        }
+      }
+
+      let activeCat = "all";
+      let searchQuery = "";
+
+      function buildX402AttributionHref(baseBuyUrl, workId) {
+        // M10: Browser never transmits `#w=` to servers! Route through Worker `/enter?w=<id>`,
+        // which records a short-lived HttpOnly attribution cookie and 302-redirects to canonical `/buy`.
+        try {
+          const u = new URL(baseBuyUrl);
+          u.hash = "";
+          u.search = "";
+          if (/\/buy\/?$/.test(u.pathname)) {
+            u.pathname = u.pathname.replace(/\/buy\/?$/, "/enter");
+          }
+          u.searchParams.set("w", workId);
+          return u.toString();
+        } catch (e) {
+          return baseBuyUrl;
+        }
+      }
+
+      function renderTeaser(cid, scrollTopCard) {
+        if (!teaserMap.has(cid)) return;
+        activeId = cid;
+        const t = teaserMap.get(cid);
+        const c = caseMap.get(cid) || {};
+        const thumbEl = document.getElementById("tThumb");
+        delete thumbEl.dataset.fallback;
+        thumbEl.src = safeUrl(c.preview_url, "remote_media") || "assets/banner.svg";
+        thumbEl.alt = c.title || cid;
+        document.getElementById("tTitle").textContent = c.title || cid;
+
+        const postUrl = safeUrl(c.url, "external_nav");
+        const demoUrl = safeUrl(c.demo_url, "external_nav");
+        const demoKind = c.demo_kind || "playable";
+        const authorClean = String(c.author || "").replace(/^@+/, "");
+        const credTxt = c.credited_creator ? ` (原作: ${esc(c.credited_creator)})` : "";
+        const metaParts = [`<span>推荐模型：<b style="color:#f8fafc">${esc(t.recommended_model)}</b></span>`];
+        if (authorClean && postUrl) metaParts.push(`<a href="${esc(postUrl)}" target="_blank" rel="noopener">发帖 @${esc(authorClean)}${credTxt} ↗</a>`);
+        if (demoUrl) {
+          const dLbl = demoKind === "benchmark" ? "📊 查看榜单 ↗" : (demoKind === "hub" ? "🗂️ 测试集主页 ↗" : "🕹️ 在线试玩 ↗");
+          metaParts.push(`<a href="${esc(demoUrl)}" target="_blank" rel="noopener">${dLbl}</a>`);
+        }
+        document.getElementById("tMeta").innerHTML = metaParts.join(" · ");
+
+        document.getElementById("tHighlights").textContent = `核心模块：${t.unlock_highlights}`;
+        document.getElementById("tSnippet").textContent = t.preview_snippet;
+        document.getElementById("tMore").textContent =
+          `🔒 完整配方还剩约 ${t.remaining_words} 字（含完整架构拆解、核心算法参数与自检规范）`;
+
+        if (liveX402Base) {
+          btnX402.href = buildX402AttributionHref(liveX402Base, cid);
+        }
+
+        document.querySelectorAll(".t-item").forEach((el) => {
+          el.classList.toggle("active", el.dataset.id === cid);
+        });
+        if (scrollTopCard) {
+          document.getElementById("teaserCard").scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      }
+
+      // Build category filter tabs
+      const catCounts = {};
+      keys.forEach((k) => {
+        const c = caseMap.get(k);
+        const cat = (c && c.category) || "other";
+        catCounts[cat] = (catCounts[cat] || 0) + 1;
+      });
+      const catTabsEl = document.getElementById("catTabs");
+      const tabsHtml = [`<button type="button" class="cat-tab active" data-cat="all">全部 (${keys.length})</button>`];
+      (DATA.categories || []).forEach((cat) => {
+        if (catCounts[cat.id]) {
+          tabsHtml.push(`<button type="button" class="cat-tab" data-cat="${esc(cat.id)}">${esc(cat.emoji)} ${esc(cat.title_zh)} (${catCounts[cat.id]})</button>`);
+        }
+      });
+      catTabsEl.innerHTML = tabsHtml.join("");
+
+      const gridEl = document.getElementById("teaserGrid");
+      function renderGrid() {
+        const q = searchQuery.trim().replace(/^@+/, "").toLowerCase();
+        const filtered = keys.filter((k) => {
+          const c = caseMap.get(k) || {};
+          const t = teaserMap.get(k) || {};
+          if (activeCat !== "all" && c.category !== activeCat) return false;
+          if (!q) return true;
+          const hay = `${k} ${c.title || ""} ${c.author || ""} ${c.description || ""} ${(c.tech_stack || []).join(" ")} ${t.unlock_highlights || ""}`.toLowerCase();
+          return hay.includes(q);
+        });
+        document.getElementById("browserCount").textContent = String(filtered.length);
+        gridEl.innerHTML = filtered.map((k) => {
+          const c = caseMap.get(k) || {};
+          const t = teaserMap.get(k) || {};
+          const isAct = k === activeId ? " active" : "";
+          return `<button type="button" class="t-item${isAct}" data-id="${esc(k)}">
+            <img src="${esc(safeUrl(c.preview_url, "remote_media") || "assets/banner.svg")}" loading="lazy" alt="">
+            <div>
+              <div class="t-item-title">${esc(c.title || k)}</div>
+              <div class="t-item-sub">${esc(t.unlock_highlights || c.description || "")}</div>
+            </div>
+          </button>`;
+        }).join("");
+      }
+
+      gridEl.addEventListener("click", (e) => {
+        const item = e.target.closest(".t-item");
+        if (item && item.dataset.id) {
+          renderTeaser(item.dataset.id, true);
+        }
+      });
+
+      catTabsEl.addEventListener("click", (e) => {
+        const btn = e.target.closest(".cat-tab");
+        if (!btn) return;
+        activeCat = btn.dataset.cat;
+        catTabsEl.querySelectorAll(".cat-tab").forEach((b) => b.classList.toggle("active", b === btn));
+        renderGrid();
+      });
+
+      // IME-safe debounced search
+      const searchEl = document.getElementById("tSearch");
+      let isImeComposing = false;
+      let searchTimer = null;
+      function scheduleSearch() {
+        if (searchTimer) clearTimeout(searchTimer);
+        searchTimer = setTimeout(() => {
+          searchQuery = searchEl.value || "";
+          renderGrid();
+        }, 140);
+      }
+      searchEl.addEventListener("compositionstart", () => { isImeComposing = true; });
+      searchEl.addEventListener("compositionend", () => {
+        isImeComposing = false;
+        scheduleSearch();
+      });
+      searchEl.addEventListener("input", (e) => {
+        if (e.isComposing || isImeComposing) return;
+        scheduleSearch();
+      });
+      searchEl.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && searchEl.value) {
+          searchEl.value = "";
+          searchQuery = "";
+          renderGrid();
+        }
+      });
+
+      renderGrid();
+      renderTeaser(activeId, false);
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" width="920" height="260" role="img" aria-label="Awesome Gemini — Curated Gemini 4 Creative &amp; Engineering Showcase">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070913"/>
+      <stop offset="52%" stop-color="#0d1326"/>
+      <stop offset="100%" stop-color="#111833"/>
+    </linearGradient>
+    <radialGradient id="glowNeon" cx="25%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#8b5cf6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#070913" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCarbon" cx="82%" cy="65%" r="50%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#06b6d4" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#070913" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="starGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff4ecd"/>
+      <stop offset="38%" stop-color="#8b5cf6"/>
+      <stop offset="72%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#3b82f6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.55"/>
+    </linearGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="2" y="2" width="916" height="256" rx="22" fill="url(#bgGrad)"/>
+  <rect x="2" y="2" width="916" height="256" rx="22" fill="url(#grid)"/>
+  <rect x="2" y="2" width="916" height="256" rx="22" fill="url(#glowNeon)"/>
+  <rect x="2" y="2" width="916" height="256" rx="22" fill="url(#glowCarbon)"/>
+  <rect x="2" y="2" width="916" height="256" rx="22" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+
+  <!--Eyebrow Pill -->
+  <rect x="44" y="34" width="328" height="26" rx="13" fill="#1e293b" fill-opacity="0.75" stroke="#475569" stroke-width="1"/>
+  <circle cx="60" cy="47" r="4" fill="#ec4899"/>
+  <circle cx="72" cy="47" r="4" fill="#3b82f6"/>
+  <circle cx="84" cy="47" r="4" fill="#22d3ee"/>
+  <circle cx="96" cy="47" r="4" fill="#f59e0b"/>
+  <text x="110" y="51" font-family="system-ui, -apple-system, 'Segoe UI', Inter, Roboto, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2" fill="#e2e8f0">GEMINI 4 CREATIVE SHOWCASE</text>
+
+  <!-- Gemini 4-Point Star Icon -->
+  <g transform="translate(46, 82)" filter="url(#softGlow)">
+    <path d="M28 0 C29.5 19.5 36.5 26.5 56 28 C36.5 29.5 29.5 36.5 28 56 C26.5 36.5 19.5 29.5 0 28 C19.5 26.5 26.5 19.5 28 0 Z" fill="url(#starGrad)"/>
+  </g>
+
+  <!-- Main Title -->
+  <text x="116" y="125" font-family="system-ui, -apple-system, 'Segoe UI', Inter, Roboto, sans-serif" font-size="46" font-weight="800" letter-spacing="-0.8" fill="url(#titleGrad)">Awesome Gemini</text>
+
+  <!-- Subtitle -->
+  <text x="46" y="166" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="500" fill="#cbd5e1">
+    3D 游戏 · 体素世界 · 机械爆炸剖视 · GLSL 着色器 · SVG 动效 · 真实开源 Prompt
+  </text>
+  <text x="46" y="192" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="13" fill="#94a3b8">
+    Every work source-linked with visual preview · Playable browser demos · Structured JSON + Interactive Web Gallery
+  </text>
+
+  <!-- Bottom Feature Chips -->
+  <g transform="translate(46, 210)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">
+    <rect x="0" y="0" width="128" height="24" rx="6" fill="#ec4899" fill-opacity="0.14" stroke="#ec4899" stroke-opacity="0.45"/>
+    <text x="64" y="16" text-anchor="middle" fill="#fbcfe8">652 Verified Works</text>
+
+    <rect x="138" y="0" width="126" height="24" rx="6" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-opacity="0.45"/>
+    <text x="201" y="16" text-anchor="middle" fill="#a7f3d0">37 Playable / Code</text>
+
+    <rect x="274" y="0" width="136" height="24" rx="6" fill="#f59e0b" fill-opacity="0.14" stroke="#f59e0b" stroke-opacity="0.45"/>
+    <text x="342" y="16" text-anchor="middle" fill="#fde68a">25 Verbatim Prompts</text>
+  </g>
+
+  <!-- Right Side: 2x2 Periodic Table Element Tiles for Neon(10), Carbon(6), Hydrogen(1), Argon(18) -->
+  <g transform="translate(650, 30)" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif">
+    <!-- 10 Ne Neon -->
+    <g transform="translate(0, 0)">
+      <rect width="108" height="94" rx="14" fill="#16102c" fill-opacity="0.9" stroke="#ec4899" stroke-width="1.5"/>
+      <text x="12" y="22" font-size="11" font-weight="700" fill="#f472b6">10</text>
+      <text x="96" y="22" text-anchor="end" font-size="10" font-weight="600" fill="#f9a8d4">20.18</text>
+      <text x="54" y="58" text-anchor="middle" font-size="32" font-weight="800" fill="#fdf2f8">Ne</text>
+      <text x="54" y="79" text-anchor="middle" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#f472b6">NEON</text>
+    </g>
+
+    <!-- 6 C Carbon -->
+    <g transform="translate(120, 0)">
+      <rect width="108" height="94" rx="14" fill="#0d1b38" fill-opacity="0.9" stroke="#3b82f6" stroke-width="1.5"/>
+      <text x="12" y="22" font-size="11" font-weight="700" fill="#60a5fa">6</text>
+      <text x="96" y="22" text-anchor="end" font-size="10" font-weight="600" fill="#93c5fd">12.01</text>
+      <text x="54" y="58" text-anchor="middle" font-size="32" font-weight="800" fill="#eff6ff">C</text>
+      <text x="54" y="79" text-anchor="middle" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#60a5fa">CARBON</text>
+    </g>
+
+    <!-- 1 H Hydrogen -->
+    <g transform="translate(0, 106)">
+      <rect width="108" height="94" rx="14" fill="#09242d" fill-opacity="0.9" stroke="#06b6d4" stroke-width="1.5"/>
+      <text x="12" y="22" font-size="11" font-weight="700" fill="#22d3ee">1</text>
+      <text x="96" y="22" text-anchor="end" font-size="10" font-weight="600" fill="#67e8f9">1.008</text>
+      <text x="54" y="58" text-anchor="middle" font-size="32" font-weight="800" fill="#ecfeff">H</text>
+      <text x="54" y="79" text-anchor="middle" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#22d3ee">HYDROGEN</text>
+    </g>
+
+    <!-- 18 Ar Argon -->
+    <g transform="translate(120, 106)">
+      <rect width="108" height="94" rx="14" fill="#29180d" fill-opacity="0.9" stroke="#f59e0b" stroke-width="1.5"/>
+      <text x="12" y="22" font-size="11" font-weight="700" fill="#fbbf24">18</text>
+      <text x="96" y="22" text-anchor="end" font-size="10" font-weight="600" fill="#fcd34d">39.95</text>
+      <text x="54" y="58" text-anchor="middle" font-size="32" font-weight="800" fill="#fffbeb">Ar</text>
+      <text x="54" y="79" text-anchor="middle" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#fbbf24">ARGON</text>
+    </g>
+  </g>
+</svg>

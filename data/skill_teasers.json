@@ -1,0 +1,1337 @@
+{
+  "config": {
+    "enabled": false,
+    "product_name": "Gemini 4 Masterpiece Skill",
+    "tagline_zh": "220 篇高赞 Gemini 4 游戏、机械爆炸图、体素与着色器作品 1:1 逆向复刻 Agent 旗舰技能包",
+    "price_usd": "$9",
+    "price_cny": "¥39",
+    "price_usdc": "9 USDC",
+    "github_pages_base": "https://ecrivaine.github.io/awesome-gemini-4/prompts.html",
+    "repo_blob_base": "https://github.com/ecrivaine/awesome-gemini-4/blob/main/",
+    "checkout_url_global": "",
+    "checkout_url_cn": "",
+    "checkout_url_x402": ""
+  },
+  "teasers": {
+    "neon-fighter-jets-game": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中构建一款 60fps 街机拟真混合手感的 3D 喷气式战斗机狗斗游戏《NEON ACE》（仅通过 ES Module importmap 引入 Three.js r165 及 UnrealBloomPass，零外部图片/模型/音频文件）……",
+      "remaining_words": 586,
+      "unlock_highlights": "双发隐身战机气动建模 + Simplex 雪山峡谷地形碰撞 + 比例导引热追踪导弹与平视显示器 HUD"
+    },
+    "neon-5-planet-stewardship-game": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "构建一个 100% 纯代码生成（零外部贴图、模型与音频）的单 HTML 3D 太空行星生态经营游戏《Five Worlds Stewardship》，使用 Three.js + 自定义球面 PBR GLSL 着色器 + Web Audio API……",
+      "remaining_words": 454,
+      "unlock_highlights": "五颗差异化自定义球面 PBR 行星着色器 + 球面经纬网格建造 + 贝塞尔星际货运航线与生成式环境音"
+    },
+    "neon-tide-atlas": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "请构建一款名为《Tide Atlas》的单文件离线可玩 3D 海洋黑洞探索游戏（单一完整 `index.html`，通过 ES Module importmap 引入 Three.js r165，零外部图片/模型/音频资源）……",
+      "remaining_words": 499,
+      "unlock_highlights": "克尔黑洞引力透镜多普勒天穹着色器 + 6 层 Gerstner 镜面菲涅尔海洋 + 潮汐水龙卷掠海驾驶"
+    },
+    "neon-video-to-game-demo": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中构建一款基于「实拍街头滑板/自由跑酷视频逆向空间重建」的第三人称可玩 3D 动作游戏《Street Flow》（Three.js + 自定义卡通物理着色器，零外部资产）。 1. 镜头透视与场景色调 1:1 复刻……",
+      "remaining_words": 406,
+      "unlock_highlights": "参考视频空间透视相机标定 + 程序化关节角色动作状态机 + 街头滑板/跑酷实时交互还原"
+    },
+    "neon-perspective-shifting-game": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "请创建一个单文件 Three.js 2D/3D 视角翻转视错觉解谜平台游戏《Paper Dimension》（纯代码正交/透视维度折叠机制，零外部图片与音频）。 1. 纸片手绘角色与立体浮空遗迹：使用离屏 Canvas 绘制带白色剪纸描边与眨眼帧动画的像素纸片勇者（Billboard 平面网格）……",
+      "remaining_words": 408,
+      "unlock_highlights": "正交 2D 侧视与透视 3D 空间平滑矩阵插值 + 视错觉跨深度断桥拼接算法 + 纸片角色翻转动画"
+    },
+    "argon-tennis-showcase": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个独立的 `index.html` 中构建一款高速爽快的 3D 街机大满贯网球对抗游戏《Grand Court 3D》（Three.js + 自定义球场着色器 + Web Audio，零外部资源）。 1. 赛场视觉与程序化球员：构建蓝绿双色硬地大满贯中心球场、球网柔体震动网格、裁判椅……",
+      "remaining_words": 429,
+      "unlock_highlights": "马格努斯上旋/切削空气动力学方程 + 慢动作扣杀特写 + 击球时机判定环与锦标赛 AI"
+    },
+    "grand-theft-argon": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "请在单个自包含 `index.html` 中构建一座 1986 霓虹复古漫画描边（Cel-Shaded Comic Ink Outline）风格的程序化 3D 开放世界都市沙盒《Vice Neon 1986》（Three.js + GLSL，零外部资产）。 1. 漫画阶梯光照与海滨都市生成……",
+      "remaining_words": 412,
+      "unlock_highlights": "1986 迈阿密漫画墨线描边渲染 + 区块流式海滨都市 + 跑车/快艇/直升机三栖物理与六星警匪追缉"
+    },
+    "argon-valley": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中构建一款温暖治愈的海岛山谷生活模拟 3D 游戏《Cozy Horizon Valley》（Three.js + 自定义顶点着色器 + Web Audio，零外部资源）。 1. 滚筒弯曲星球视觉（Curved-World Vertex Shader）……",
+      "remaining_words": 385,
+      "unlock_highlights": "滚筒弯曲星球地平线（Curved-World）顶点着色器 + 钓鱼/捕虫/伐木建造生活循环 + 四时段自然光影"
+    },
+    "argon-airspace": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中构建一款 1950 年代复古荧光管航空交通管制策略游戏《Retro Radar ATC》（Three.js + 余晖后处理着色器 + Web Audio，零外部资产）。 1. 复古塔台雷达与立体空域双视图……",
+      "remaining_words": 383,
+      "unlock_highlights": "1950 年代琥珀荧光雷达屏 + 鼠标拖拽 Catmull-Rom 进近航线 + TCAS 防撞告警与侧风跑道降落"
+    },
+    "argon-towers": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个独立的 `index.html` 中构建一款支持「自由筑墙拼搭迷宫」的高策略 2.5D 立体战术塔防游戏《Bastion Maze TD》（Three.js 正交/微透视渲染 + 动态寻路，零外部资源）。 1. 开放网格筑墙与实时防封死动态 A* 校验……",
+      "remaining_words": 370,
+      "unlock_highlights": "开放棋盘筑墙迷宫（Open-Field Mazing） + 实时重算防封死动态 A* 流场 + 五类协同炮塔与 Boss 波次"
+    },
+    "argon-the-corridor": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中构建一款第一人称写实心理悬疑无限回廊解谜游戏《Looping Corridor》（Three.js PBR + 自定义后处理着色器 + Web Audio 空间声学，零外部贴图与音频）……",
+      "remaining_words": 407,
+      "unlock_highlights": "35mm VHS 色散颗粒后处理 GLSL + 体积手电筒聚光阴影锥 + 5 轮环境异变无限回廊解谜"
+    },
+    "neon-synthwave-mini-golf": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中构建一款充满 1980 年代复古未来主义（Synthwave Outrun）美学的 3D 迷你高尔夫闯关游戏《Neon Putt 1984》（Three.js + UnrealBloomPass + Web Audio，零外部资源）……",
+      "remaining_words": 384,
+      "unlock_highlights": "80 年代霓虹线框落日美学 + 球体斜坡/风车碰撞动量守恒物理 + 拖拽蓄力抛物预测线与 9 洞关卡"
+    },
+    "carbon-tactical-fps-browser": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js 构建一款手感硬朗的第一人称现代室内训练场与掩体突击战术射击游戏《Breach & Clear FPS》（PointerLockControls + 零外部模型资源）……",
+      "remaining_words": 372,
+      "unlock_highlights": "第一人称双持枪械程序化后坐力/换弹动画 + 掩体战术射击 AI + 机械瞄具（ADS）平滑开镜与弹孔火花"
+    },
+    "argon-webgl-mahjong": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js PBR + 轻量级刚体冲量求解器构建一款兼具真实物理碰撞质感与经典上海麻将规则的 3D 游戏《Jade & Ivory Mahjong Physics》（零外部贴图与音频）。 1. 144 张立体麻将牌材质与离屏矢量凹凸合成……",
+      "remaining_words": 342,
+      "unlock_highlights": "离屏Canvas全套144张清漆凹刻牌面 + 240Hz刚体落牌堆叠与碰撞冲量物理 + 逆向成对拆牌100%可解局算法"
+    },
+    "neon-dungeon-explorer-takeover": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js 构建一款兼具「全自动挂机观战 AI 勇者」与「玩家随时无缝按键接管（Instant Takeover）」特色的火把暗黑 3D 地牢探险游戏《Torchlight Autonomous Delver》……",
+      "remaining_words": 372,
+      "unlock_highlights": "AI 自动寻路探索与玩家一键无缝接管机制 + 动态摇曳火把点光源地牢 + 宝箱战利品与机关陷阱"
+    },
+    "hydrogen-taj-vice-single-html": {
+      "recommended_model": "Gemini 4 Hydrogen",
+      "preview_snippet": "请在一个轻量自包含的 `index.html` 中使用 Three.js 构建一款异域复古霓虹街机漂移驾驶游戏《TAJ VICE》（零外部模型、贴图与音频）。 1. 白色大理石穹顶地标与霓虹街区几何：中心广场按 `1:1.618` 黄金立面比例参数化构建双层洋葱主穹顶（`H=36m`）……",
+      "remaining_words": 322,
+      "unlock_highlights": "穹顶宣礼塔黄金比例地标与霓虹街区 + 自行车动力学模型与手刹后轮侧滑漂移计分 + 检查点限时连击闭环"
+    },
+    "neon-100kb-shader-dungeon-game": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在总文件体积严格控制在 100KB 以内的单个自包含 `index.html` 中，构建一款零外部图片/模型、100% 由实时 GLSL 着色器生成所有表面材质与光影的第一人称复古暗黑地牢探索游戏《Shader Crypt》。 1. BSP 随机地牢与纯着色器表面纹理……",
+      "remaining_words": 323,
+      "unlock_highlights": "BSP 连通地牢生成 + 100% 纯 GLSL 三维 Voronoi 青苔石砖凹凸光影 + 纯代码怪物战斗与迷雾小地图"
+    },
+    "neon-webgpu-frog-ferry-game": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个独立的 `index.html` 中使用 Three.js（支持 WebGPU / WebGL2 渲染）构建一款清新治愈、物理反馈细腻的水上摆渡闯关小游戏《Frog Ferry（青蛙渡船）》（零外部资产）。 1. 清澈溪流着色器与木船偏载浮力物理……",
+      "remaining_words": 305,
+      "unlock_highlights": "木筏四角阿基米德偏载吃水横滚物理 + 青蛙乘客抛物线跳船交互 + 溪流漩涡漂流闯关与木琴蛙鸣音效"
+    },
+    "neon-silicon-cpu-breakout": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "请在一个独立的 `index.html` 中构建「从硅片晶体管到屏幕像素（Silicon-to-Screen）」的全栈交互式 8-bit 计算机三维模拟器，使用 Three.js 渲染并在真实逻辑门网表电路上实时运行经典《打砖块（Breakout）》游戏……",
+      "remaining_words": 574,
+      "unlock_highlights": "2,000 + 真逻辑门级 8-bit CPU/VRAM 网表仿真 + CRT 屏幕到硅晶圆 100x 连续缩放 + 点击短路晶体管实时引发游戏故障"
+    },
+    "argon-little-knight-clockwork-colossus": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js 构建一款微缩暗黑童话风巨物攀爬 Boss 战动作游戏《Little Knight: Clockwork Colossus》（零外部模型与贴图）。 1. 18 倍尺度反差发条青铜巨像建模……",
+      "remaining_words": 300,
+      "unlock_highlights": "18倍尺度差发条青铜巨像齿轮躯干 + 磁性钩爪摆荡攀爬与0.18s精准格挡弹反 + 背部三枚发条核心破坏战"
+    },
+    "argon-enchanted-musical-meadow": {
+      "recommended_model": "Gemini 4 Argon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js WebGL2 + 自定义 GLSL 顶点/片元着色器 + Web Audio API 构建一座支持鼠标光标与可选摄像头手势实时弹奏的无限夜光音乐草甸《Enchanted Musical Meadow》（默认零外部资源即可完整运行）……",
+      "remaining_words": 524,
+      "unlock_highlights": "环形无限包裹夜光花海（8.2 万草丛与萤火虫） + 1-Euro 滤波手势/光标拨弦 + Web Audio 音乐厅竖琴合成器"
+    },
+    "argon-snake-arena-with-abilities": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js + `UnrealBloomPass` 构建一款带主动战术技能的高帧率 3D 霓虹贪吃蛇多蛇同屏竞技场乱斗游戏《Apex Serpent Arena》（零外部资源）。 1. 连续路径历史样条蛇身与发光鳞甲……",
+      "remaining_words": 257,
+      "unlock_highlights": "3D霓虹多蛇同屏竞技场博弈AI + 四大主动技能（冲刺截断/幽灵穿身/磁力吸豆/冲击波） + 等弧长样条蛇身跟随"
+    },
+    "argon-rainfall-runoff-lstm-visualization": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js + Canvas 双视图构建一套物理量纲与守恒方程严密的「三维流域降雨径流物理过程与教学演示门控递归核（Pedagogical Surrogate LSTM）流量过程线对比工作台」（零外部资产）……",
+      "remaining_words": 1111,
+      "unlock_highlights": "分段初损SCS-CN产流（零雨量/初损内严格零产流）与D8汇流 + 显式参数教学代理门控递归核 + 全流域水量平衡方程核验"
+    },
+    "argon-outrun-website": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js + 后处理辉光构建一个「可亲自驾驶 80 年代跳灯超跑在霓虹海岸公路飞驰浏览作品」的 Outrun 街机驾驶交互网站《Outrun Highway Portfolio》（零外部资源）。 1. 无尽起伏弯道公路与棕榈霓虹景观……",
+      "remaining_words": 320,
+      "unlock_highlights": "80 年代超跑立体驾驶交互式个人主页 + 高速公路路牌作品集传送门 + 车载卡带式 Synthwave 音乐切换器"
+    },
+    "argon-heatsink-racing": {
+      "recommended_model": "Gemini 4 Argon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js + `UnrealBloomPass` + Web Audio API 构建一款速度感凌厉的第一/第三人称 3D 竞速无人机穿越赛游戏《Heatsink Drone……",
+      "remaining_words": 489,
+      "unlock_highlights": "六自由度四旋翼气动飞控手感 + 气动套件与电机电池改装车库 + 霓虹穿越门计时赛"
+    },
+    "argon-pluvia-harp": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用高帧率 HTML5 Canvas 2D + Web Audio API 构建一款唯美治愈的雨滴光影竖琴音乐互动作品《PLUVIA — Raindrop Harp》（零外部资源）。 1. 一维波动阻尼发光琴弦与飞溅粒子……",
+      "remaining_words": 233,
+      "unlock_highlights": "高帧率Canvas一维波动阻尼发光琴弦 + 雨滴坠落拨弦飞沫涟漪与音游/禅意双模式 + 空灵竖琴泛音混响合成器"
+    },
+    "neon-aphelion-station-arena-shooter": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js WebGL2 + 自定义 GLSL 着色器 + `UnrealBloomPass` 构建一款致敬《雷神之锤》高速移动手感的轨道空间站第一人称竞技场射击游戏《Aphelion Station》（零外部模型、贴图与音频）……",
+      "remaining_words": 509,
+      "unlock_highlights": "空间站室内外失重甲板竞技场 + 四把自定义 GLSL 体积能量武器 + 渐冷焦痕贴花与空战音效"
+    },
+    "argon-flutter-car-infotainment": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请基于 Flutter（Dart 单工程 `lib/main.dart`，纯 `CustomPainter` + `Matrix4` 透视投影与片段着色器，零外部 3D 资产；注：原作即为 Flutter 车载 HMI 演示）构建一套旗舰新能源汽车智能中控座舱系统……",
+      "remaining_words": 354,
+      "unlock_highlights": "Flutter CustomPainter与Matrix4三维车模操控 + IDM跟驰与MOBIL自动换道智驾沙盘 + 12栅格双温区车机卡片"
+    },
+    "neon-threejs-agent-action-rpg": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js PBR + 骨骼层级程序化动画 + Web Audio API 构建一款打击感扎实的第三人称奇幻地牢动作 RPG《Shattered Reliquary》（零外部图片、模型与音频资源）。 1. 哥特遗迹地牢与越肩弹簧相机……",
+      "remaining_words": 373,
+      "unlock_highlights": "第三人称越肩锁定相机 + 三段轻重连招顿帧与无敌帧翻滚 + 圣殿守卫多阶段 Boss 战"
+    },
+    "neon-build-a-side-scrolling-obstacle-game": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用高帧率 HTML5 Canvas 2D + Web Audio API 构建一款手感丝滑的横向卷轴飞行闯关街机游戏《Cyber-Wing Pulse》（零外部资源）。 1. 双操作高精度运动手感……",
+      "remaining_words": 257,
+      "unlock_highlights": "高帧率Canvas四层视差赛博雨夜都市 + 脉冲拍翼与水平相位冲刺高上限手感 + 闭合激光闸门与擦弹护盾"
+    },
+    "carbon-three-dimensional-racing-game": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js 构建一款拟真与街机手感兼具的 3D 专业场地锦标赛赛车游戏《Carbon GT Apex》（零外部模型与音频）。 1. 闭合立体专业赛道生成：利用闭合三维 `CatmullRomCurve3` 挤压构建包含发卡弯、S 连续弯……",
+      "remaining_words": 312,
+      "unlock_highlights": "闭合环形高低起伏专业 GT 赛道 + Raycast 四轮独立悬挂与轮胎抓地力曲线物理 + 5 辆竞争 AI 赛车与车内/追尾多视角"
+    },
+    "carbon-three-js-3d-crane-game-mallow-catch-demo": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js PBR + 刚柔混合碰撞物理构建一款超萌街机厅 3D 抓娃娃机游戏《Mallow Catch 3D》（零外部贴图与音频）。 1. 马卡龙糖果色透明街机柜台：构建带四面高透反光亚克力玻璃罩、顶部跑马灯珠……",
+      "remaining_words": 324,
+      "unlock_highlights": "三爪金属抓钩铰链闭合夹持物理 + Q 弹棉花糖毛绒玩偶软体挤压碰撞 + 糖果色玻璃街机柜与投币图鉴收集"
+    },
+    "carbon-a-miniature-3d-kart-racing-browser-game": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js 构建一款微缩桌面比例尺的书桌微缩玩具卡丁车竞速游戏《DeskRacer 3D》（零外部资源）。 1. 创意十足的巨型书桌文具赛道：在温暖阳光照射的木纹书桌上，用粉笔虚线与回形针护栏围出蜿蜒赛道——途经「倾斜塑料直尺飞跃跳台……",
+      "remaining_words": 256,
+      "unlock_highlights": "书桌文具微缩赛道（尺子斜坡/咖啡杯弯道/橡皮擦路障） + 三段跳漂移涡轮蓄力（Mini-Turbo） + 趣味道具箱对抗"
+    },
+    "carbon-pixel-art-remake-of-theme-park-game": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请构建一款致敬牛蛙经典《Theme Park》的单文件等轴测像素艺术主题公园经营游戏《Theme Park HD》（单一完整 index.html，原生 Canvas 2D 开启 image-rendering: pixelated 整数倍缩放，零外部贴图与音频）……",
+      "remaining_words": 331,
+      "unlock_highlights": "2:1 等轴测像素地块与设施动画 + 游客与员工 AI 状态机 + 经营经济与复古声景"
+    },
+    "carbon-a-3d-game-built-with-gemini-4-carbon": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js 构建一款阳光明媚的科技园区 3D 开放探索游戏《Pelican Campus Quest》（零外部模型与音频）。 1. 科技园区立体地标建模：程序化构建白色张拉膜太阳翼主穹顶、草坪喷泉广场（产生上升暖气流柱）、棕榈林荫道……",
+      "remaining_words": 291,
+      "unlock_highlights": "张拉膜穹顶科技园区沙盒建模 + 高斯热气流上升滑翔升阻方程与单车压弯物理 + 校园收集任务与木琴声景"
+    },
+    "carbon-point-and-click-adventure-game-built-with-ai": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在单个自包含 index.html 中构建一款致敬经典 SCUMM 风格的独立开发者幽默点击式冒险解谜游戏《Ship Quest: Vibe Coder's Deadline》（零外部图片与音频，纯 Canvas 2D 矢量像素混合手绘渲染）。 1. 多房间独立开发叙事场景……",
+      "remaining_words": 352,
+      "unlock_highlights": "多房间独立开发叙事场景 + 经典动词交互与物品合成解谜 + 分支毒舌对话树与声景"
+    },
+    "carbon-gamified-3d-quest-showing-trees-talking-underground": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在单个自包含 index.html 中使用 Three.js + 自定义 GLSL 着色器 + UnrealBloomPass 构建一款揭示森林树木地下菌根网络通信的 3D 生态探索解谜游戏《The Wood Wide Web》（零外部资产）。 1. 地表森林与地下根际双层剖视世界……",
+      "remaining_words": 329,
+      "unlock_highlights": "地表森林与地下根际双层剖视世界 + 自定义 GLSL 养分与化学预警脉冲着色器 + 生态守护任务与自然声景"
+    },
+    "carbon-real-time-browser-rts-game-evolution": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个独立的 index.html 中构建一款融合古印度螺旋战阵「Chakravyuha（轮阵）」与时代科技演进的实时战略（RTS）网页游戏（使用 Three.js 俯视战略相机与实例化渲染，零外部贴图或音频）。 1. 七重螺旋战阵与三时代演进……",
+      "remaining_words": 340,
+      "unlock_highlights": "七重螺旋战阵与三时代演进 + 框选编队与网格流场寻路 AI + 战术小地图与史诗打击声景"
+    },
+    "hydrogen-a-browser-game-with-on-chain-scores": {
+      "recommended_model": "Gemini 4 Hydrogen",
+      "preview_snippet": "请在单个自包含 index.html 中构建一款节奏凌厉的霓虹精灵街机闯关游戏《Sheytonak》，并集成一套可在桌面浏览器独立测试与逐帧核验的「成绩上链存证（On-Chain Score Attestation）验证台」（零外部资源）。 1. 60fps 种子确定性街机循环……",
+      "remaining_words": 388,
+      "unlock_highlights": "60fps 种子确定性街机循环 + 输入帧承诺哈希与 EVM 上链存证模块 + 独立防篡改回放校验器"
+    },
+    "neon-make-an-expressionist-art-game-in-one-html-file": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的单个 index.html 文件中构建一款零外部依赖的无尽表现主义油画艺术游戏《Chromatic Tempest》（原生 WebGL2 厚涂笔触着色引擎 + Web Audio 通感生成音乐）。 1. 实时表现主义厚涂笔触流体场：融合梵高《星月夜》与德国表现主义狂野笔触美学……",
+      "remaining_words": 298,
+      "unlock_highlights": "实时表现主义厚涂笔触流体场 + 情绪色谱漫游与动态重绘玩法 + 声画通感配乐与定格装裱"
+    },
+    "neon-build-a-3d-game-with-antigravity-swarm": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "请按多智能体并行协同（Antigravity Swarm）模块化工程规范，在单个可独立运行的 index.html 中使用 Three.js 构建一款 3D 反重力机甲浮岛守卫游戏《Swarm Protocol: Aegis》（零外部资产）……",
+      "remaining_words": 383,
+      "unlock_highlights": "四大解耦子系统契约 + 立体钩爪机动与蜂群空战 + GLSL 蜂窝力场护盾与遥测 HUD"
+    },
+    "carbon-animated-svg-of-game-controller-riding-a-pelican-bicycle": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请创建一个零外部图片、纯内联矢量 <svg> 结合 requestAnimationFrame 闭环运动学驱动的可交互矢量动画小游戏《Pelican & Gamepad Tandem Ride》（单一完整 index.html）。 1. 精密分层 SVG 角色与双人单车造型：前座是一只大喉囊随风鼓动……",
+      "remaining_words": 346,
+      "unlock_highlights": "精密分层 SVG 角色与双人单车造型 + 双骨骼逆运动学与视差卷轴 + 街机跨障操控与合成音效"
+    },
+    "carbon-playable-3d-hypercar-racing-game-in-three-js": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 index.html 中使用 Three.js（importmap r165，零外部模型与贴图）构建一款落日海滨悬崖公路 3D V12 超跑竞速游戏《Apex V12: Coastal Riviera》。 1. 中置 V12 超跑建模与主动空气动力学……",
+      "remaining_words": 353,
+      "unlock_highlights": "中置 V12 超跑建模与主动空气动力学 + 样条悬崖海景公路与四轮悬挂漂移物理 + 多谐波 V12 声浪合成器与数字仪表"
+    },
+    "carbon-3d-mario-odyssey-web-game-built-with-three-js": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在单个自包含 `index.html` 中使用 Three.js 构建一款采用 100% 原创美术设定、跳跃手感扎实的箱庭探索 3D 平台游戏《Skyward Brim……",
+      "remaining_words": 448,
+      "unlock_highlights": "原创发条浮岛立体箱庭关卡 + 进阶体操平台状态机与「回旋猎帽悬停踏跳」 + 防遮挡轨道相机与木琴管乐声景"
+    },
+    "carbon-browser-shooter-game-built-by-multi-agent-ai": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在单个自包含 index.html 中使用 Three.js + PointerLock 鼠标锁定构建一款由多智能体分模块协同设计的高机动科幻竞技场第一人称射击游戏《Nexus Vanguard FPS》（零外部素材）。 1. 多层立体擂台与三系持枪模型（Viewmodel）：搭建含二层连廊……",
+      "remaining_words": 293,
+      "unlock_highlights": "多层立体擂台与三系持枪模型 + 战术分工敌方小队 AI + 打击反馈闭环与战术 HUD"
+    },
+    "carbon-testing-video-to-game-conversion-in-three-js": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 index.html 中使用 Three.js + 自定义 GLSL 着色器构建一套「AI 生成视频镜头转实时可玩 3D 场景」逆向重建演示《Cine2Play: Rainy Neon Alley》（零外部贴图与模型）。 1. 电影感雨夜霓虹窄巷三维空间重建……",
+      "remaining_words": 340,
+      "unlock_highlights": "电影感雨夜霓虹窄巷三维空间重建 + 潮湿积水镜面反射与雨丝粒子 + 原片推轨运镜复刻与自由漫游无缝接管"
+    },
+    "neon-watermelon-basketball-demo": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 index.html 中使用 Three.js 构建一款物理反馈爽快爆棚的街头恶搞投篮游戏《Watermelon Hoops: Juicy Splat》（零外部素材，100% 纯代码合成纹理与音效）。 1. 条纹大西瓜程序化材质与柔性篮网物理……",
+      "remaining_words": 309,
+      "unlock_highlights": "条纹大西瓜程序化材质与柔性篮网物理 + 抛物线后旋投篮与「碎瓜飙汁」破坏系统 + 动态横移篮板挑战与爽感音效"
+    },
+    "neon-space-racing-prototype": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "请在一个自包含的 index.html 中使用 Three.js + 三维平行传输标架算法构建一款穿越小行星带与气态巨行星光环的反重力太空竞速游戏《Hyperion Zero-G Racer》（零外部模型、贴图与音频）……",
+      "remaining_words": 381,
+      "unlock_highlights": "无万向节死锁 360° 螺旋磁浮赛道 + 双短舱赛艇空气制动与 AI 超车 + 速度星流拉伸与电子浪潮配乐"
+    },
+    "neon-tower-defense-prototype": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在单个自包含 `index.html` 中使用 Three.js 等轴测相机与辉光管线构建一款主打「六边形地形高差 + 元素联动反应」的 3D 战术塔防游戏《Hexa-Element Bastion》（零外部贴图、模型与音频）……",
+      "remaining_words": 304,
+      "unlock_highlights": "轴向坐标六边形高低差悬崖棋盘 + 水火雷冰四大元素反应增伤塔系 + 空地双层波次与射程热力预览"
+    },
+    "neon-prototype-an-escape-room-with-playable-clues": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在单个自包含 index.html 中使用 Three.js PBR 材质构建一款线索逻辑严密、全程真实可推理解开的 3D 古典观星密室逃脱游戏《The Astrolab Chamber》（零外部贴图与音频资源）。 1. 黄铜桃花心木观星密室与特写推近机位……",
+      "remaining_words": 315,
+      "unlock_highlights": "黄铜桃花心木观星密室与特写推近机位 + 随机种子多级真实可玩谜题链 + 随身线索手账与机械声景"
+    },
+    "neon-build-a-first-person-mystery-in-a-3d-neighborhood": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在单个自包含 index.html 中使用 Three.js 构建一款无缝进出街边店铺、盘问居民并搜证破案的 3D 街区第一人称悬疑推理游戏《Midnight on Maple Block》（零外部贴图、模型与音频）。 1. 无加载室内外一体化 3D 暮色街区：程序化搭建黄昏微雨笼罩的十字街角……",
+      "remaining_words": 296,
+      "unlock_highlights": "无加载室内外一体化 3D 暮色街区 + 现场物证检视与证词矛盾击破系统 + 真凶指认闭环与黑色爵士声景"
+    },
+    "argon-airport-flight-simulator": {
+      "recommended_model": "Gemini 4 Argon",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js 构建一款拟真度扎实的民航客机起降与五边进近模拟游戏《Runway ILS Flight Sim》（零外部模型与贴图）。 1. 国际机场双跑道与助航灯系建模……",
+      "remaining_words": 434,
+      "unlock_highlights": "双跑道机场助航灯光沙盘 + 四力平衡气动与起落架缓冲物理 + ILS 盲降下滑道仪表"
+    },
+    "carbon-a-3d-basketball-court-generated-with-code": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 index.html 中使用 100% 纯代码 Three.js、离屏 Canvas PBR 纹理与实时平面反射构建一座写实级 3D 职业枫木篮球馆及第一人称投篮练习场（零外部资产）。 1. 建筑级程序化木地板与镜面清漆反射……",
+      "remaining_words": 349,
+      "unlock_highlights": "建筑级程序化木地板与镜面清漆反射 + 双时段戏剧化光影切换 + 漫步运球与投篮物理"
+    },
+    "carbon-a-3d-browser-game-featuring-a-pelican": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在单个自包含 index.html 中使用 Three.js 构建一款妙趣横生的鹈鹕骑公路自行车收集 AI 算力芯片的 3D 街机闯关网页游戏《Pelican Silicon Pedal》（零外部模型与音频）。 1. 鹈鹕骑行精确运动学绑定……",
+      "remaining_words": 321,
+      "unlock_highlights": "鹈鹕骑行精确运动学绑定 + 海滨栈道跨障与算力芯片磁吸连击 + 飞羽粒子与放克声景"
+    },
+    "carbon-eight-ball-pool-game-across-four-ai-models": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 index.html 中使用 Three.js PBR 管线构建一款具备加塞旋转物理与完整美式黑八裁判规则的 3D 台球竞技游戏《Grand Master 8-Ball Pool》（零外部贴图与模型）。 1. 锦标赛球台与 16 颗酚醛树脂球渲染……",
+      "remaining_words": 351,
+      "unlock_highlights": "锦标赛球台与 16 颗酚醛树脂球渲染 + 子步长刚体碰撞与高低左右塞 + 美式黑八规则机与 AI 对手"
+    },
+    "neon-chamonix-ski-simulator": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js + 自定义雪面变形着色器构建一款高海拔高山自由滑雪与雪崩逃生模拟游戏《Chamonix Couloir Ski Sim》（零外部 3D 模型、贴图与音频资产）。 1. 勃朗峰高山冰川与陡峭雪槽（Couloir）程序化地形……",
+      "remaining_words": 421,
+      "unlock_highlights": "勃朗峰真实高程风格程序化陡坡雪道 + 刃角立刃刻滑（Carving）与粉雪切削凹槽着色器 + 动态板状雪崩气浪追逐与风声声景"
+    },
+    "carbon-tabletop-puzzle-game-built-with-gemini-models": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在单个自包含 index.html 中使用 Three.js 构建一款温润木质桌面微缩移车解谜游戏《Parking Bench Studio》（内置 BFS 最优步数求解器与基准自动推演模式，零外部贴图与模型）。 1. 午后阳光木作桌面微缩质感……",
+      "remaining_words": 338,
+      "unlock_highlights": "午后阳光木作桌面微缩质感 + 轴向阻尼滑移与磁吸落格手感 + 内置状态空间 BFS 求解器与关卡包"
+    },
+    "carbon-gameplay-snippets-from-a-3d-adventure-game": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 index.html 中使用 Three.js + 卡通描边着色器构建一款可旋转微缩箱庭视角的 3D 点击式叙事冒险游戏实机切片《Harbor Lights 3D Adventure》（零外部资产）。 1. 绘本风卡通渲染 3D 海港工坊箱庭……",
+      "remaining_words": 335,
+      "unlock_highlights": "绘本风卡通渲染 3D 海港工坊箱庭 + 点击波纹 A* 寻路与过肩动态构图 + 三维漫画对话气泡与木吉他声景"
+    },
+    "carbon-racing-game-created-from-a-playroom-photo": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在单个自包含 index.html 中使用 Three.js 构建一款将温馨儿童游戏室微缩化为巨型奇幻赛道的 3D 桌面玩具车竞速游戏《Playroom Micro Grand Prix》（零外部贴图、模型与音频）。 1. 巨人国视角儿童游戏室立体闭合赛道……",
+      "remaining_words": 322,
+      "unlock_highlights": "巨人国视角儿童游戏室立体闭合赛道 + 回力玩具车弹性悬挂与动态机关 + 贴纸风名次 HUD 与八音盒声景"
+    },
+    "carbon-a-3d-tennis-game-made-with-ai-agents": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 index.html 中使用 Three.js 构建一款具备马格努斯旋转空气动力学与鹰眼压线回放系统的 3D 职业网球竞技游戏《Grand Slam Court AI》（零外部贴图、模型与音频）。 1. 三大满贯球场材质与弹跳摩擦切换：程序化构建看台环绕的标准网球场……",
+      "remaining_words": 345,
+      "unlock_highlights": "三大满贯球场材质与弹跳摩擦切换 + 四种旋转挥拍与马格努斯弧线 + 鹰眼压线特写与大满贯计分"
+    },
+    "carbon-a-browser-shooter-game-generated-by-fable-5-2": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 index.html 中使用 Three.js + UnrealBloomPass 构建一款高速机动、爽感炸裂的复古赛博熔炉竞技场第一人称射击游戏《Inferno Forge FPS》（零外部资产）。 1. 熔岩铸造厂多层跳台竞技场……",
+      "remaining_words": 336,
+      "unlock_highlights": "熔岩铸造厂多层跳台竞技场 + 空中残影冲刺与火箭跳武器库 + 狂暴异形怪潮与重金属脉冲声景"
+    },
+    "neon-paper-airplane-wind-tunnel": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用纯原生 HTML5 Canvas / WebGL 与刚体气动求解器构建一座三合一「纸飞机实时风洞、四机竞速与十二机遗传演化实验室」（零外部图片与模型资产）。 1. 参数化折纸几何与实时烟线风洞（Wind Tunnel Mode）……",
+      "remaining_words": 366,
+      "unlock_highlights": "折纸翼型参数化几何与实时流线烟迹风洞 + 四机滑翔竞速闯关 + 十二机遗传变异气动演化实验台"
+    },
+    "carbon-tower-defense-game-with-zombies-on-a-bridge": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在单个自包含 index.html 中使用 Three.js + InstancedMesh 构建一款火力覆盖感极强的跨海悬索大桥尸潮倍增防御游戏《Bridge Last Stand: Zombie Surge》（零外部模型与音频）。 1. 跨海悬索大桥场景与百人实例化尸潮渲染……",
+      "remaining_words": 325,
+      "unlock_highlights": "跨海悬索大桥场景与百人实例化尸潮渲染 + 算术倍增光门与小队火力进化 + 防线炮塔支援与金属弹壳风暴"
+    },
+    "carbon-combat-drone-flight-and-weapons-simulator": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 index.html 中使用 Three.js + 自定义多光谱传感器后处理着色器构建一款硬核战斗无人机飞行与光电吊舱精确打击模拟器《Valkyrie UCAV Tactical Sim》（零外部资产）。 1. 穿越巡飞与高空盘旋光电吊舱双模式……",
+      "remaining_words": 363,
+      "unlock_highlights": "穿越巡飞与高空盘旋光电吊舱双模式 + 四通道热成像与微光夜视着色器 + 沙漠装甲车队与空地制导打击"
+    },
+    "carbon-character-animations-for-an-adventure-game": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在单个自包含 index.html 中使用 Three.js 层级骨骼系统构建一套冒险游戏角色绑定与程序化动作状态机工作台《Adventure Rig & Clip Studio》（含实时动作融合与关键帧曲线面板，零外部资产）。 1. 18 骨骼层级角色绑定与次级弹簧物理……",
+      "remaining_words": 366,
+      "unlock_highlights": "18 骨骼层级角色绑定与次级弹簧物理 + 八套冒险动作切片与平滑交叉融合 + 骨骼透视检视与实机试跑双模式"
+    },
+    "carbon-first-person-shooter-zombie-game-generated-by-ai": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 index.html 中使用 Three.js + 聚光灯体积浓雾构建一款紧张压迫感十足的暗夜迷雾农庄木板封窗生存打僵尸 FPS 游戏《Dead Fog Outpost》（一键生成单文件架构，零外部素材）。 1. 暗夜迷雾双层农庄与木板封窗防御闭环……",
+      "remaining_words": 327,
+      "unlock_highlights": "暗夜迷雾双层农庄与木板封窗防御闭环 + 枪挂体积手电光锥与粉笔墙购枪 + 四类异变丧尸爆头硬直与心跳声景"
+    },
+    "hydrogen-a-one-minute-html-shooter-prototype": {
+      "recommended_model": "Gemini 4 Hydrogen",
+      "preview_snippet": "请在一个轻量自包含的 index.html 中使用原生 HTML5 Canvas 2D 构建一款专精验证「极致输入响应与打击反馈循环（Game Feel）」的 60 秒街机双摇杆射击游戏原型《Pulse Loop 60s》（零外部依赖）。 1. 零延迟双摇杆输入与 60 秒高压生存循环……",
+      "remaining_words": 344,
+      "unlock_highlights": "零延迟双摇杆输入与 60 秒高压生存循环 + 实时可开关「打击感调校台」 + 亚毫秒级合成音效与瞬时重开"
+    },
+    "neon-sky-islands-cable-car": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请使用单文件 HTML + Three.js（ES Module）构建一座零外部素材的「悬空群岛与实时索道缆车」交互式 3D 微缩世界： 1. 悬空岛屿地形与植被：基于多层三维 Simplex 噪声生成主峰岛、中转礁岛与观景浮岛，顶部塑造平坦草甸与高山蓄水池，底部切削出倒锥形岩柱与垂挂藤根……",
+      "remaining_words": 387,
+      "unlock_highlights": "悬索垂度物理求解器 + 自定义瀑布水体着色器 + 浮空群岛程序化空间音效"
+    },
+    "neon-dbz-snake-road": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "构建一个单文件 Three.js 可高速漫游的「无尽金色云海蜿蜒巨蛇神道」3D 场景，严控帧率稳定且远近景零几何跳变： 1. 巨龙起点殿宇与蜿蜒栈道：在起点塑造张口露齿的巨型青石龙头牌楼与朱红廊柱宫殿；沿一条长达数千单位的三维正弦起伏 CatmullRomCurve3 样条挤压生成石砖路面……",
+      "remaining_words": 344,
+      "unlock_highlights": "蜿蜒龙脊样条曲面生成 + 阴间金色云海着色器 + 无跳变连续细节层次漫游"
+    },
+    "neon-alan-turing-1936-study": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请以 1936 年剑桥大学国王学院历史档案为考据基准，用单文件 Three.js 重建可第一人称交互漫游的「艾伦·图灵书房」数字孪生空间： 1. 乔治亚风格建筑与陈设建模：按真实室内尺度构建深色橡木护墙板、壁炉架、人字拼木地板与哥特式菱格铅框凸窗；精细程序化拼装橡木写字台、曲木扶手椅……",
+      "remaining_words": 351,
+      "unlock_highlights": "剑桥书房历史档案比例重建 + 铅框窗体积光尘埃 + 可检视手稿交互漫游"
+    },
+    "neon-10-effects-27kb-html": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请仅用零外部依赖的原生 WebGL2 与极简代码架构（严控总代码体积在 27 KB 以内），在单个 HTML 文件中打包实现 10 种截然不同的实时 3D 交互视觉特效： 1. 共享微内核架构：手写精简四阶矩阵库、全屏光线步进四边形与通用十万顶点缓冲区，所有特效共享统一的 `uTime`……",
+      "remaining_words": 394,
+      "unlock_highlights": "原生 WebGL2 共享着色器微内核 + 极简十合一视觉特效切换 + 指针场耦合"
+    },
+    "carbon-demon-slayer-infinite-castle": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "使用单文件 Three.js 纯程序化构建埃舍尔式四向重力翻转的「无限错位和风木构迷宫城」与纵深运镜场景： 1. 四向重力错位木构群落：围绕深不见底的巨型垂直中庭，按正立、左右侧壁垂直悬挂、顶部倒悬四种正交重力朝向，利用 InstancedMesh 模块化拼装数千组日式木梁斗拱、朱漆栏杆、榻榻米回廊……",
+      "remaining_words": 356,
+      "unlock_highlights": "多重重力错位木构建筑群生成 + 暖色障子门透光渲染 + 琵琶触发空间翻转"
+    },
+    "carbon-playable-1780-piano-salon": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "构建一个兼具 18 世纪欧洲古典室内光影氛围与真实复音演奏交互的单文件 Three.js「1780 年维也纳古董钢琴沙龙」3D 体验空间： 1. 1780 古钢琴与沙龙空间建模：考据莫扎特时代的五组音域维也纳古钢琴（Fortepiano），程序化精雕胡桃木窄长琴箱、锥形方腿、黄铜折页撑开的斜盖……",
+      "remaining_words": 366,
+      "unlock_highlights": "1780 维也纳古钢琴联动击弦机构 + 古典沙龙斜射光影 + 物理建模复音合成"
+    },
+    "neon-voyager-1-flight": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请使用单文件 Three.js 打造一部深空探测史诗级交互演示「旅行者 1 号：发射入轨与木星引力弹弓掠过」： 1. 探测器高精度工程组件：纯代码精密组装旅行者 1 号本体，包含直径 3.7 米白色抛物面高增益天线与中心馈源支架、十边形电子仪器舱、闪耀金光纹理的「旅行者金唱片」护盖……",
+      "remaining_words": 355,
+      "unlock_highlights": "旅行者一号高精度几何建模 + 木星大红斑湍流着色器 + 引力弹弓分镜运镜"
+    },
+    "carbon-lantern-river-night": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请用单文件 Three.js 构建一幅极具东方电影美学张力的「万盏孔明灯夜河漂流」实时 3D 场景： 1. 峡谷夜河与古渡场景构建：沿蜿蜒 S 形河道两侧生成远近层叠的黛青色剪影山峦、临水飞檐木栈桥、芦苇丛（InstancedMesh 微风摆动）以及数艘轻晃的乌篷小舟……",
+      "remaining_words": 382,
+      "unlock_highlights": "千盏孔明灯浮力粒子系统 + 河面动态波纹菲涅尔倒影 + 冷暖电影级辉光管线"
+    },
+    "argon-furlab-3d": {
+      "recommended_model": "Gemini 4 Argon",
+      "preview_snippet": "构建一个单文件 Three.js 实时毛发与绒毛材质交互实验室「FurLab 3D」，用纯着色器在浏览器中呈现细腻柔顺的可梳理毛皮： 1. 多层壳体渲染架构（Shell Texturing）：支持在圆球、环面结、圆角方枕与萌宠团子四种基础网格间一键切换，沿顶点法线向外连续生成 40 层同心透明壳体……",
+      "remaining_words": 365,
+      "unlock_highlights": "多层同心壳体毛发着色器 + 风力重力弹性偏移计算 + 鼠标实时梳毛流场贴图"
+    },
+    "carbon-underwater-atlantis": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "在单个 HTML 文件中用 Three.js 构建一座实时运行的「深海亚特兰蒂斯沉没遗迹」3D 奇观世界： 1. 环形神庙遗迹与海底生态：在起伏海床沙丘与海沟之上，按柏拉图同心环布局建造断壁残垣的多立克凹槽大理石柱廊、倾颓穹顶圣殿、巨型海神石雕残躯以及神庙中央悬浮自转……",
+      "remaining_words": 390,
+      "unlock_highlights": "水下体积光束与海床焦散着色器 + 古亚特兰蒂斯环形神庙 + 群体智能鱼群环游"
+    },
+    "neon-26mb-single-html-kingdom-swarm": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "采用多模块协同程序化建筑语法架构，在单文件 Three.js 中构建一座恢弘壮丽的「中世纪宏伟王城与昼夜生态」巨型数字沙盘： 1. 五大王城功能区模块化生成：依托高低错落的海岸山岬地形，分区生成山顶皇家主堡与双塔哥特大教堂（含飞扶壁与玫瑰花窗）、双层雉堞环城石墙与铁闸吊桥瓮城……",
+      "remaining_words": 371,
+      "unlock_highlights": "模块化中世纪王城分区语法生成 + 海量实例化建筑植被 + 全动态昼夜火把光影"
+    },
+    "argon-da-vinci-screw": {
+      "recommended_model": "Gemini 4 Argon",
+      "preview_snippet": "请以列奥纳多·达·芬奇《大西洋古抄本》1489 年手稿为蓝本，用单文件 Three.js 打造可交互拆解与驱动升空的「达芬奇空气螺旋桨（Vite Aerea）」3D 机械数字孪生： 1. 文艺复兴木构与螺旋翼面建模：用参数化螺旋方程精确生成两圈半连续上升的浆糊亚麻布螺旋翼面……",
+      "remaining_words": 367,
+      "unlock_highlights": "达芬奇空气螺旋桨参数化曲面 + 联动绞盘齿轮机构 + 升力螺旋气流粒子可视化"
+    },
+    "argon-seaplane-on-water": {
+      "recommended_model": "Gemini 4 Argon",
+      "preview_snippet": "构建一个单文件 Three.js 高审美海湾微缩场景「碧波上的复古双浮筒水上飞机」，重点打磨水面着色器与浮力耦合细节： 1. 复古上单翼水上飞机精模：纯代码拼装经典的红白相间流线机身、带斜撑杆与副翼的高置大展弦比机翼、星型气冷发动机整流罩、金属双叶螺旋桨（高转速下自动过渡至半透明动态模糊圆盘）……",
+      "remaining_words": 353,
+      "unlock_highlights": "双浮筒水上飞机几何造型 + 盖斯特纳波浪四点浮力摇摆 + 水面高光尾迹着色器"
+    },
+    "argon-tea-garden": {
+      "recommended_model": "Gemini 4 Argon",
+      "preview_snippet": "使用单文件 Three.js 构建一座静谧治愈的「日式禅意茶庭（露地与数寄屋茶室）」交互式 3D 庭院： 1. 茶室庭院空间营造：在微起伏的青苔庭院与枯山水白砂纹旁，建造半敞开式雪松木茶室（含缘侧木廊、榻榻米、竹帘、地炉与冒着袅袅白汽的铸铁茶釜）；沿飞石汀步连接横跨锦鲤池的朱漆拱形木桥、青石春日灯笼……",
+      "remaining_words": 339,
+      "unlock_highlights": "日式茶室曲桥与锦鲤池布局 + 添水竹筒周期物理敲击 + 漫天樱花实例化飘落"
+    },
+    "argon-interactive-sushi-box": {
+      "recommended_model": "Gemini 4 Argon",
+      "preview_snippet": "请用单文件 Three.js 与高精度程序化材质着色器，制作一个令人垂涎欲滴的「交互式日式漆器寿司便当盒」3D 美食把玩体验： 1. 重箱漆器与六款精致寿司建模：构建外黑内朱红的高光泽木胎重箱（带鎏金仙鹤纹盒盖）、绿色竹叶隔断、青瓷酱油碟、嫩粉甜姜片与山葵泥；盒内整齐陈列三文鱼握寿司……",
+      "remaining_words": 340,
+      "unlock_highlights": "漆器便当盒开盖交互 + 三文鱼油脂纹 + 鱼籽次表面折射着色器及筷子夹取弹性动效"
+    },
+    "neon-iterate-a-yacht-scene": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请基于单文件 Three.js 构建并深度打磨一座地中海航行态「60 米级三层甲板超级豪华游艇」3D 实时场景： 1. 流线型船体与三层甲板精装：采用平滑样条放样生成外飘破浪船艏与珍珠白流线船壳，逐层构建船尾亲水游泳平台、拼接缝清晰的金丝柚木主甲板露天沙龙、弧形熏黑全景挡风玻璃舰桥……",
+      "remaining_words": 346,
+      "unlock_highlights": "多层甲板豪华游艇流线船体 + 柚木与有色玻璃物理材质及船艏破浪开尔文尾流"
+    },
+    "neon-record-a-complete-animated-website-build": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请构建一个对标顶级创意技术工作室（MotionSites 级别）的单文件「全流程 3D 滚动编排动态官网」，实现 HTML 叙事排版与全屏 Three.js WebGL 舞台的丝滑帧级联动： 1. 主视觉精密动态雕塑：在全屏固定画布中央构建一座由拉丝钛合金万向节环……",
+      "remaining_words": 371,
+      "unlock_highlights": "视口平滑滚动时间轴绑定 + 玻璃金属色散主视觉雕塑 + 多幕分镜平滑插值运镜"
+    },
+    "neon-relight-a-flat-painting-interactively": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请使用单文件 Three.js 与自定义 WebGL2 着色器构建「Lumina Canvas：平面古典油画交互式三维补光实验室」，让二维画作随移动烛火产生真实立体的有向阴影与笔触高光： 1. 维米尔风格古典油画与多通道贴图生成……",
+      "remaining_words": 441,
+      "unlock_highlights": "古典油画伪深度与笔触法线重建 + 屏幕空间有向软阴影步进 + 烛光交互补光"
+    },
+    "neon-create-a-vertical-product-motion-graphic": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "基于单文件 Three.js 打造一款 OpenMotion 影院级「9:16 竖屏旗舰硬件产品动态图形（Motion Graphic）短片播放器」，居中呈现高帧率手机端商业大片质感： 1. 旗舰声学头戴耳机精工建模：在 9:16 竖屏视口中纯代码构建旗舰无线降噪耳机，涵盖阳极氧化铝耳壳……",
+      "remaining_words": 397,
+      "unlock_highlights": "9:16 竖屏商业动态图形舞台 + 多机位微距贝塞尔运镜编排 + 声画同步节拍引擎"
+    },
+    "neon-generate-normal-maps-from-depth-estimates": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请对标 HyPBR 工具链架构，在一个自包含的 `index.html` 中使用 WebGL2 + Three.js 构建「从单目深度估计图实时合成高精度法线与全套 PBR 材质贴图」的 GPU 工作台。 1. 单目深度图输入与去伪影预处理……",
+      "remaining_words": 419,
+      "unlock_highlights": "单目深度图拖入与双边滤波去阶梯预处理 + 三尺度Scharr法线/曲率/AO并行着色器 + 真三维置换球体与贴图打包导出"
+    },
+    "carbon-frog-skateboard-scene": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请使用单文件 Three.js 打造一个充满治愈活力与街式滑板手感的「落日海滨树蛙滑板历险」交互式 3D 场景： 1. 萌系滑板树蛙角色与枫木滑板：纯代码塑造一只翠绿水润光泽的卡通红眼树蛙，头戴复古针织小帽与迷你耳机，颈间系着由顶点弹簧链驱动迎风飘扬的橘红长围巾……",
+      "remaining_words": 410,
+      "unlock_highlights": "树蛙角色关节与围巾飘动绑定 + 滑板豚跳尖翻动作物理 + 落日海滨无尽滑板道循环"
+    },
+    "carbon-interactive-3d-seaplane-with-infinite-ocean": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "构建一个单文件 Three.js 完整可驾驶的「无尽海洋 3D 水上飞机自由飞行模拟器」，实现从水面滑跑起飞、穿云巡航到溅落降落的全闭环物理体验： 1. 视点跟随无尽海洋与环礁世界：构建一张始终以相机水平坐标为中心动态重投影的多级细分海洋网格，自定义 GLSL 顶点与片元着色器融合多波段大洋涌浪……",
+      "remaining_words": 393,
+      "unlock_highlights": "视点中心无尽海洋网格着色器 + 水陆两栖起降水花物理 + 六自由度飞行气动控制"
+    },
+    "carbon-adiyogi-divya-darshanam-3d-demo": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请用单文件 Three.js 震撼还原印度著名的「阿迪瑜吉（Adiyogi）巨型雕像与 Divya Darshanam 三维光影激光盛典」实时 3D 演示： 1. 巨型哑光乌钢半身像雕塑建模：在薄雾缭绕的群山剪影与广场石阶中央……",
+      "remaining_words": 474,
+      "unlock_highlights": "阿迪瑜吉巨型雕像几何雕塑 + 三维投影映射神圣曼陀罗着色器 + 夜空体积激光秀编排"
+    },
+    "carbon-a-video-clip-reproduced-in-three-js": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "使用单文件 Three.js 像素级神韵复刻经典的「日本京王线通勤电车驾驶室前展望实拍视频片段」及北冈明佳（Akiyoshi Kitaoka）著名的速度视错觉交互实验： 1. 驾驶室前窗内景精细还原：以电车司机室正前方固定广角机位构图，精细搭建深灰色金属前窗边框、上方遮阳帘、雨刷器……",
+      "remaining_words": 415,
+      "unlock_highlights": "京王线电车驾驶室第一视角复刻 + 高密度铁道接触网实例化流式生成 + 视错觉遮罩实验"
+    },
+    "carbon-calabash-brothers-animated-scene-in-three-js": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请用单文件 Three.js 构建一部采用 100% 原创东方民俗美术设定的《青绿剪纸山居四时剧场》交互式 3D 动画舞台（融合传统套色剪纸与青绿山水皴法，不使用受版权保护的第三方动画角色形象、人物关系或专属剧情）： 1. 剪纸水墨山水与悬崖茶亭建模：在层峦叠嶂的青绿水墨奇峰、叠瀑山涧与云雾幽谷之间……",
+      "remaining_words": 381,
+      "unlock_highlights": "青绿水墨皴法与多层民间剪纸着色器 + 悬崖藤架风铃摇曳运动学 + 四时金木水火自然粒子剧目分镜"
+    },
+    "carbon-procedural-3d-teardown-car-showroom-in-three-js": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请构建一个工业级水准的单文件 Three.js「程序化 3D 超跑全车总成爆炸拆解数字展厅（Cars Teardown）」： 1. 六大层级工程总成精密建模：不依赖任何外部模型，纯代码按层级场景图拼装一辆中置引擎超级跑车的六大核心总成——① 流线空气动力学车身覆盖件与可开启蝴蝶门……",
+      "remaining_words": 414,
+      "unlock_highlights": "跑车六大总成层级参数化建模 + 连续爆炸拆解插值系统 + 展厅柔光箱清漆反射渲染"
+    },
+    "neon-build-a-procedural-three-js-cinematic": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请以 Demoscene 纯代码艺术最高标准，用单文件 Three.js 编写一部零外部素材的「45 秒科幻史诗程序化 WebGL 电影短片」： 1. 异星峡谷与远古巨石传送门世界：在风蚀玄武岩柱状峡谷与金色流沙丘陵中央，构建三座反重力倾斜悬浮的断裂黑曜石方尖碑（表面镌刻流淌青色脉冲能量的几何符文）……",
+      "remaining_words": 404,
+      "unlock_highlights": "零外部资产纯代码电影级分镜引擎 + 异星巨石能量传送门着色器 + 变形宽银幕后处理管线"
+    },
+    "carbon-endless-musical-marble-run-in-three-js": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请结合单文件 Three.js 与 Web Audio API，构建一座致敬 Wintergatan 机械音乐美学的「无尽音乐弹珠塔（Endless Musical Marble Run）」： 1. 精密发条木铜高塔与提升机构：用拉丝黄铜导轨、胡桃木支架……",
+      "remaining_words": 445,
+      "unlock_highlights": "无尽螺旋轨道与弹珠碰撞物理 + 音阶琴键击打发光反馈 + 多声部马林巴谐波合成器"
+    },
+    "carbon-a-3d-scene-built-with-three-js-and-blender": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请输出一套完整的「Blender (`bpy`) 程序化建模导出 + Three.js 交互式 WebGL 光影场景」双端协同工程方案（围绕一座赛博日式天台深夜拉面屋微缩景观）： 1. Blender 自动化资产生成脚本（`build_rooftop_scene.py`）……",
+      "remaining_words": 483,
+      "unlock_highlights": "Blender 硬表面建模烘焙 + GLB 自动导出校验 + Three.js 交互展陈"
+    },
+    "neon-three-js-butterfly-animation": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请使用单文件 Three.js 创作一件兼具生物运动学真实感与梦幻光学美感的「光明女神闪蝶（Blue Morpho）林间秘境」3D 动画作品： 1. 仿生四翼解剖结构与柔性扑翼形变：精细构建带分节胸腹、触角与独立前后四片扇形曲翼的主角蝴蝶网格；摒弃生硬的刚性铰链旋转……",
+      "remaining_words": 384,
+      "unlock_highlights": "蝴蝶曲面扑翼柔性顶点形变 + 闪蝶纳米结构色薄膜干涉着色器 + 花丛趋光群体飞行"
+    },
+    "neon-pixel-wizard-world-in-three-js": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请融合经典 16-bit 像素美术与现代三维实时光照（HD-2D 美学风格），用单文件 Three.js 构建一座可漫步施法的「像素巫师浮空魔法森林」： 1. 离屏程序化像素图集绘制：在多个微型离屏 Canvas（如 16×16、32×32）上纯代码逐像素绘制青苔石砖、深蓝鱼鳞瓦、古木树皮……",
+      "remaining_words": 377,
+      "unlock_highlights": "最近邻像素图集程序化绘制 + 斜轴微缩景深光影管线 + 像素巫师法术动态照明"
+    },
+    "neon-animate-a-mech-assembly-and-launch": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "使用单文件 Three.js 打造一部热血硬核的重工业科幻动作演示「地下机库：重型双足机甲全自动拼装与垂直弹射升空」： 1. 地下发射井与 28 构件硬表面机甲：搭建深邃八角形钢铁发射井、旋转橙色警示灯、四组多关节液压装配机械臂、脐带电缆桥与顶部可向两侧滑开的厚重防爆天窗……",
+      "remaining_words": 396,
+      "unlock_highlights": "重型机甲分件机械臂锁扣组装 + 地下发射井液压蒸汽灯光 + 推进器尾焰升空运镜"
+    },
+    "neon-animate-bicycles-with-synchronized-glissando": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请致敬视觉音乐艺术家 Alexander Chen 的数学视听实验美学，用单文件 Three.js + Web Audio API 构建「同步滑音自行车队（Synchronized Glissando Bicycles）」交互式视听装置： 1. 十二辆几何自行车精密传动建模：在深邃丝绒黑极简舞台上……",
+      "remaining_words": 444,
+      "unlock_highlights": "多齿轮传动比自行车运动学解算 + 连续音高滑音频率映射 + 视听极简几何编排"
+    },
+    "neon-render-a-fantasy-city-and-dragon-in-blender": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请编写一份完整自包含、可在 Blender 4.x 脚本工作区或命令行无头模式一键生成并渲染动画的 Python 脚本（`fantasy_city_dragon.py`），打造史诗级「海岸阶梯奇幻王城与巨龙掠空」三维影视场景： 1. 七层海岸悬崖王城程序化建造……",
+      "remaining_words": 418,
+      "unlock_highlights": "Blender Python 奇幻阶梯王城生成 + 翼龙骨骼振翅盘旋绑定 + 体积云雾电影渲染脚本"
+    },
+    "neon-animate-a-rainy-dam-scene-in-blender": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请编写一份可在 Blender 4.x 中一键构建场景、生成动态流体表现并配置电影级渲染输出的完整 Python 脚本（`rainy_dam_floodgate.py`），呈现震撼人心的「暴雨夜巨型水电站拱坝开闸泄洪」动画： 1. 双曲混凝土拱坝与泄洪道重工建模……",
+      "remaining_words": 406,
+      "unlock_highlights": "暴雨夜巨型拱坝泄洪闸门建模 + 高速白水泡沫流态模拟 + 探照灯雨幕闪电灯光动画"
+    },
+    "neon-add-a-car-to-a-neon-three-js-scene": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请使用单文件 Three.js 打造一部极具速度感与视觉冲击力的赛博霓虹夜景交互作品「霓虹雨夜高架与 BMW M4 CS 性能轿跑巡航」： 1. BMW M4 CS 标志性特征纯代码精模：在场景核心精雕细琢一辆双门宽体轿跑——精准还原无边框双肾型横向格栅与外圈竞速红饰条……",
+      "remaining_words": 461,
+      "unlock_highlights": "宝马 M4 CS 标志性前脸与宽体建模 + 湿滑沥青霓虹平面反射着色器 + 合成波夜驾巡航"
+    },
+    "neon-generate-twelve-character-animations-in-blender": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请编写一份可在 Blender 4.x 中直接运行的完整 Python 脚本（`twelve_character_animations.py`），纯代码完成游戏角色建模绑定、12 套高表现力骨骼动画合成及 4×3 动作矩阵同屏展示台渲染： 1. 风格化人体模型与 22 骨骼绑定生成……",
+      "remaining_words": 463,
+      "unlock_highlights": "Blender 角色骨骼自动绑定 + 十二组游戏动作曲线合成 + 4×3 矩阵同屏渲染"
+    },
+    "carbon-hogwarts-voxel-build": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "基于 Three.js 在单 HTML 文件中纯程序化构筑苏格兰高地悬崖哥特魔法学院城堡与镜面黑湖立体体素沙盘（零外部模型与贴图）： 1. 稀疏体素引擎与合批裁剪：建立 160×96×160 稀疏三维体素场，按玄武岩峭壁、风化米黄砂岩、深青板岩斜瓦、鎏金塔刹、深色橡木与彩绘花窗等 12 类材质分桶……",
+      "remaining_words": 293,
+      "unlock_highlights": "苏格兰高地悬崖体素采样 + 万级砖石实例化合批 + 礼堂烛火动态点光阵列"
+    },
+    "neon-kings-college-chapel-cutaway": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "构建剑桥大学国王学院礼拜堂（King's College Chapel）高精度交互式 3D 建筑解构与剖视系统，启用 Three.js 局部裁剪平面（localClippingEnabled）： 1. 哥特式外立面与扶壁比例：严格遵循 12 开间狭长平面（长宽比约 7:1.5）……",
+      "remaining_words": 292,
+      "unlock_highlights": "垂直哥特扇形拱顶几何生成 + 十二开间扶壁阵列 + 平滑剖面剪切状态机"
+    },
+    "carbon-voxel-trains-airships": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "在独立单文件 HTML 中打造一座充满生机的三层立体蒸汽朋克体素都市，实现陆空双线交通全自动闭环运行： 1. 三层垂直城市肌理：下层为石砌运河水道、拱桥与船坞仓库；中层铺设鹅卵石街道、红砖拱廊商铺、黄铜齿轮钟楼与铸铁街灯；上层架设铆接钢桁架高架环线铁路与玻璃穹顶中央车站……",
+      "remaining_words": 254,
+      "unlock_highlights": "多层蒸汽朋克体素街区 + 闭环高架铁道列车编组 + 飞艇螺旋桨巡航系统"
+    },
+    "carbon-sky-railway-city": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js `InstancedMesh` 构建一座悬浮于云海之上的「云端高架铁道体素微缩城」（零外部模型与贴图）……",
+      "remaining_words": 360,
+      "unlock_highlights": "0.5m尺度192×128×192稀疏体素浮岛群 + Frenet超高速内倾跨空拱桥列车 + 体素瀑布水雾与移轴景深相机"
+    },
+    "neon-voxel-fantasy-castle": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js 构建一座宏伟高耸、结构考究的中世纪奇幻悬崖体素城堡《Highkeep Voxel Citadel》（零外部贴图与模型）。 1. `160×96×160`（体素粒度 `0.5m`）稀疏分块剔除与面合并预算……",
+      "remaining_words": 401,
+      "unlock_highlights": "160×96×160 稀疏分块体素城堡 + 邻域四阶顶点环境光遮蔽 + 铁索吊桥绞盘与昼夜火把光影"
+    },
+    "neon-river-viaduct-valley": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "以苏格兰格伦芬南高架桥为工程蓝本，用 Three.js 完整构建跨越翠绿河谷的弧形多拱石砌铁路桥与蒸汽列车运行场景： 1. 弧形十一拱石桥结构：沿半径 180 米水平圆弧排布 11 孔半圆石拱，精确生成随河谷地形高程自适应落底的收分石砌桥墩、放射状楔形拱券石（Voussoirs）……",
+      "remaining_words": 263,
+      "unlock_highlights": "十一拱弧形石砌高架桥建模 + 翠绿河谷程序化地形 + 蒸汽列车连杆联动"
+    },
+    "carbon-eiffel-tower-exhibition": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "打造一座还原 1887–1889 年巴黎战神广场埃菲尔铁塔建造全过程的交互式 3D 数字工程展厅： 1. 参数化熟铁桁架几何：按真实四棱内凹指数收分曲线生成四大斜向塔腿、57 米一层巨型横梁平台、115 米二层会合段、276 米观景台及 300 米拱顶灯塔……",
+      "remaining_words": 288,
+      "unlock_highlights": "埃菲尔铁塔六阶段建造时序 + 熟铁桁架几何生成 + 液压千斤顶历史展签"
+    },
+    "carbon-coventry-cathedral-walkthrough": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "在 Three.js 中复原英国考文垂圣迈克尔旧大教堂（Coventry Cathedral Ruins）哥特式露天遗址，实现极具神圣氛围感的电影级漫游： 1. 红砂岩哥特残垣精细建模：采用程序化霍灵顿暖红砂岩 PBR 材质（带风化砂砾法线与青苔墙根渐变），精准塑造耸立的 90 米八角尖塔与西钟楼……",
+      "remaining_words": 287,
+      "unlock_highlights": "考文垂遗址红砂岩哥特拱廊复原 + 花窗体积光束 + 样条电影运镜漫游"
+    },
+    "hydrogen-cities-skylines-builder": {
+      "recommended_model": "Gemini 4 Hydrogen",
+      "preview_snippet": "参考《城市：天际线》核心交互逻辑，使用 Three.js 开发一款轻量丝滑的 3D 道路规划与分区建城沙盒工具： 1. 曲线道路网与交叉口拓扑：支持直线与二次贝塞尔曲线拖拽修筑双车道林荫路及四车道主干道；新路与既有道路相交时自动打断拓扑边、生成圆弧转角路缘石、人行横道斑马线与路灯……",
+      "remaining_words": 274,
+      "unlock_highlights": "贝塞尔道路网交点自动倒角 + RCI地块沿街切分演进 + 有向图车流寻路"
+    },
+    "carbon-robotic-eye-exploded": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "在单页 Three.js 中打造标志性精密仿生机械眼总成，串联「灵动眨眼注视 → 光圈变焦 → 同轴丝滑爆炸拆解」全套工程演示： 1. 七层同轴精密子总成（共 48 件独立零件）：从前至后依次建模：①带四连杆铰链的上下分体钛合金仿生眼睑与外环护罩、②高折射镀膜弯月角膜前镜……",
+      "remaining_words": 282,
+      "unlock_highlights": "四十八件同轴精密零件建模 + 十二叶虹膜变焦眨眼联动 + 轴向爆炸拆解"
+    },
+    "carbon-tourbillon-watch-webgl2": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js WebGL2 PBR 管线构建一枚大复杂功能镂空飞行陀飞轮机械腕表实时渲染器（零外部资产）。 1. 高级制表材质与表壳光学：生成五级钛金属放射拉丝表壳、45° 镜面抛光倒角镂空夹板、日内瓦波纹底板、蓝钢螺丝与半透明红宝石轴眼……",
+      "remaining_words": 290,
+      "unlock_highlights": "渐开线擒纵轮系精确齿比啮合 + 六十秒飞行陀飞轮笼架与4Hz游丝呼吸 + 五级钛拉丝倒角材质与六层爆炸拆解"
+    },
+    "neon-babbage-difference-engine": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "使用 Three.js 完整复原查尔斯·巴贝奇 2 号差分机（Difference Engine No. 2）三维机械结构与有限差分十进制运算过程： 1. 铸铁机架与八列黄铜字轮柱：在黑色烤漆铸铁立柱框架内，沿水平横梁排布 8 根垂直磷青铜数轴（对应表值列 T 与一至七阶差分列 D1–D7）……",
+      "remaining_words": 293,
+      "unlock_highlights": "八列十进制黄铜字轮啮合 + 螺旋凸轮进位拨杆机构 + 有限差分多项式实时解算"
+    },
+    "neon-antikythera-mechanism": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "在 Three.js 中构建古希腊安提基特拉机械（Antikythera Mechanism）三维考古复原与天文齿轮运动学仿真系统： 1. 三十枚三角齿青铜轮系与月球差速器：按考古 CT 断层齿数比建模内部 30 余枚 60° 等边三角齿青铜齿轮——由侧面冠轮 a1 驱动 224 齿太阳主轮 b1……",
+      "remaining_words": 310,
+      "unlock_highlights": "三十枚青铜三角齿轮系运动学 + 月球近地点销槽偏心机构 + 残骸复原三态切换"
+    },
+    "argon-kestrel-k1-humanoid-robot": {
+      "recommended_model": "Gemini 4 Argon",
+      "preview_snippet": "构建未来派工业级双足人形机器人「Kestrel K1」交互式 3D 工程检视器，兼顾硬表面工业美学与内部执行器可拆解结构： 1. 内外双层机电拓扑：内层构筑深灰编织碳纤维承力内骨骼脊柱、胸腔 48V 高密度圆柱电池模组阵列、液冷算力主板……",
+      "remaining_words": 298,
+      "unlock_highlights": "双足人形外甲与碳纤内骨骼分层 + 准直驱髋膝推杆机构 + 全身径向爆炸姿态库"
+    },
+    "neon-visual-wind-tunnel": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "在 Three.js 中搭建一座交互式 3D 亚音速空气动力学风洞实验室，实时解算并可视化绕流烟线、边界层分离与气动载荷： 1. 风洞试验段硬件环境：构建透明亚克力八角观察试验段、前端蜂窝整流罩收缩喷口、后端巨型多叶吸气旋转风扇与底部六分量测力天平支架……",
+      "remaining_words": 306,
+      "unlock_highlights": "亚音速风洞试验段几何 + 多截面迎角层流转捩流线 + 表面压力系数实时映射"
+    },
+    "carbon-helicopter-engineering-viewer": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "使用 Three.js 开发一款航空级双发直升机交互式 3D 结构透视与飞控机械联动工程查看器： 1. 全铰接四叶旋翼与倾斜盘飞控机构：精细构建主旋翼毂（挥舞铰、摆振阻尼器与变距轴承）、上下双层不动环与旋转环倾斜盘（Swashplate）、剪式防扭连杆及四根变距拉杆……",
+      "remaining_words": 269,
+      "unlock_highlights": "四叶主旋翼倾斜盘变距连杆 + 双发涡轴行星减速箱 + 蒙皮剖视分层检视"
+    },
+    "argon-18-nitrogen-pro-bike": {
+      "recommended_model": "Gemini 4 Argon",
+      "preview_snippet": "在 Three.js 中打造碳纤维气动公路赛车「Argon 18 Nitrogen Pro」交互式 3D 产品级工业展厅与机械传动演示： 1. 气动碳纤车架与轮组精雕：依照竞赛公路几何（73° 立管角、紧凑后三角与下移后上叉）通过放样截面曲线构建 Kamm-Tail 截尾水滴形一体碳纤维车架……",
+      "remaining_words": 332,
+      "unlock_highlights": "气动截尾碳纤车架曲面造型 + 双盘十二速链条啮合传动 + 棚拍交互热点导览"
+    },
+    "neon-robotic-quadruped-from-image": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "仅用纯 Three.js 程序化几何反推工业四足机器狗完整机械关节拓扑，并驱动实时解析逆运动学（IK）与多模态步态动画： 1. 工业级 12 自由度机体拆解：躯干采用倒角工程黄外壳包覆黑色铝合金龙骨，前端内嵌双目深度相机视窗与补光灯，背部集成旋转激光雷达圆盘与折叠提手……",
+      "remaining_words": 315,
+      "unlock_highlights": "单图反推十二自由度四足拓扑 + 双连杆解析逆运动学 + 对角小跑步态状态机"
+    },
+    "hydrogen-mitochondrial-motor": {
+      "recommended_model": "Gemini 4 Hydrogen",
+      "preview_snippet": "参考哺乳动物线粒体 ATP 合酶冷冻电镜结构（PDB 8H9T 拓扑），用 Three.js 构建可交互操控的 3D 生物纳米分子马达教学仿真器： 1. 跨膜双马达亚基精密组装：横截面铺设双层磷脂分子球棍线粒体内膜，将空间分隔为高浓度质子膜间隙与线粒体基质……",
+      "remaining_words": 371,
+      "unlock_highlights": "线粒体ATP合酶亚基拓扑复原 + 质子半通道电化学驱动 + 三态构象催化循环"
+    },
+    "neon-mechanical-octopus-cosserat": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "基于 Three.js（优先启用 WebGPURenderer 并向下兼容 WebGL2）打造硬核仿生深海机械章鱼，融合超冗余骨骼绑定、弹性杆物理与自主抓取控制： 1. 135 骨骼程序化机械躯体：构建分节装甲外套膜头部、双万向节青光光学眼与可收缩喷水漏斗（共 7 根核心骨骼）……",
+      "remaining_words": 331,
+      "unlock_highlights": "百三十五骨骼冗余触手绑定 + Cosserat弹性杆水动力解算 + 九阶段抓取状态机"
+    },
+    "hydrogen-neon-st-pauls-cathedral-aurora": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "在单个自包含 HTML 文件中程序化精雕伦敦圣保罗大教堂（St. Paul's Cathedral）巴洛克建筑巨制，并叠加自定义 GLSL 极光天幕与风动林木着色器： 1. 克里斯托弗·雷恩巴洛克建筑几何……",
+      "remaining_words": 340,
+      "unlock_highlights": "圣保罗大教堂巴洛克穹顶精雕 + GLSL极光天幕着色器 + 风动枝叶多层渲染"
+    },
+    "argon-minecraft-recreation": {
+      "recommended_model": "Gemini 4 Argon",
+      "preview_snippet": "使用 Three.js 打造浏览器端分块体素沙盒核心渲染与交互引擎，完整闭环分块地形生成、像素图集渲染、四角 AO 与第一人称破坏建造： 1. 区块化噪声世界与像素纹理图集：通过种子化多层 Simplex 噪声生成 8×8 个区块（每块 16×64×16 体素），分层排布基岩、岩石、煤矿脉、泥土……",
+      "remaining_words": 314,
+      "unlock_highlights": "多区块噪声地形贪心网格合并 + 四角体素环境光遮蔽 + 射线拾取方块交互"
+    },
+    "argon-ik-morph-robot": {
+      "recommended_model": "Gemini 4 Argon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js PBR 构建一套可实时改变地形、增减负重并用鼠标直接推拽测试抗摔能力的双足人形/半人马测试机器人逆运动学步行与动态平衡实验室《IK-MORPH》（零外部资源）。 1. 精密铰接双足骨架与双连杆解析 IK：构建髋（3-DOF）……",
+      "remaining_words": 450,
+      "unlock_highlights": "解析双连杆足端轨迹逆运动学 + 倒立摆质心抗推搡平衡恢复控制 + 可变坡度台阶与负重沙盒"
+    },
+    "argon-villa-savoye": {
+      "recommended_model": "Gemini 4 Argon",
+      "preview_snippet": "以勒·柯布西耶现代主义建筑丰碑「萨伏伊别墅（Villa Savoye, 1929）」为原型，在 Three.js 中打造空间叙事与新建筑五点交互解析器： 1. 新建筑五点精准几何复原：①底层按 4.75 米正交柱网树立纤细白色钢筋混凝土独立底层架空柱（Pilotis）……",
+      "remaining_words": 318,
+      "unlock_highlights": "萨伏伊别墅现代主义五原则还原 + 室内外连续坡道漫游 + 分层剖切日照分析"
+    },
+    "argon-interactive-transportation-cutaway": {
+      "recommended_model": "Gemini 4 Argon",
+      "preview_snippet": "使用 Three.js 构建现代流线型高速动车组头车交互式 3D 工程剖视展示台，完整揭示车体结构、客室布置与轨道牵引底盘： 1. 铝合金中空挤压车体与动态剖切刀：精细塑造双曲率抛物线气动导流车头、开闭式前鼻锥钩缓罩、车顶单臂受电弓与高压真空断路器；启用纵向与横向双轴动态裁剪平面滑块……",
+      "remaining_words": 262,
+      "unlock_highlights": "高速列车流线车体动态剖切 + 无摇枕空气弹簧转向架 + 车底牵引高压舱透视"
+    },
+    "carbon-five-story-pagoda": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "在 Three.js 中精雕一座东方木构古建瑰宝——日式五重塔（Gojū-no-tō）及枯山水樱花水景庭院，支持木构抗震内芯透视： 1. 五重递减比例与飞檐斗拱：底部筑起条石须弥坛（基坛）与石阶，其上逐层按公比递减耸立五重朱红梁柱与白灰墙塔身；每层挑出深远反宇曲线本瓦葺四角攒尖重檐……",
+      "remaining_words": 266,
+      "unlock_highlights": "日式五重塔逐层递减重檐比例 + 斗拱出跳 + 心柱抗震剖视及樱花水景庭院"
+    },
+    "carbon-mechanical-kraken-diorama": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "使用 Three.js 打造一方极具戏剧张力的蒸汽朋克体素/低多边形微缩风暴沙盘——「发条机械海怪（Mechanical Kraken）袭击三桅帆船」： 1. 铆接黄铜海怪与内露齿轮腔：沙盘中央破水而出巨型机械头足躯干，外壳由做旧古铜铆钉装甲板与铜绿蚀刻框拼接，两侧嵌炽热琥珀色熔炉舷窗……",
+      "remaining_words": 268,
+      "unlock_highlights": "蒸汽朋克铆接黄铜海怪机体 + 八腕相位波浪缠船动画 + 体素海浪风暴沙盘"
+    },
+    "carbon-block-world-sandbox": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "构建一个开箱即玩、手感清脆的第一人称 3D 方块世界建造沙盒（Block-World Sandbox），重点打磨方块工具栏 UI 与交互反馈闭环： 1. 九种程序化像素方块材质：无需任何外链图片……",
+      "remaining_words": 373,
+      "unlock_highlights": "程序化十六像素多材质图集 + 九格快捷工具栏手臂挥动 + 第一人称沙盒建造"
+    },
+    "carbon-minecraft-style-game-in-about-thirty-minutes": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "在单页 Three.js 中实现一套架构精悍、完整可玩的无尽多生物群系流式体素沙盒探索与采集生存游戏： 1. 动态区块流式加载与多群系地貌：以玩家为中心按视距半径动态生成与回收 16×48×16 区块，利用温湿度双通道二维噪声混合出翠绿森林平原、积雪高山、仙人掌沙丘海岸与地下矿洞四类群系……",
+      "remaining_words": 284,
+      "unlock_highlights": "多生物群系分块动态流式加载 + 顶点天光遮蔽烘焙 + 掉落物拾取生存闭环"
+    },
+    "neon-coordinate-a-hydrogen-swarm-for-engine-visualization": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "采用高度解耦的多总成工程架构，在浏览器 Three.js 中构建摄影棚级实时可交互「60° 夹角自然吸气 V12 内燃机」三维机械展示台： 1. 曲柄连杆精确运动学核心：CNC 铝合金拉丝气缸体底部锁紧主轴承盖，内置锻造钢六曲拐曲轴（曲柄销按 120° 相位排布并配平衡重块与前端谐波减振皮带轮）……",
+      "remaining_words": 360,
+      "unlock_highlights": "六十度夹角十二缸曲柄连杆机构 + 四凸轮轴四十八气门配气 + 四冲程点火爆炸视图"
+    },
+    "neon-generate-a-voxel-pagoda": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "使用高阶空间几何规划，在 Three.js 中生成一座东方神韵浓郁、体素雕刻层次繁复的「悬崖庭院八角七级体素宝塔」： 1. 八角七级飞檐精密体素化：采用 0.25 细粒度体素空间（约 5.5 万枚表面体素经 InstancedMesh 按材质分桶渲染，并附带微倒角法线边缘高光）……",
+      "remaining_words": 283,
+      "unlock_highlights": "八角七级体素宝塔飞檐体素雕塑 + 悬崖月桥松林庭院 + 暮色灯笼点光群组"
+    },
+    "neon-showcase-a-voxel-model-in-a-browser-scene": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "打造一个精致现代的浏览器端「交互式体素雕塑检视展台（Voxel Asset Studio）」，以一枚可动态剥皮拆解的立体弧形香蕉体素模型为核心展品： 1. 参数化弧形剥皮香蕉体素雕刻……",
+      "remaining_words": 375,
+      "unlock_highlights": "分层剥皮香蕉体素曲面雕塑 + 多档调色板材质实时切换 + 展台剥离爆炸控件"
+    },
+    "neon-make-pseudo-3d-voxel-sprites-for-the-browser": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "基于经典的「精灵堆叠（Sprite Stacking）」2.5D 伪三维像素技术，在浏览器中纯代码构建一套可旋转交互的体素精灵街角场景与切片拆解器： 1. 程序化像素切片编译器：无需外部图片……",
+      "remaining_words": 414,
+      "unlock_highlights": "多层像素切片堆叠体渲染管线 + 亚像素层间插值防断层 + 切片间距剥离检视"
+    },
+    "neon-prototype-a-procedural-quadruped-robot-simulation": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "在 Three.js 中构建高拟真度程序化四足机器人物理试验场，深度融合自定义 GLSL 工业材质着色器、刚体障碍越障控制与柔性动力线缆模拟： 1. 零贴图程序化 GLSL 工业着色器：为机体各部件编写定制片元着色器——腿部连杆呈现三维三平面映射斜纹编织碳纤维光泽……",
+      "remaining_words": 318,
+      "unlock_highlights": "全程序化金属碳纤磨损着色器 + 崎岖障碍弹簧阻尼足端物理 + Verlet柔性线束"
+    },
+    "carbon-mechanical-flower": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "使用 Three.js 创作一件兼具精密钟表机械结构与诗意光影变化的艺术装置——「自动开合机械莲花与发条小蜜蜂」： 1. 丝杠连杆驱动的双层花瓣机构：修长拉丝黄铜花茎内部嵌有一根可见旋转梯形丝杠与升降滑套，滑套通过 12 根微型球头精密连杆铰接驱动内外双层共 24 片弧形机械花瓣……",
+      "remaining_words": 288,
+      "unlock_highlights": "双层十二瓣钟表丝杠开合机构 + 虹彩钛金磨砂琉璃材质 + 仿生蜜蜂轨迹环绕"
+    },
+    "carbon-procedural-3d-aerospace-engineering-in-three-js": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "使用纯 Three.js 程序化几何构筑民航宽体机级「大涵道比双转子涡扇发动机（High-Bypass Turbofan）」三维航空工程剖视实验台： 1. 双转子同轴叶片机械结构：外层包覆流线型进气唇口、消音短舱与尾部锯齿降噪喷管（Chevron Nozzle），支持 0°–180° 扇形平滑剖开……",
+      "remaining_words": 360,
+      "unlock_highlights": "大涵道比双转子涡扇发动机建模 + 十二级压气机涡轮叶片扭转 + 热流线遥测"
+    },
+    "carbon-human-body-anatomy-explorer-in-three-js": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js 构建一套医学教学级「交互式 3D 人体六大解剖系统分层透视与实心剖切浏览器」（零外部模型资源）。 1. 以 `170 cm`（`Y ∈ [0.00, 1.70]m`）标准立姿为基准的六层解剖几何配准：在菲涅尔半透明体表轮廓内……",
+      "remaining_words": 425,
+      "unlock_highlights": "170cm基准六大解剖系统毫米级空间配准 + 参数化脏器肌群与动静脉脉冲着色 + 模板缓冲实心封口矢状/横断剖切"
+    },
+    "carbon-castle-in-the-sky-rendered-in-three-js": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js 纯程序化构筑一座悬浮于高空风暴眼中的「远古浮空阶梯王城与参天生命巨树（Floating Sky Citadel）」全景场景（零外部模型与贴图）。 1. 倒置半球底座与悬浮能量晶核（明确各层几何比例，总高 `92m`）……",
+      "remaining_words": 400,
+      "unlock_highlights": "五阶旋转阶梯倒半球岩壳与结晶内腔 + 四级五分枝空间殖民世界树算法 + 多层积雨云涡旋与双氛围运镜"
+    },
+    "carbon-a-walkable-lisbon-street-at-dusk-in-three-js": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "使用 Three.js 构筑一条可第一人称自由漫步的「雨后黄昏里斯本阿尔法玛老城坡道街景」，捕捉湿润石板反光与葡式市井烟火气： 1. 蜿蜒陡坡碎石路与积水镜面反射：构建一条带 11° 起伏纵坡与微弯弧度的葡式黑白马赛克碎石街道（Calçada），路面嵌有两条泛着银亮金属高光的有轨电车钢轨及架空接触网……",
+      "remaining_words": 265,
+      "unlock_highlights": "坡道葡式碎石湿滑路面积水反射 + 花砖立面铁艺阳台生成 + 有轨电车暮色漫步"
+    },
+    "neon-zeitmaschine-blueprint-mechanical-sim": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js（优先启用 `WebGPURenderer`，自动回退 WebGL2）+ Web Audio API，以复古德文工程蓝图《Bauanleitung: Die Zeitmaschine》为视觉母题……",
+      "remaining_words": 441,
+      "unlock_highlights": "39 根联动转轴与渐开线齿轮系 + 蒸汽热力学活塞与波登压力表 + 复古德文蓝图爆炸检视"
+    },
+    "neon-animate-a-w16-engine-in-antigravity": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js PBR 构建一台超跑级「8.0L 四涡轮增压 W16 发动机」全透明运动学剖视检视台（零外部模型与贴图）。 1. W16 双狭角气缸组精确几何布局：由左右两组夹角 `90°` 的气缸体组成……",
+      "remaining_words": 410,
+      "unlock_highlights": "90°双VR8交错16缸曲轴连杆运动学 + 四涡轮增压进排气流线可视化 + 16缸点火时序慢放与缸体透视"
+    },
+    "argon-battle-helicopter": {
+      "recommended_model": "Gemini 4 Argon",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js PBR 构建一架未来硬核风「共轴双旋翼重型武装直升机」3D 工程检视与试飞交互台（零外部资产）。 1. 折面隐身装甲机身与共轴双旋翼总成：采用棱角分明的哑光炭灰防弹装甲曲板构建串列双座阶梯式防弹玻璃座舱……",
+      "remaining_words": 307,
+      "unlock_highlights": "共轴反转双旋翼反扭运动学 + 机鼻随动三轴光电球与机炮挂架 + 装甲蒙皮透视与座舱战术 HUD"
+    },
+    "neon-build-a-cambridge-inspired-3d-city-view": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "使用 Three.js 程序化构建一座英伦学术气息浓郁的「剑桥风格历史大学城（Cambridge-inspired 3D City View）」，兼顾宏观城市肌理鸟瞰与近景河畔庭院漫游： 1. 蜿蜒剑河（The Backs）与古桥水景：一条翠绿反光的剑河呈优雅 S 形穿过绿茵河岸与垂柳林……",
+      "remaining_words": 320,
+      "unlock_highlights": "剑河蜿蜒水系与康河平底船巡航 + 学院围合庭院哥特塔楼 + 鸟瞰街景双重视角"
+    },
+    "neon-render-an-alpine-scene-entirely-in-code": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "零外部模型与零图片资源，100% 纯代码在 Three.js 中实时生成并动画驱动一幅壮丽的瑞士阿尔卑斯高山峡谷与绝壁铁路高架桥画卷： 1. 脊状多倍频高山地形与坡度岩雪着色……",
+      "remaining_words": 391,
+      "unlock_highlights": "全代码分形高山峭壁岩雪着色 + 绝壁隧道六拱高架桥 + 窄轨冰川快车动画"
+    },
+    "neon-particle-morphing-shapes": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js 自定义 `BufferGeometry` + GPU 顶点着色器 + `UnrealBloomPass` 渲染 18,000 个带辉光拖尾的粒子，在 6 种经典数学三维拓扑形态之间丝滑插值变形（零外部资源）……",
+      "remaining_words": 405,
+      "unlock_highlights": "6 组三维参数曲面采样公式 + GPU 弹簧阻尼插值顶点着色器 + 鼠标三维斥力场与曲率色相渐变"
+    },
+    "carbon-kerr-black-hole-raymarching": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请创建一个零外部依赖的单文件 `index.html`，使用原生 WebGL2 全屏 GLSL 300 es 片元着色器构建实时广义相对论旋转克尔黑洞（Kerr Metric Black Hole）光线步进仿真器。 1. 弯曲时空测地线积分核……",
+      "remaining_words": 399,
+      "unlock_highlights": "克尔度规自旋光子环非对称偏移 + 四阶龙格-库塔测地线弯曲步进 + 吸积盘相对论多普勒蓝移/红移着色"
+    },
+    "carbon-shader-coca-cola-bottle": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中，不加载任何外部 3D 模型或贴图，仅凭单个全屏 WebGL2 GLSL SDF Raymarching 片元着色器渲染一只写实冰镇弧形玻璃可乐瓶产品级静物特写。 1. 经典弧形玻璃瓶身解析 SDF 建模……",
+      "remaining_words": 296,
+      "unlock_highlights": "纯解析旋转曲线 SDF 弧形棱纹玻璃瓶身 + 焦糖液体比尔-朗伯吸收折射 + 瓶壁冷凝水珠与上升碳酸气泡"
+    },
+    "neon-procedural-kaiju-tsl": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中构建一头在暴雨海面上昂首咆哮蓄力的程序化深海巨兽《Abyssal Kaiju……",
+      "remaining_words": 1310,
+      "unlock_highlights": "专用 Three.js 0.170.0 `three.webgpu.js`/`three/tsl` 入口 + 等价 WebGL2 GLSL 双分支护甲着色器 + 28 节脊柱运动学与蓄力吐息"
+    },
+    "neon-keats-to-autumn-vanilla-js": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请创建一个零任何外部库（纯 Vanilla JavaScript + HTML5 Canvas 2D + Web Audio API）的文学生成艺术单页作品，将英国浪漫主义诗人济慈名篇《秋颂（To Autumn）》转化为一幅流动的数字印象派诗歌画卷。 1. 印象派油画笔触与自然物理粒子引擎……",
+      "remaining_words": 274,
+      "unlock_highlights": "零第三方库原生 Canvas 2D 油画印象派笔触引擎 + 济慈《秋颂》三阙诗行随风飘落排版 + 金秋果园薄雾夕照意境转场"
+    },
+    "carbon-cola-can-precision-svg": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个独立的 `index.html` 中，不使用任何位图、Canvas 或 WebGL，100% 仅用纯内联高精度 `<svg>` 矢量路径……",
+      "remaining_words": 413,
+      "unlock_highlights": "100% 纯内联 `<svg>` 圆柱各向异性铝拉丝高光渐变 + 顶部金属易拉环透视凹槽精雕 + 冰镇水珠高光折射矢量图层"
+    },
+    "carbon-interactive-ps5-controller-svg": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用纯内联高精度 `<svg>` + 原生 JS/CSS 构建一台支持全按键实时交互与真实 `Gamepad API` 联动的 次世代双拼流线触觉无线游戏手柄 SVG 工程展示台。 1. 工业设计级矢量曲面还原……",
+      "remaining_words": 290,
+      "unlock_highlights": "高精度双拼黑白流线曲面 SVG 手柄绘制 + 全按键点击/键盘/真实物理手柄 Gamepad API 实时映射 + 触摸板灯带与震动反馈动画"
+    },
+    "neon-origami-scroll-carousel": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js + 自定义折纸顶点骨骼/铰链插值算法构建一个极具东方美学的「滚轮驱动 3D 折纸连续变形画廊网页（Scroll-Driven Origami Showcase）」（零外部资产）。 1. 真实和纸折痕网格与纤维透光材质……",
+      "remaining_words": 303,
+      "unlock_highlights": "单张和纸网格折痕铰链运动学（Crease Hinge Folding） + 页面滚轮驱动千纸鹤/乌篷船/蝴蝶连续互折变形 + 亚麻和纸纤维着色器"
+    },
+    "neon-20-spell-vfx-threejs": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js + 自定义 GLSL + `UnrealBloomPass` 构建一套包含 **20 种游戏级法术视觉特效**……",
+      "remaining_words": 570,
+      "unlock_highlights": "32k粒子环形缓冲共享VFX工具箱 + 四阶段精确时序与20种法术发射器参数表 + 0.2x慢放暗黑训练场与合成音效"
+    },
+    "neon-radiant-realtime-gi": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中构建一套基于 Three.js WebGL2 的零预烘焙、实时 3 次光线弹射全局光照（Real-Time 3-Bounce GPU Patch Path Tracing GI）交互实验室《Radiant-GI Lab》（零外部贴图与模型）……",
+      "remaining_words": 439,
+      "unlock_highlights": "零预烘焙表面辐射度缓存 + 余弦加权半球蒙特卡洛 3-Bounce 路径追踪 + À-Trous 小波边缘保持降噪与分屏对比"
+    },
+    "neon-mediterranean-pool-caustics": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在单个自包含 `index.html` 中使用 Three.js + 自定义 WebGL2 水体光学着色器构建一座阳光通透的「地中海蓝白马赛克泳池（Mediterranean Sunlit Pool）」交互沙盒（零外部资源）。 1. 实时二维波动方程（Ping-Pong Float FBO）……",
+      "remaining_words": 387,
+      "unlock_highlights": "256×256 浮点浅水波双缓冲干涉方程 + 实时水下折射与网状动态焦散（Caustics）色散边 + 抛洒鸡蛋花随波漂浮物理"
+    },
+    "argon-miku-painting": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 HTML5 Canvas 2D 构建一台「从空白画布铅笔草稿一步步实时下笔绘出青色双马尾虚拟歌姬数字厚涂插画」的程序化绘画过程重演器《Digital Illustration Timelapse Engine》（零外部图片）……",
+      "remaining_words": 304,
+      "unlock_highlights": "从线稿起型到厚涂高光分阶段实时绘画延时回放引擎 + 赛璐璐发丝光泽分层贝塞尔算法 + 画笔倍速与图层拆解控制"
+    },
+    "argon-chain-reaction": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中（匹配原作 2D Box2D 物理链式反应架构，使用 Box2D-WASM 或内置确定性 2D 顺序冲量刚体+旋转铰链约束求解器，固定步长 `240Hz`、每步 `10` 次速度迭代）构建一台严丝合缝的鲁布·戈德堡连锁机关……",
+      "remaining_words": 385,
+      "unlock_highlights": "240Hz顺序冲量2D刚体铰链物理求解器 + 8段精密多米诺/牛顿摆/跷跷板连锁尺寸表 + 连续20次确定性重放零卡壳验收"
+    },
+    "neon-interactive-cd-rack-iridescent-shader": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js WebGL2 + 自定义物理衍射 GLSL 着色器 + 离屏程序化封面生成，打造一座质感细腻的交互式 3D 透明塑料 CD 唱片收藏架《Prism Discotheque》（零外部贴图与音频）……",
+      "remaining_words": 502,
+      "unlock_highlights": "四种弹簧物理唱片架布局切换 + 180° 铰链透明折射盒盖 + 光盘微槽彩虹衍射光栅 GLSL 着色器"
+    },
+    "argon-534-code-paintings": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中构建一座零外部图片、每一幅画作均由纯数学算法根据独立随机种子实时绘制的《500+ 纯代码生成艺术数字美术馆（Algorithmic Canvas Anthology）》。 1. 确定性 PRNG（Mulberry32）与八大生成艺术流派渲染核……",
+      "remaining_words": 311,
+      "unlock_highlights": "确定性哈希种子驱动无限不重复生成艺术画廊 + 8 大算法流派（流场/分形/包豪斯/水彩晕染） + 点击放大实时重绘与高清导出"
+    },
+    "neon-animate-a-pelican-in-three-js": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js 构建经典 AI 创意编程标杆挑战的满配 3D 升级版——《海岸公路骑公路车的 3D 鹈鹕（3D Pelican Cyclist）》（零外部模型与贴图）……",
+      "remaining_words": 323,
+      "unlock_highlights": "双腿双段逆运动学（2-Bone IK）严丝合缝踩踏旋转脚踏板 + 大喉囊鹈鹕扇翅平衡动画 + 海岸公路滚动景深循环"
+    },
+    "neon-create-a-pelican-product-motion-graphic": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用高帧率 SVG + Canvas + CSS/JS 弹簧动画引擎，制作一支时长 25 秒、可循环重播与逐幕跳转的「旗舰发布会级产品动态图形宣传短片（Pelican Air Pro Motion Showreel）」……",
+      "remaining_words": 346,
+      "unlock_highlights": "科技发布会级丝滑弹簧缓动（Spring Physics Easing）排版转场 + 便当格 Bento Grid 动态指标卡 + 几何流光鹈鹕标志拆解演出"
+    },
+    "carbon-sports-car-svg": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个独立的 `index.html` 中使用纯内联高精度 `<svg viewBox=\"0 0 1400 620\">` 构建一台博物馆级细节的中置引擎珍珠白超级跑车侧面工程与动态巡航展示画（零外部位图）。 1. 极致车身比例与机械细节分层……",
+      "remaining_words": 305,
+      "unlock_highlights": "珍珠白超跑空气动力学侧视贝塞尔车身曲线 + 双五辐锻造轮毂/碳陶打孔刹车盘/黄色卡钳精雕 + 滚动风洞流线与车灯联动"
+    },
+    "carbon-coastal-pelican-cyclist": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用纯内联扁平锐利几何风格 `<svg viewBox=\"0 0 1280 720\">` + `requestAnimationFrame` 精确运动学脚本，构建一幅「黄昏海滨悬崖灯塔公路鹈鹕骑行」`12.0s` 无缝循环矢量动画……",
+      "remaining_words": 336,
+      "unlock_highlights": "1280×720五层扁平几何海岬灯塔黄昏SVG + 12秒无缝视差循环与ω=π曲柄二连杆IK + 三态海景配色切换与海浪海鸥合成音"
+    },
+    "carbon-pastel-pelican-cyclist": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用内联 `<svg viewBox=\"0 0 1200 800\">` 叠加 `<feTurbulence type=\"fractalNoise\" baseFrequency=\"0.04\" numOctaves=\"4\">` 与……",
+      "remaining_words": 355,
+      "unlock_highlights": "1200×800六层水粉纸纹滤镜SVG构图 + ω=2.4rad/s二连杆IK与8秒落英循环 + 双锯齿波微失谐法式手风琴华尔兹合成"
+    },
+    "carbon-rain-scene-with-a-music-loop": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中固定使用双层离屏/主屏 **HTML5 Canvas 2D 像素折射管线** + Web Audio API 多轨音序器，打造深夜书房听雨陪伴应用《Rainy Window & Lo-Fi Beats》（零外部音频与图片）……",
+      "remaining_words": 317,
+      "unlock_highlights": "Canvas水滴表面张力滑落吞并物理 + 背景离屏Bokeh法线偏移玻璃折射采样 + 74BPM爵士电钢琴四轨混音台"
+    },
+    "carbon-pure-code-animation-demo": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中固定使用高帧率 **HTML5 Canvas 2D 矢量矩阵渲染核** + Web Audio 节拍器……",
+      "remaining_words": 317,
+      "unlock_highlights": "HTML5 Canvas确定性6幕几何匹配剪辑转场 + 高对比瑞士国际主义网格弹性排版 + 非线性逐帧时间轴与重低音同步"
+    },
+    "carbon-stress-testing-an-after-effects-harness-with-gemini": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请匹配原作「After Effects 自动化脚本压测（AE Harness Stress Test）」定位，在一个自包含的 `index.html` 中构建一套「双端同源程序化动态图形压测工作台」——既能在浏览器 Canvas 2D 实时预览 60+ 并发图层压测工程……",
+      "remaining_words": 347,
+      "unlock_highlights": "一键导出AE原生ExtendScript(.jsx)压测工程 + 60层嵌套预合成/TrimPaths/Repeater同步Canvas预览 + 帧耗时剖析器"
+    },
+    "carbon-a-3d-holographic-naval-battle-game": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js + 全息扫描线 GLSL 着色器 + `UnrealBloomPass` 构建一款硬核科幻海军战情室 3D 全息海战棋推演游戏《Strait Command Hologram》（零外部资产）。 1. 舰队指挥中心全息投影桌视觉……",
+      "remaining_words": 295,
+      "unlock_highlights": "战情室全息青蓝扫描线海图沙盘着色器 + 驱逐舰/潜艇/航母雷达迷雾探测博弈 + 垂发反舰导弹高抛弧线与近防炮拦截"
+    },
+    "carbon-interactive-quantum-physics-playground-in-webgl2": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用原生 WebGL2 浮点双缓冲计算着色器（Ping-Pong `RGBA32F` FBO）实时数值求解二维含时薛定谔方程（`iℏ ∂ψ/∂t = (-ℏ²/2m ∇² + V)ψ`），打造交互式量子力学波包实验室《Wavefunction Lab》……",
+      "remaining_words": 306,
+      "unlock_highlights": "GPU 实时求解二维含时薛定谔方程（TDSE） + 双缝干涉/量子隧穿/谐振子势阱鼠标实时绘制 + 复波函数相位色相环可视化"
+    },
+    "neon-flooded-shibuya-lidar-sweep": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js WebGL2 + 自定义统一双模态过渡着色器（Unified LiDAR-to-PBR Transition GLSL）构建一段 45 秒一镜到底且支持自由漫游的「雨夜淹没涩谷十字路口……",
+      "remaining_words": 578,
+      "unlock_highlights": "120,000 点云球面脉冲扫描过渡至雨夜湿滑 PBR 街景着色器 + 程序化霓虹灯牌与青苔贴图 + 声呐回波与雨声合成"
+    },
+    "carbon-custom-webgl2-and-ray-traced-shaders-game": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中，不使用任何三维引擎库，直接用原生 WebGL2 全屏实时光线追踪（Analytical Whitted-Style Ray Tracing）片元着色器构建一款视觉惊艳的镀铬镜面球街机游戏《Raytraced Chrome Arena》……",
+      "remaining_words": 253,
+      "unlock_highlights": "原生 WebGL2 解析球体与平面实时光线追踪（4 次镜面递归反射 + 硬/软阴影） + 镀铬玻璃弹球闪避吞噬街机玩法"
+    },
+    "argon-fluffy-pumpkin-with-real-time-fur-physics": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js + 自定义多层壳层毛发着色器（32-Layer Shell Texturing GLSL）构建一只触感蓬松超治愈、可用鼠标尽情揉搓顺毛的「3D 毛绒南瓜小玩偶」（零外部贴图与模型）……",
+      "remaining_words": 301,
+      "unlock_highlights": "32 层毛发壳层纹理（Shell Texturing Fur GLSL） + 弹簧惯性毛尖拖拽摇摆物理 + 鼠标撸毛顺毛交互与软萌表情"
+    },
+    "carbon-audio-reactive-generative-visual-pipeline-coded-by-gemini": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 WebGL2 多通道帧缓冲反馈管线（Feedback Post-Processing Pipeline）+ Web Audio `AnalyserNode` 构建一套专业演出现场级《实时音频驱动生成视觉 VJ 工作台》（零外部音频文件）……",
+      "remaining_words": 272,
+      "unlock_highlights": "Web Audio 实时 FFT 低/中/高频段瞬态包络检测 + 内置 Techno 鼓机合成器/麦克风双音源 + 四通道分形隧道与粒子反馈后处理"
+    },
+    "carbon-two-black-hole-event-horizons-in-three-js": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js + 自定义全屏广义相对论双引力中心光线步进着色器，实时重现天体物理学著名的「双黑洞相互绕转、相互引力透镜成像直至并合（Binary Black Hole Inspiral & Merger）」视觉奇观……",
+      "remaining_words": 297,
+      "unlock_highlights": "双黑洞相互绕转双势场光线偏折着色器 + 视界互相透镜成像“眉毛弧”奇观 + 旋近并合引力波时空涟漪模拟"
+    },
+    "neon-simulated-logic-gate-computer": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中构建一套从底层数字逻辑门、双面印制电路板（PCB）一路贯通到复古绿磷 CRT 终端的三层全栈硬件计算机仿真器《Gate-to-Terminal Lab》（零外部资源，纯原生 Canvas 与 Web Audio 实现）。 1. 门级数字网表仿真内核……",
+      "remaining_words": 390,
+      "unlock_highlights": "门级数字网表仿真内核 + 拟真 PCB 走线与示波器检视层 + 复古绿磷 CRT 终端与跨尺度联动"
+    },
+    "argon-jupiter-moog-synthesizer": {
+      "recommended_model": "Gemini 4 Argon",
+      "preview_snippet": "请在一个独立的 `index.html` 中构建融合 Roland Jupiter-8 华丽复音与 Moog 阶梯低频质感的专业在线模拟合成器工作站《ArgonSynth》（纯原生 Web Audio API + Canvas 硬件面板，零外部音频采样）。 1. 6 复音模拟减法合成 DSP 链路……",
+      "remaining_words": 374,
+      "unlock_highlights": "6 复音模拟减法合成 DSP 链路 + 立体声母带效果机架与实时示波 + 拟物硬件旋钮面板与音序演奏"
+    },
+    "hydrogen-romeo-juliet-3d-paper-theatre": {
+      "recommended_model": "Gemini 4 Hydrogen",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js 与自定义纸艺着色器，将莎士比亚经典悲剧《罗密欧与朱丽叶》构建为一座维多利亚复古立体剪纸剧场（3D Pop-Up Paper Theatre）交互式文学精读体验（零外部模型或贴图）。 1. 多平面景深剪纸舞台与背光透射材质……",
+      "remaining_words": 331,
+      "unlock_highlights": "多平面景深剪纸舞台与背光透射材质 + 五幕经典折纸机关转场 + 双语诗行精读与鲁特琴声景"
+    },
+    "hydrogen-webgl2-human-cell-encyclopedia": {
+      "recommended_model": "Gemini 4 Hydrogen",
+      "preview_snippet": "请在一个自包含的 `index.html` 中基于 Three.js（WebGL2）构建一套博物馆级半透明真核人体细胞三维交互百科全书《Human Cell 3D Atlas》（100% 程序化参数几何与自定义着色器，零外部 3D 资产）。 1. 四分之一剖切细胞膜与胞质微环境……",
+      "remaining_words": 318,
+      "unlock_highlights": "四分之一剖切细胞膜与胞质微环境 + 九大精细参数化细胞器建模 + 射线拾取聚焦与分子机制抽屉"
+    },
+    "argon-paintr-3d-paint-app": {
+      "recommended_model": "Gemini 4 Argon",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js 构建一款流畅的浏览器端三维模型实时表面手绘与 PBR 材质涂装创作工具《Paintr》（零后端依赖，支持在线直接运笔上色与高清贴图导出）。 1. 射线重心 UV 映射与多层离屏画布引擎……",
+      "remaining_words": 370,
+      "unlock_highlights": "射线重心 UV 映射与多层离屏画布引擎 + 内置无重叠 UV 白模库与本地导入 + 专业笔刷与图层工作流"
+    },
+    "neon-living-isometric-bonsai-studio": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js 正交等轴测相机（Isometric）+ 自定义叶片次表面透光着色器 + Web Audio，构建一款治愈系可实时浇水生长与动手修剪的「活体微缩盆景艺术工坊」（零外部贴图与音频）。 1. 紫砂浅盆与空间殖民活体枝干算法：在陶釉椭圆盆……",
+      "remaining_words": 350,
+      "unlock_highlights": "实时水分驱动分枝生长算法 + 三维园艺剪疏云修枝与截干交互 + 晨曦黄昏月夜三时段氛围切换"
+    },
+    "neon-antigravity-swarm-blender-lab": {
+      "recommended_model": "Gemini 4 Neon (xHigh) + Antigravity /swarm",
+      "preview_snippet": "请作为 Antigravity 多智能体集群（`/swarm`）总协调器，编排 4 名专职子代理并行调用 Blender MCP（`bpy` Python 脚本接口），从零协同构建以「Gemini 4 元素周期表（H / C / Ne / Ar）」为主题的超写实三维化学光学实验室工作台场景……",
+      "remaining_words": 383,
+      "unlock_highlights": "空间契约与四路子代理分工协议 + Blender MCP 并行程序化建模 + 视口截图闭环纠错与 Cycles 4K 渲染"
+    },
+    "hydrogen-16-parallel-canvas-apps-swarm": {
+      "recommended_model": "Gemini 4 Neon (xHigh) + Antigravity /swarm",
+      "preview_snippet": "请发挥 Gemini 4 Hydrogen 高吞吐低延迟优势，编排一套多智能体并行构建工作流，一次性在独立子目录中规划、编码并自动验收 16 款零依赖交互式 HTML5 Canvas 微应用，并汇总进统一 Bento 画廊启动器。 1. 零冲突架构契约……",
+      "remaining_words": 494,
+      "unlock_highlights": "零冲突架构契约 + 四组分片代理并发实现 16 套差异化内核 + 自动验收与总控台"
+    },
+    "neon-build-a-dashboard-for-public-geospatial-feeds": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js 3D 数字地球 + Canvas 数据图表，构建一套**默认 100% 离线零外网依赖即可完整交互**、同时支持可选切换实时公开源的全球地理空间态势感知大屏《GeoPulse Command》（零外部静态资源）……",
+      "remaining_words": 503,
+      "unlock_highlights": "内置高保真 72 小时全球灾害回放集（可选实时流增强） + WGS84 球面投影与 200km 空间碰撞预警 + 时间轴联动分析台"
+    },
+    "neon-compose-a-piano-piece-through-a-custom-daw": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 HTML5 Canvas 2D + Web Audio API 构建一套零外部采样音频文件的专业网页端《Piano-Roll 数字音乐编曲工作站（Custom Piano DAW）》……",
+      "remaining_words": 448,
+      "unlock_highlights": "可缩放多八度钢琴卷帘音序器 + 弦槌击弦泛音建模立体声三角钢琴音源 + 实时延音踏板与 MIDI/WAV 导出"
+    },
+    "neon-run-a-motionbricks-character-demo-locally": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中构建一套无需独立 NVIDIA GPU、纯靠本地 CPU/WASM 即可 `60fps` 运行的《MotionBricks》模块化角色动作合成三维交互系统（Three.js 24 骨骼积木角色 + 双路径推理架构）……",
+      "remaining_words": 477,
+      "unlock_highlights": "有/无.onnx双路径诚实标注WASM推理管线 + [1,24,6]旋转6D正交化转四元数与足底防滑IK + 张量耗时遥测面板"
+    },
+    "neon-build-an-interactive-liquidity-radar": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中构建一套面向加密与宏观市场微观结构分析的实时盘口深度与清算磁吸可视化终端《SI Liquidity Radar》（纯原生 HTML5 Canvas 极坐标扫描引擎 + WebSocket 实时流与随机限价订单簿仿真双模驱动）……",
+      "remaining_words": 411,
+      "unlock_highlights": "极坐标流动性雷达主视窗 + 真实公开盘口流与霍克斯过程离线内核 + 微观结构量化指标舱"
+    },
+    "neon-train-a-custom-wake-word-for-home-automation": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请围绕本地智能家居自定义唤醒词系统《WakeWord-Home》，在一个自包含的 `index.html` 工作台中同时交付两件核心工程资产：① 可一键复制/下载的完整离线 Python 训练脚本（`train_wakeword.py`）与 ② 浏览器端实时麦克风自定义唤醒词注册与智能家居联动台……",
+      "remaining_words": 369,
+      "unlock_highlights": "Python端DS-TCN训练导出脚本规范与浏览器DTW双交付 + 16kHz 40维Log-Mel流式滑窗端点检测 + 噪音误唤醒压测验收"
+    },
+    "neon-build-a-map-for-tides-and-drain-reports": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中构建一套聚焦旧金山湾区海岸水文与市政雨水排口内涝监测的交互式地图应用《SF Tides & Storm Drain Watch》（结合矢量海岸地形图层与 NOAA 天文潮汐调和曲线实时耦合推演）。 1. 旧金山海岸低洼集水区与排口图层……",
+      "remaining_words": 425,
+      "unlock_highlights": "旧金山海岸低洼集水区与排口图层 + NOAA 天文潮汐曲线与漫滩淹没推演 + 单条排水报告抽屉与海水顶托风险评估"
+    },
+    "neon-turn-an-article-into-editable-slides": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中构建长文转杂志级可编辑演示文稿工作台《Natural Slides Studio》，将输入的 Markdown/长文拆解为 `16:9` 可拖拽精修画布并导出原生 `.pptx`。 1. 双模语义拆解与七种版式确定性触发条件……",
+      "remaining_words": 429,
+      "unlock_highlights": "可配置LLM接口与离线启发式双模语义拆书 + 七种反列表版式精确触发规则 + PptxGenJS 3.12原生矢量导出与离线降级"
+    },
+    "neon-visualize-levee-failure-modes-with-a-3d-cross-section": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js 构建一套土木水利工程教学级《河道堤防三维剖面渗流计算与失效模式可视化仿真台》（将二维达西渗流数值求解与三维地层透明剖视动画实时耦合，零外部模型资源）。 1. 二维渗流场与浸润线实时解算：在离散化的梯形堤身与双层地基剖面上……",
+      "remaining_words": 396,
+      "unlock_highlights": "二维渗流场与浸润线实时解算 + 三维地质剖面与经典堤防险情仿真 + 工程抢险加固交互"
+    },
+    "neon-explain-pi-s-agent-harness-with-an-interactive-diagram": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中构建一套极具现代工程美学（致敬 Designed-to-Scale 精密交互图谱风格）的可交互架构长卷，深度拆解极简编程智能体运行框架《Pi Agent Harness》的核心循环及其「四大原子工具胜过臃肿插件库」的设计哲学……",
+      "remaining_words": 438,
+      "unlock_highlights": "动态数据包流转状态机主图谱 + read / write / edit / bash 四大内置工具交互沙盒 + 上下文占用对比仪与场景回放"
+    },
+    "neon-teach-human-eye-optics-with-an-interactive-model": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js 与实时几何光线追踪算法构建一套交互式《人眼解剖光学、屈光矫正与视网膜色觉实验室》（零外部模型，支持三维眼球矢状剖视与受试者主观视野画中画实时联动）。 1. 矢状半剖三维眼球与睫状肌生理调节……",
+      "remaining_words": 358,
+      "unlock_highlights": "矢状半剖三维眼球与睫状肌生理调节 + 斯涅尔折射光束追踪与镜片矫正 + 视网膜成像与视锥色觉模拟窗"
+    },
+    "carbon-browser-extension-for-debloating-web-video-feeds": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请设计并实现一款名为《Sieve》的 Manifest V3 网页视频流降噪与反标题党智能过滤浏览器扩展（提供完整 MV3 模块代码，或输出一个内嵌高拟真视频流与扩展实时控制面板的单文件交互沙盒以直观演示净网效果）。 1. 零闪烁 DOM 监听与短视频货架秒级拦截……",
+      "remaining_words": 376,
+      "unlock_highlights": "零闪烁 DOM 监听与短视频货架秒级拦截 + 本地启发式与轻量 LLM 双级评分器 + 极简意图弹窗与防沉迷专注仪表盘"
+    },
+    "carbon-ui-kit-frost-box-3d-animation": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js 物理透射材质与自定义色散着色器构建一套高定设计系统级的《3D 磨砂玻璃组件魔盒（UI Kit Frost Box）开箱与悬浮分层动画》（纯代码程序化生成，零外部贴图或模型）。 1. 物理级微磨砂亚克力透射与边缘色散……",
+      "remaining_words": 400,
+      "unlock_highlights": "物理级微磨砂亚克力透射与边缘色散 + 弹簧物理编舞状态机 + 实时材质设计令牌调参栏"
+    },
+    "comp-baroque-clock-tower": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js PBR 构建一套针对经典「巴洛克天文大钟塔」赛题的 **多复杂度工程基线对照与精密机械爆炸检视工作台**（零外部资产）。 1. 旗舰巴洛克钟塔与天文擒纵内胆：外层雕刻双柱廊涡卷山花、绿铜穹顶……",
+      "remaining_words": 455,
+      "unlock_highlights": "共享输入参数三档复杂度重建基线切换 + 巴洛克石雕塔楼与黄铜擒纵轮系精密啮合 + 爆炸拆解与客观指标遥测表"
+    },
+    "comp-9-capybaras-onsen": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js 构建高人气同题基准「冬日露天雪见温泉里的 9 只水豚与 6 件小道具」，并原生内置 **旗舰完整版 vs 基础对照版（Reference vs Baseline）可拉动分屏对比检视模式**（零外部贴图与模型）……",
+      "remaining_words": 377,
+      "unlock_highlights": "9 只差异化微表情水豚与 6 类可交互温泉道具 + 飘雪热蒸汽粒子与波动汤泉 + 双模式细节对照明细卡"
+    },
+    "comp-cafe-racer-xray-explode": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 index.html 中使用 Three.js PBR 构建一台复古改装摩托车《Custom Café Racer 750》交互式工程检视台，完整支持实车展厅、X 光透视、动态平面剖切与逐件爆炸平铺（零外部模型或贴图资产）。 1. 高还原机械总成建模（36+ 独立零件）……",
+      "remaining_words": 314,
+      "unlock_highlights": "36 + 独立零件高还原机械总成建模 + 四模态工程检视无缝切换 + 800–8500 RPM 油门联动微震与双缸排气声浪"
+    },
+    "comp-3d-gear-train-levels": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "请在一个自包含的 index.html 中使用 Three.js 构建一套严格遵循机械原理的多级渐开线复合与行星齿轮传动精密实验台《Precision Involute Gear Train》（零外部模型与贴图，纯数学参数化生成）。 1. 零穿模渐开线齿廓几何……",
+      "remaining_words": 323,
+      "unlock_highlights": "零穿模渐开线齿廓几何 + 四轴多级复合与周转轮系 + 交互诊断面板"
+    },
+    "comp-pelican-4-models": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中构建围绕经典「鹈鹕骑自行车」赛题设计的 **四种自设运动学绑定方案对照实验室与关节误差示波器**（纯内联 SVG + Canvas 遥测仪，零外部资产；界面须明确标注四视口为……",
+      "remaining_words": 540,
+      "unlock_highlights": "四种自设运动学绑定方案同屏对照（精确闭式IK至无约束反例） + 可调骨骼/曲柄几何输入 + 踏板滑移误差示波器"
+    },
+    "comp-rainbow-jelly-physics": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 index.html 中使用 Three.js WebGL2 构建一款支持「切割、钉入、喷枪炙烤」三重物理交互动词的彩虹果冻软体光学实验室《Rainbow Jelly Physics Lab》（零外部贴图或模型资源）。 1. 保体积三维弹簧质点软体网格……",
+      "remaining_words": 318,
+      "unlock_highlights": "保体积三维弹簧质点软体网格 + 实时光谱折射与彩色焦散投影 + 三种物理工具无缝切换"
+    },
+    "comp-kyoto-torii-walkthrough": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 index.html 中使用 Three.js WebGL2 构建一段黎明晨雾中的「京都伏见稻荷千本鸟居与岚山翠竹林」第一人称沉浸式漫游场景《Kyoto Dawn Sanctuary》（零外部贴图、模型或音频资源）。 1. 蜿蜒千本鸟居与竹林秘境……",
+      "remaining_words": 327,
+      "unlock_highlights": "蜿蜒千本鸟居与竹林秘境 + 黎明丁达尔体积光与湿润石板 PBR + 双模式漫游体验"
+    },
+    "comp-shibuya-crossing-night": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 index.html 中使用 Three.js WebGL2 构建东京雨夜霓虹街景《Shibuya Scramble Rain Night》，完整还原多向斜交斑马线、动态巨幕霓虹楼群、湿滑路面反射与车流人潮调度（零外部资产）。 1. 标志性路口建筑与动态霓虹幕墙……",
+      "remaining_words": 329,
+      "unlock_highlights": "标志性路口建筑与动态霓虹幕墙 + 暴雨粒子与湿滑柏油路镜面反射 + 红绿灯相位状态机与群体避障"
+    },
+    "comp-sword-shield-combat-fable": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 index.html 中使用 Three.js 构建一款主打硬核冷兵器打击感与精准弹反反馈的第三人称 3D 剑盾角斗场动作原型《Aegis & Blade》（零外部模型、贴图或音频文件，纯代码实时驱动）。 1. 角色骨骼装甲与古罗马残垣竞技场：用参数化金属板甲……",
+      "remaining_words": 323,
+      "unlock_highlights": "角色骨骼装甲与古罗马残垣竞技场 + 扎实近战动作状态机 + 极致打击感反馈"
+    },
+    "comp-alpine-ski-hut-neon-argon": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js WebGL2 构建一座冷暖光影层次极致的「阿尔卑斯雪山原木滑雪木屋」微缩景观《Alpine Chalet Dusk》（零外部贴图、模型与音频）。 1. 十字鞍槽咬合圆木构造与积雪冰凌几何……",
+      "remaining_words": 398,
+      "unlock_highlights": "法线Y遮罩积雪外推雪盖与实例化折射冰凌 + 榫卯咬合圆木墙体与视角微晶雪闪着色器 + 3200K壁炉暖光至极光时间轴"
+    },
+    "neon-turn-a-watercolor-lookout-into-a-webgpu-scene": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 index.html 中优先使用 Three.js WebGPURenderer（自动回退 WebGL2）构建一座手绘水彩插画质感的 3D 森林火警瞭望塔场景《Watercolor Fire Lookout》（零外部贴图或模型资源）。 1. 完整木桁架瞭望塔建筑结构……",
+      "remaining_words": 324,
+      "unlock_highlights": "完整木桁架瞭望塔建筑结构 + 非真实感水彩着色管线 + 交互探索模式"
+    },
+    "comp-opus-vs-neon-webgpu": {
+      "recommended_model": "Gemini 4 Neon (xHigh)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用原生 WebGPU（`navigator.gpu` + WGSL Compute & Render Pipeline，不支持 WebGPU 时自动切换 WebGL2 帧缓冲乒乓/粒子回退通道）构建一套 **131,072……",
+      "remaining_words": 582,
+      "unlock_highlights": "同一粒子缓冲区双物理求解器对照（无散度旋度湍流 vs 软化多体辛引力） + 可复用压力档位输入 + 吞吐量遥测"
+    },
+    "comp-glm54-vs-hydrogen-peacock-svg": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 index.html 中使用纯原生高精度矢量 SVG 与内联脚本动画构建一幅兼具东方琉璃通透光影与精密钟表美学的《琉璃机械孔雀开屏（Glass Clockwork Peacock）》交互艺术作品（零外部图片）。 1. 精密多层矢量机械结构：使用脚本参数化生成孔雀修长黄铜鎏金曲颈……",
+      "remaining_words": 305,
+      "unlock_highlights": "精密多层矢量机械结构 + 琉璃金属光影滤镜体系 + 动力学开屏编舞与交互"
+    },
+    "neon-compare-two-painterly-3d-worlds": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 index.html 中使用 Three.js WebGL2 构建一座纯三维实体厚涂笔触堆叠而成的印象派油画海角世界《Impasto Cape》，无需后处理模糊滤镜即可 360° 穿梭于立体笔触之间（零外部贴图或模型）……",
+      "remaining_words": 361,
+      "unlock_highlights": "45,000 + 流向对齐三维油画笔触 + 厚涂颜料法线与冷暖补色微扰 + 交互画境控制"
+    },
+    "neon-test-a-rainy-convenience-store-scene": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js WebGL2 + `UnrealBloomPass` 构建一座电影级冷暖色调对比的「雨夜街角 24 小时便利店」3D 实时场景（零外部贴图与模型）。 1. 通透落地玻璃便利店内外一体化建模：室内精细排布多层发光饮料冰柜……",
+      "remaining_words": 315,
+      "unlock_highlights": "潮湿积水柏油路屏幕空间镜面倒影 + 便利店冷白日光灯货架内部陈设 + 雨丝飞溅涟漪与霓虹灯箱辉光"
+    },
+    "neon-compare-new-york-city-scene-prototypes": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js 构建一套「纽约曼哈顿东河海滨 3D 城市原型 A/B 横向对比展示台」，支持同步相机下的左右拖拽分屏对比与单视口沉浸漫游（零外部资产）。 1. 共享高精度城市空间骨架……",
+      "remaining_words": 405,
+      "unlock_highlights": "双原型同构曼哈顿海滨沙盘（晴空低多边形 vs 雨夜霓虹写实 PBR） + 悬链线大桥与 200 辆车流同步对照 + 拖拽分屏与评分卡"
+    },
+    "neon-compare-two-voxel-garden-scenes": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js 构建一套「双体素日式庭院（Voxel Garden A vs B）同屏并排与分屏对比实验台」，直观呈现不同生态配景与光照精度下的体素美学差异（零外部贴图与模型）……",
+      "remaining_words": 404,
+      "unlock_highlights": "同规格 128×64×128 双体素庭院同屏对照（春樱锦鲤池 vs 秋枫枯山水） + 四阶体素 AO 开关对比 + 竹筒惊鹿与锦鲤群联动"
+    },
+    "neon-compare-two-printed-mechanical-toy-designs": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用 Three.js 构建一套真正满足 FDM 3D 打印装配公差规范的「手摇渐开线齿轮与凸轮机械动偶桌面玩具（Printable Automaton CAD Viewer）」，并内置一键二进制 `.stl` 导出器（零外部库）……",
+      "remaining_words": 329,
+      "unlock_highlights": "0.25mm打印公差真实渐开线齿廓生成 + 手摇曲柄驱动行星齿轮与偏心凸轮顶杆 + 啮合干涉自检与单键导出STL"
+    },
+    "neon-compare-architectural-illustrations-with-opus-5-5": {
+      "recommended_model": "Gemini 4 Neon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中使用高精密程序化 `<svg viewBox=\"0 0 1440 960\">` 矢量制图引擎……",
+      "remaining_words": 553,
+      "unlock_highlights": "共享 1440×960 等轴测几何骨架 + 工程晒图线稿与暖调水粉剖面双自设样式对照 + 同步楼层爆炸与节点统计"
+    },
+    "carbon-voxel-river-and-weather": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 index.html 中使用 Three.js InstancedMesh 与自定义着色器构建一座生机盎然的 3D 体素河谷与四态动态天气水文沙盒《Voxel River & Weather Diorama》（零外部资产）。 1. 阶梯式体素峡谷与生态景观……",
+      "remaining_words": 309,
+      "unlock_highlights": "阶梯式体素峡谷与生态景观 + 四态天气与河道水文实时耦合 + 昼夜太阳轨迹、点击催雨与随天气混音的环境声"
+    },
+    "carbon-sailing-ship-across-three-lighting-states": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 index.html 中使用 Three.js 与自定义海洋及布料 GLSL 着色器构建一艘 18 世纪三桅高桅横帆船，实现「破晓晨雾、正午碧海、雷暴狂夜」三种极致海况光照无缝演进（零外部资源）。 1. 精细古典帆船航海总成：用参数化曲板构建桃花心木船壳、黄铜火炮舷窗、船首斜桅雕像……",
+      "remaining_words": 298,
+      "unlock_highlights": "精细古典帆船航海总成 + 三态海况与大气光学实时插值 + 三态切换滑块、甲板掌舵视角与航海合成音效"
+    },
+    "carbon-haunted-house-website-comparison": {
+      "recommended_model": "Gemini 4 Carbon (High)",
+      "preview_snippet": "请在一个自包含的 `index.html` 中构建一套「古宅午夜探秘主题官网双设计流派同题对比竞技场（Ravencroft Manor A/B Website Arena）」，允许访客在两套完整可交互的视觉与动效方案间实时切换或分栏对照（零外部图片与音频）。 1. 共享五幕叙事内容与预约漏斗……",
+      "remaining_words": 371,
+      "unlock_highlights": "同一五幕叙事大纲下的双视觉流派鬼宅官网切换对比 + 滚轮视差迷雾与电筒探照交互 + 转化体验与性能评分栏"
+    }
+  }
+}

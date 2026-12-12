@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Awesome Gemini — Gemini 4 交互式创意案例与 Prompt 画廊</title>
+  <style>
+    :root {
+      --bg: #070913;
+      --bg-elev: #0e1425;
+      --bg-card: #121a30;
+      --bg-card-hover: #17223f;
+      --border: rgba(148, 163, 184, 0.14);
+      --border-strong: rgba(148, 163, 184, 0.28);
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --neon: #ec4899;
+      --carbon: #3b82f6;
+      --hydrogen: #06b6d4;
+      --argon: #f59e0b;
+      --green: #10b981;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", Inter, sans-serif;
+      background: radial-gradient(circle at 18% 0%, rgba(236,72,153,0.12), transparent 42%),
+                  radial-gradient(circle at 82% 8%, rgba(59,130,246,0.14), transparent 45%),
+                  var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; }
+
+    /* Top Hero */
+    .hero {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 28px 24px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .hero-brand { display: flex; align-items: center; gap: 16px; }
+    .hero-star {
+      width: 44px; height: 44px; flex-shrink: 0;
+      filter: drop-shadow(0 0 14px rgba(236,72,153,0.45));
+    }
+    .hero-title {
+      font-size: 28px; font-weight: 800; letter-spacing: -0.5px;
+      background: linear-gradient(90deg, #fff, #cbd5e1);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .hero-sub { font-size: 13.5px; color: var(--text-muted); margin-top: 2px; }
+    .element-strip { display: flex; gap: 10px; flex-wrap: wrap; }
+    .elem-tile {
+      cursor: pointer; user-select: none;
+      padding: 8px 14px; border-radius: 12px;
+      background: var(--bg-elev); border: 1px solid var(--border);
+      color: var(--text); text-align: left;
+      display: flex; align-items: center; gap: 10px;
+      transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+    }
+    .elem-tile:hover { transform: translateY(-1px); border-color: var(--border-strong); }
+    .elem-tile:focus-visible { outline: 2px solid var(--carbon); outline-offset: 2px; }
+    .elem-tile.active[data-m="Neon"] { background: rgba(236,72,153,0.16); border-color: var(--neon); box-shadow: 0 0 18px rgba(236,72,153,0.22); }
+    .elem-tile.active[data-m="Carbon"] { background: rgba(59,130,246,0.16); border-color: var(--carbon); box-shadow: 0 0 18px rgba(59,130,246,0.22); }
+    .elem-tile.active[data-m="Hydrogen"] { background: rgba(6,182,212,0.16); border-color: var(--hydrogen); box-shadow: 0 0 18px rgba(6,182,212,0.22); }
+    .elem-tile.active[data-m="Argon"] { background: rgba(245,158,11,0.16); border-color: var(--argon); box-shadow: 0 0 18px rgba(245,158,11,0.22); }
+    .elem-tile.active[data-m="ALL"] { background: rgba(255,255,255,0.1); border-color: #e2e8f0; }
+    .elem-sym { font-size: 18px; font-weight: 800; line-height: 1; }
+    .elem-meta { font-size: 11px; color: var(--text-muted); line-height: 1.2; }
+    .elem-meta strong { display: block; color: var(--text); font-size: 12px; }
+
+    /* Sticky Filter Bar */
+    .toolbar-wrap {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(7, 9, 19, 0.88);
+      backdrop-filter: blur(16px);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .toolbar {
+      max-width: 1440px; margin: 0 auto; padding: 12px 24px;
+      display: flex; flex-direction: column; gap: 10px;
+    }
+    .toolbar-row {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 10px; justify-content: space-between;
+    }
+    .search-box {
+      position: relative; flex: 1; min-width: min(250px, 100%); max-width: 440px;
+    }
+    .search-box input {
+      width: 100%; padding: 9px 74px 9px 36px;
+      border-radius: 10px; border: 1px solid var(--border-strong);
+      background: var(--bg-elev); color: var(--text); font-size: 13.5px; outline: none;
+    }
+    .search-box input:focus { border-color: var(--carbon); box-shadow: 0 0 0 3px rgba(59,130,246,0.2); }
+    .search-icon { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--text-muted); font-size: 14px; pointer-events: none; }
+    .search-kbd {
+      position: absolute; right: 10px; top: 50%; transform: translateY(-50%);
+      font-size: 11px; color: var(--text-muted); background: rgba(255,255,255,0.06);
+      padding: 2px 6px; border-radius: 5px; border: 1px solid var(--border); pointer-events: none;
+    }
+    .toggles { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .pill {
+      cursor: pointer; user-select: none;
+      font-size: 12.5px; font-weight: 600; padding: 6px 12px;
+      border-radius: 999px; background: var(--bg-elev);
+      border: 1px solid var(--border); color: var(--text-muted);
+      transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+      display: inline-flex; align-items: center; gap: 5px; white-space: nowrap;
+    }
+    .pill:hover { color: var(--text); border-color: var(--border-strong); }
+    .pill:focus-visible { outline: 2px solid var(--carbon); outline-offset: 2px; }
+    .pill.active { background: rgba(59,130,246,0.2); color: #fff; border-color: var(--carbon); }
+    .pill.toggle-play.active { background: rgba(16,185,129,0.2); border-color: var(--green); color: #a7f3d0; }
+    .pill.toggle-prompt.active { background: rgba(245,158,11,0.2); border-color: var(--argon); color: #fde68a; }
+    .pill.toggle-feat.active { background: rgba(236,72,153,0.2); border-color: var(--neon); color: #fbcfe8; }
+    .cat-bar { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: thin; }
+    .cat-bar .pill { white-space: nowrap; font-size: 12px; padding: 5px 11px; }
+    .count-badge {
+      font-size: 11px; opacity: 0.75; background: rgba(255,255,255,0.08);
+      padding: 0 6px; border-radius: 99px;
+    }
+
+    /* Main Content & Grid */
+    .container { max-width: 1440px; margin: 0 auto; padding: 20px 24px 60px; }
+    .status-bar {
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
+      margin-bottom: 16px; font-size: 13px; color: var(--text-muted);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(330px, 100%), 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex; flex-direction: column;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: var(--border-strong);
+      background: var(--bg-card-hover);
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.42);
+    }
+    .card-media {
+      position: relative; width: 100%; aspect-ratio: 16 / 9;
+      background: #05070f; overflow: hidden; cursor: pointer;
+      border: none; padding: 0; display: block; text-align: left; color: inherit;
+    }
+    .card-media:focus-visible { outline: 2px solid var(--carbon); outline-offset: -2px; }
+    .card-media img {
+      width: 100%; height: 100%; object-fit: cover; display: block;
+      transition: transform 0.35s ease;
+    }
+    .card:hover .card-media img { transform: scale(1.03); }
+    .card-media video {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      object-fit: cover; opacity: 0; pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+    .card-media.playing video { opacity: 1; }
+    .media-badges {
+      position: absolute; top: 10px; left: 10px; right: 10px;
+      display: flex; justify-content: space-between; align-items: flex-start;
+      pointer-events: none;
+    }
+    .model-group { display: flex; gap: 5px; flex-wrap: wrap; }
+    .m-chip {
+      font-size: 10.5px; font-weight: 800; letter-spacing: 0.4px;
+      padding: 3px 8px; border-radius: 6px;
+      text-transform: uppercase;
+    }
+    .m-Neon { background: rgba(45,15,40,0.92); color: #fbcfe8; border: 1px solid var(--neon); }
+    .m-Carbon { background: rgba(15,31,61,0.92); color: #bfdbfe; border: 1px solid var(--carbon); }
+    .m-Hydrogen { background: rgba(8,40,50,0.92); color: #a5f3fc; border: 1px solid var(--hydrogen); }
+    .m-Argon { background: rgba(46,26,9,0.92); color: #fde68a; border: 1px solid var(--argon); }
+    .live-pill {
+      font-size: 10.5px; font-weight: 700; padding: 3px 8px; border-radius: 6px;
+      background: rgba(6, 78, 59, 0.92); color: #a7f3d0; border: 1px solid var(--green);
+    }
+    .hover-hint {
+      position: absolute; bottom: 8px; right: 8px;
+      font-size: 10.5px; padding: 2px 7px; border-radius: 5px;
+      background: rgba(0,0,0,0.72); color: #e2e8f0; pointer-events: none;
+    }
+
+    .card-body { padding: 14px 16px 16px; display: flex; flex-direction: column; flex: 1; gap: 8px; }
+    .card-title { font-size: 15.5px; font-weight: 700; color: #fff; line-height: 1.35; }
+    .card-title a:hover { text-decoration: underline; }
+    .card-sub { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 12px; color: var(--text-muted); }
+    .card-author { color: #93c5fd; font-weight: 500; }
+    .card-author:hover { text-decoration: underline; }
+    .tech-tag {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11px; padding: 1px 6px; border-radius: 4px; border: none;
+      background: rgba(255,255,255,0.06); color: #cbd5e1; cursor: pointer;
+    }
+    .tech-tag:hover { background: rgba(59,130,246,0.25); color: #fff; }
+    .tech-tag:focus-visible { outline: 2px solid var(--carbon); outline-offset: 1px; }
+    .card-desc { font-size: 13px; color: #cbd5e1; flex: 1; }
+    .card-actions {
+      display: flex; flex-wrap: wrap; gap: 7px; padding-top: 8px;
+      border-top: 1px solid rgba(148,163,184,0.1); margin-top: 4px;
+    }
+    .btn {
+      cursor: pointer; font-size: 12px; font-weight: 600;
+      padding: 5px 10px; border-radius: 7px;
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border);
+      color: var(--text); transition: background 0.15s, border-color 0.15s;
+      display: inline-flex; align-items: center; gap: 4px;
+    }
+    .btn:hover { background: rgba(255,255,255,0.13); border-color: var(--border-strong); }
+    .btn:focus-visible { outline: 2px solid var(--carbon); outline-offset: 2px; }
+    .btn-play { background: rgba(16,185,129,0.16); border-color: rgba(16,185,129,0.45); color: #a7f3d0; }
+    .btn-play:hover { background: rgba(16,185,129,0.28); }
+    .btn-prompt { background: rgba(245,158,11,0.15); border-color: rgba(245,158,11,0.45); color: #fde68a; }
+    .btn-prompt:hover { background: rgba(245,158,11,0.28); }
+    .btn-skill { background: rgba(236,72,153,0.16); border-color: rgba(236,72,153,0.5); color: #fbcfe8; }
+    .btn-skill:hover { background: rgba(236,72,153,0.3); }
+
+    /* Teaser Fade Box inside Modal (non-clipping responsive flow) */
+    .teaser-fade-box {
+      background: #060913; border: 1px solid rgba(236,72,153,0.4);
+      border-radius: 12px; padding: 16px;
+    }
+    .teaser-snippet-wrap {
+      position: relative; max-height: 156px; overflow: hidden; border-radius: 8px;
+    }
+    .teaser-snippet-fade {
+      position: absolute; left: 0; right: 0; bottom: 0; height: 64px;
+      background: linear-gradient(180deg, rgba(6,9,19,0), rgba(6,9,19,0.94) 68%, #060913);
+      pointer-events: none;
+    }
+    .teaser-fade-mask {
+      margin-top: 10px; padding-top: 10px;
+      border-top: 1px solid rgba(236,72,153,0.2);
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 10px; flex-wrap: wrap;
+    }
+
+    .load-more-wrap { text-align: center; margin-top: 32px; }
+    .btn-large {
+      cursor: pointer; font-size: 14px; font-weight: 700; padding: 11px 28px;
+      border-radius: 10px; background: var(--bg-elev); color: #fff;
+      border: 1px solid var(--border-strong);
+    }
+    .btn-large:hover { border-color: var(--carbon); background: rgba(59,130,246,0.18); }
+
+    /* Native <dialog> Modal Theater & Prompt Drawer */
+    dialog.modal-dialog {
+      margin: auto; padding: 0;
+      background: #0d1324; color: var(--text);
+      border: 1px solid var(--border-strong);
+      border-radius: 18px; max-width: 960px; width: calc(100% - 28px); max-height: 90vh;
+      overflow-y: auto; box-shadow: 0 25px 70px rgba(0,0,0,0.75);
+    }
+    dialog.modal-dialog::backdrop {
+      background: rgba(3, 5, 12, 0.82); backdrop-filter: blur(10px);
+    }
+    dialog.modal-dialog.fallback-open {
+      position: fixed; inset: 5vh auto auto 50%; transform: translateX(-50%); z-index: 100; display: block;
+    }
+    .modal-panel { width: 100%; }
+    .modal-hdr {
+      padding: 16px 22px; border-bottom: 1px solid var(--border);
+      display: flex; justify-content: space-between; align-items: center; gap: 12px;
+      position: sticky; top: 0; background: #0d1324; z-index: 5;
+    }
+    .modal-close {
+      cursor: pointer; background: rgba(255,255,255,0.08); border: none;
+      color: #fff; width: 32px; height: 32px; border-radius: 8px; font-size: 18px; flex-shrink: 0;
+    }
+    .modal-close:focus-visible { outline: 2px solid var(--carbon); outline-offset: 2px; }
+    .modal-body { padding: 22px; display: flex; flex-direction: column; gap: 16px; }
+    .modal-video-wrap {
+      width: 100%; border-radius: 12px; overflow: hidden; background: #000;
+      max-height: 500px; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    }
+    .modal-video-wrap video, .modal-video-wrap img { max-width: 100%; max-height: 500px; object-fit: contain; }
+    .video-err-note {
+      width: 100%; padding: 8px 12px; font-size: 12.5px; color: #fde68a;
+      background: rgba(245, 158, 11, 0.14); border-top: 1px solid rgba(245, 158, 11, 0.35);
+      text-align: center;
+    }
+    .prompt-box {
+      background: #070a14; border: 1px solid rgba(245,158,11,0.35);
+      border-radius: 12px; padding: 16px;
+    }
+    .prompt-hdr {
+      display: flex; justify-content: space-between; align-items: center;
+      margin-bottom: 10px; gap: 10px; flex-wrap: wrap;
+    }
+    .prompt-tip { font-size: 12.5px; color: #fde68a; margin-bottom: 10px; }
+    .prompt-pre {
+      white-space: pre-wrap; word-break: break-word;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px; color: #e2e8f0; max-height: 300px; overflow-y: auto;
+      padding: 12px; background: rgba(255,255,255,0.03); border-radius: 8px;
+    }
+
+    @media (max-width: 640px) {
+      .hero { padding: 18px 16px 12px; gap: 12px; }
+      .hero-title { font-size: 22px; }
+      .toolbar { padding: 9px 16px; gap: 8px; }
+      .toolbar-row { gap: 8px; }
+      .search-box { max-width: none; flex-basis: 100%; }
+      .toggles { flex-wrap: nowrap; overflow-x: auto; width: 100%; padding-bottom: 2px; scrollbar-width: none; }
+      .toggles::-webkit-scrollbar { display: none; }
+      .container { padding: 16px 16px 48px; }
+      .status-hint { display: none; }
+      .modal-hdr { padding: 14px 16px; }
+      .modal-body { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-brand">
+      <svg class="hero-star" viewBox="0 0 56 56" aria-hidden="true">
+        <defs>
+          <linearGradient id="sg" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#ff4ecd"/>
+            <stop offset="45%" stop-color="#8b5cf6"/>
+            <stop offset="100%" stop-color="#22d3ee"/>
+          </linearGradient>
+        </defs>
+        <path d="M28 0 C29.5 19.5 36.5 26.5 56 28 C36.5 29.5 29.5 36.5 28 56 C26.5 36.5 19.5 29.5 0 28 C19.5 26.5 26.5 19.5 28 0 Z" fill="url(#sg)"/>
+      </svg>
+      <div>
+        <h1 class="hero-title">Awesome Gemini Explorer</h1>
+        <p class="hero-sub">悬停卡片可直接预览实机视频 · 多维筛选 Neon / Carbon / Hydrogen / Argon 创意作品与原版 Prompt</p>
+      </div>
+    </div>
+
+    <div class="element-strip" id="modelTiles"></div>
+  </header>
+
+  <div class="toolbar-wrap">
+    <div class="toolbar">
+      <div class="toolbar-row">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" aria-label="搜索作品名、技术栈或作者" placeholder="搜索作品名、技术栈 (GLSL / Voxel / Three.js)、@作者...">
+          <span class="search-kbd" id="searchKbd">⌘K</span>
+        </div>
+        <div class="toggles">
+          <button type="button" class="pill toggle-feat" id="btnFeatured">⭐ 仅看精选</button>
+          <button type="button" class="pill toggle-play" id="btnPlayable">🕹️ 在线可玩 / 源码</button>
+          <button type="button" class="pill toggle-prompt" id="btnPrompt">📝 免费公开 Prompt</button>
+          <a class="pill" id="navSkillPackPill" href="prompts.html" style="border-color:rgba(236,72,153,0.55);color:#fbcfe8;background:rgba(236,72,153,0.14);">✨ Masterpiece Skill 配方包</a>
+          <button type="button" class="pill" id="btnReset" style="display:none;">✕ 重置筛选</button>
+        </div>
+      </div>
+      <div class="cat-bar" id="catBar"></div>
+    </div>
+  </div>
+
+  <main class="container">
+    <div class="status-bar">
+      <span id="resultSummary">加载中...</span>
+      <span class="status-hint">💡 提示：桌面端鼠标悬停在带 <code>▶ 悬停预览</code> 标记的卡片上即可静音播放视频</span>
+    </div>
+    <div class="grid" id="cardGrid"></div>
+    <div class="load-more-wrap" id="loadMoreWrap" style="display:none;">
+      <button type="button" class="btn-large" id="btnLoadMore">加载更多案例</button>
+    </div>
+  </main>
+
+  <!-- Native <dialog> Detail / Video / Prompt Modal -->
+  <dialog class="modal-dialog" id="modalBackdrop" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <div class="modal-hdr">
+        <div id="modalTitle" style="font-weight:700;font-size:17px;"></div>
+        <button type="button" class="modal-close" id="modalClose" title="关闭 (Esc)" aria-label="关闭弹窗">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </dialog>
+
+  <script src="data/cases.js?v=2.0"></script>
+  <script>
+    (function () {
+      // Global fallback for unreachable external thumbnails (R2 / GitHub raw) without inline onerror handlers
+      document.addEventListener("error", (e) => {
+        const t = e.target;
+        if (t && t.tagName === "IMG" && !t.dataset.fallback) {
+          t.dataset.fallback = "1";
+          t.src = "assets/banner.svg";
+        }
+      }, true);
+
+      const isApple = /Mac|iPhone|iPad|iPod/i.test(navigator.platform || navigator.userAgent || "");
+      const kbdEl = document.getElementById("searchKbd");
+      if (kbdEl) kbdEl.textContent = isApple ? "⌘K" : "Ctrl K";
+
+      const DATA = window.AWESOME_GEMINI_DATA;
+      if (!DATA || !Array.isArray(DATA.cases)) {
+        document.getElementById("resultSummary").textContent = "未找到 data/cases.js，请先运行 python scripts/manage.py build";
+        return;
+      }
+
+      const caseMap = new Map(DATA.cases.map((c) => [c.id, c]));
+      const promptMap = new Map(Object.entries(DATA.prompts || {}));
+      const tCfg = (DATA.skill_teasers && DATA.skill_teasers.config) || {};
+      const teaserMap = new Map(Object.entries((DATA.skill_teasers && DATA.skill_teasers.teasers) || {}));
+
+      const state = {
+        model: "ALL",
+        category: "ALL",
+        query: "",
+        onlyFeatured: false,
+        onlyPlayable: false,
+        onlyPrompt: false,
+        pageSize: 36,
+        visibleCount: 36
+      };
+
+      const ELEM_INFO = {
+        ALL: { num: "✦", sym: "All", label: "全部模型" },
+        Neon: { num: "10", sym: "Ne", label: "Neon" },
+        Carbon: { num: "6", sym: "C", label: "Carbon" },
+        Hydrogen: { num: "1", sym: "H", label: "Hydrogen" },
+        Argon: { num: "18", sym: "Ar", label: "Argon" }
+      };
+
+      const esc = (s) => String(s || "").replace(/[&<>"']/g, (c) => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[c]));
+
+      const normalizeLocalAsset = (u) => {
+        const s = String(u || "").trim();
+        if (!s || /[\s"'<>`\\\x00-\x1f\x7f]/.test(s)) return "";
+        let checkTarget = s;
+        if (s.includes("%")) {
+          try {
+            checkTarget = decodeURIComponent(s);
+          } catch (e) {
+            return "";
+          }
+          if (/[\s"'<>`\\\x00-\x1f\x7f]/.test(checkTarget)) return "";
+        }
+        if (checkTarget.startsWith("/") || checkTarget.includes(":")) return "";
+        const segs = checkTarget.split("/");
+        if (segs[0] !== "assets" || segs.length < 2) return "";
+        if (segs.some((seg) => !seg || seg === "." || seg === "..")) return "";
+        return s;
+      };
+
+      const safeUrl = (u, purpose = "external_nav") => {
+        if (typeof u !== "string") return "";
+        const s = u.trim();
+        if (!s || /[\s"'<>`\\\x00-\x1f\x7f]/.test(s)) return "";
+        if (purpose === "local_asset") return normalizeLocalAsset(s);
+        if (purpose === "remote_media" && s.startsWith("assets/")) return normalizeLocalAsset(s);
+        if (s.startsWith("assets/")) return "";
+        try {
+          const p = new URL(s);
+          if ((p.protocol === "http:" || p.protocol === "https:") && p.hostname && !p.username && !p.password) {
+            return s;
+          }
+        } catch (e) { /* reject relative or malformed URLs */ }
+        return "";
+      };
+      window.__SAFE_URL = safeUrl;
+
+      const isPlayableDemo = (c) => Boolean(c && safeUrl(c.demo_url, "external_nav") && (c.demo_kind || "playable") === "playable");
+      const isDirectRepo = (c) => Boolean(c && safeUrl(c.repo_url, "external_nav") && c.repo_url !== c.url && (c.repo_kind || "direct") === "direct");
+
+      function getNormalizedCheckoutPrices(cfg) {
+        if (!cfg || cfg.enabled === false) return [];
+        const defs = [
+          [cfg.checkout_url_global, cfg.price_usd || "$9"],
+          [cfg.checkout_url_cn, cfg.price_cny || "¥39"],
+          [cfg.checkout_url_x402, cfg.price_usdc || "9 USDC"]
+        ];
+        const out = [];
+        defs.forEach(([rawVal, priceStr]) => {
+          if (rawVal === null || rawVal === undefined) return;
+          const v = String(rawVal).trim();
+          if (!v) return;
+          if (v.startsWith("#setup") || (v.startsWith("https://") && safeUrl(v, "external_nav"))) {
+            out.push(String(priceStr).trim());
+          }
+        });
+        return out;
+      }
+      const activeSkillPrices = getNormalizedCheckoutPrices(tCfg);
+      const skillSellingActive = activeSkillPrices.length > 0;
+      const navSkillPillEl = document.getElementById("navSkillPackPill");
+      if (navSkillPillEl && !skillSellingActive) {
+        navSkillPillEl.style.display = "none";
+      }
+
+      // Singleton hover video player (desktop fine-pointer only, 170ms delay, full decoder release on leave/modal)
+      const canHover = Boolean(window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches);
+      const sharedHoverVideo = document.createElement("video");
+      sharedHoverVideo.preload = "none";
+      sharedHoverVideo.muted = true;
+      sharedHoverVideo.loop = true;
+      sharedHoverVideo.playsInline = true;
+      let hoverTimer = null;
+      let activeMediaEl = null;
+
+      const modalEl = document.getElementById("modalBackdrop");
+      function isModalOpen() {
+        return Boolean(modalEl.open || modalEl.classList.contains("fallback-open"));
+      }
+
+      function stopHoverVideo() {
+        if (hoverTimer) {
+          clearTimeout(hoverTimer);
+          hoverTimer = null;
+        }
+        if (activeMediaEl) {
+          activeMediaEl.classList.remove("playing");
+          activeMediaEl = null;
+        }
+        sharedHoverVideo.pause();
+        if (sharedHoverVideo.hasAttribute("src")) {
+          sharedHoverVideo.removeAttribute("src");
+          sharedHoverVideo.load();
+        }
+        if (sharedHoverVideo.parentNode) {
+          sharedHoverVideo.parentNode.removeChild(sharedHoverVideo);
+        }
+      }
+
+      function getFiltered() {
+        const q = state.query.trim().replace(/^@+/, "").toLowerCase();
+        return DATA.cases.filter((c) => {
+          if (state.model !== "ALL" && !c.models.includes(state.model)) return false;
+          if (state.category !== "ALL" && c.category !== state.category) return false;
+          if (state.onlyFeatured && !c.featured) return false;
+          if (state.onlyPlayable && !(isPlayableDemo(c) || isDirectRepo(c))) return false;
+          if (state.onlyPrompt && !c.prompt_id) return false;
+          if (q) {
+            const hay = `${c.title} ${c.description} ${c.author || ""} ${c.credited_creator || ""} ${(c.tech_stack || []).join(" ")}`.toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+      }
+
+      const mCounts = { ALL: DATA.cases.length, Neon: 0, Carbon: 0, Hydrogen: 0, Argon: 0 };
+      const primaryCounts = { Neon: 0, Carbon: 0, Hydrogen: 0, Argon: 0 };
+      let customThumbsCnt = 0, videoWithBannerCnt = 0, bannerOnlyCnt = 0;
+      DATA.cases.forEach((c) => {
+        c.models.forEach((m) => { if (mCounts[m] !== undefined) mCounts[m]++; });
+        if (primaryCounts[c.primary_model] !== undefined) primaryCounts[c.primary_model]++;
+        const isBanner = !c.preview_url || c.preview_url === "assets/banner.svg";
+        if (!isBanner) customThumbsCnt++;
+        else if (c.video_url) videoWithBannerCnt++;
+        else bannerOnlyCnt++;
+      });
+
+      const freeRefCnt = DATA.free_prompt_ref_count || DATA.cases.filter((c) => c.prompt_id).length;
+      const freeDistinctCnt = DATA.free_prompt_distinct_count || promptMap.size;
+      const btnPromptEl = document.getElementById("btnPrompt");
+      if (btnPromptEl && freeRefCnt) {
+        btnPromptEl.textContent = `📝 免费 Prompt (${freeRefCnt} 引用 / ${freeDistinctCnt} 正文)`;
+      }
+
+      let controlsMounted = false;
+      function ensureControlsMounted() {
+        if (controlsMounted) return;
+        controlsMounted = true;
+        const tilesEl = document.getElementById("modelTiles");
+        tilesEl.innerHTML = ["ALL", "Neon", "Carbon", "Hydrogen", "Argon"].map((m) => {
+          const info = ELEM_INFO[m];
+          const subTxt = m === "ALL"
+            ? `${mCounts[m]} 案例`
+            : `主 ${primaryCounts[m]} · 涉 ${mCounts[m]}`;
+          return `<button type="button" class="elem-tile" data-m="${esc(m)}" aria-pressed="false">
+            <span class="elem-sym">${esc(info.sym)}</span>
+            <div class="elem-meta"><strong>${esc(info.num)} · ${esc(info.label)}</strong><span class="tile-cnt">${esc(subTxt)}</span></div>
+          </button>`;
+        }).join("");
+
+        const catBar = document.getElementById("catBar");
+        let catHtml = `<button type="button" class="pill" data-cat="ALL" aria-pressed="false">全部领域 <span class="count-badge">${DATA.cases.length}</span></button>`;
+        DATA.categories.forEach((cat) => {
+          catHtml += `<button type="button" class="pill" data-cat="${esc(cat.id)}" aria-pressed="false">${esc(cat.emoji)} ${esc(cat.title_zh)} <span class="count-badge">0</span></button>`;
+        });
+        catBar.innerHTML = catHtml;
+      }
+
+      function renderControls(filtered) {
+        ensureControlsMounted();
+        // Update states & counts IN PLACE so keyboard focus never drops to document.body (M8)
+        document.querySelectorAll("#modelTiles .elem-tile").forEach((btn) => {
+          const isAct = btn.dataset.m === state.model;
+          btn.classList.toggle("active", isAct);
+          btn.setAttribute("aria-pressed", String(isAct));
+        });
+
+        document.querySelectorAll("#catBar .pill").forEach((btn) => {
+          const cid = btn.dataset.cat;
+          const isAct = cid === state.category;
+          btn.classList.toggle("active", isAct);
+          btn.setAttribute("aria-pressed", String(isAct));
+          const badge = btn.querySelector(".count-badge");
+          if (badge) {
+            const cnt = cid === "ALL"
+              ? DATA.cases.filter((c) => state.model === "ALL" || c.models.includes(state.model)).length
+              : DATA.cases.filter((c) => c.category === cid && (state.model === "ALL" || c.models.includes(state.model))).length;
+            badge.textContent = String(cnt);
+          }
+        });
+
+        document.getElementById("btnFeatured").classList.toggle("active", state.onlyFeatured);
+        document.getElementById("btnPlayable").classList.toggle("active", state.onlyPlayable);
+        document.getElementById("btnPrompt").classList.toggle("active", state.onlyPrompt);
+
+        const hasFilter = state.model !== "ALL" || state.category !== "ALL" || state.query || state.onlyFeatured || state.onlyPlayable || state.onlyPrompt;
+        document.getElementById("btnReset").style.display = hasFilter ? "inline-flex" : "none";
+
+        document.getElementById("resultSummary").innerHTML =
+          `当前匹配 <strong>${filtered.length}</strong> 个案例（全库 ${DATA.cases.length} 个：${customThumbsCnt} 张作品缩略图 · ${videoWithBannerCnt} 个仅视频配横幅 · ${bannerOnlyCnt} 个仅通用横幅）`;
+      }
+
+      function renderCardHtml(c) {
+        const badges = c.models.map((m) => `<span class="m-chip m-${esc(m)}">${esc(m)}</span>`).join("");
+        const demoUrl = safeUrl(c.demo_url, "external_nav");
+        const demoKind = c.demo_kind || "playable";
+        const playableOk = Boolean(demoUrl && demoKind === "playable");
+        const repoUrl = safeUrl(c.repo_url, "external_nav");
+        const repoKind = c.repo_kind || "direct";
+        const postUrl = safeUrl(c.url, "external_nav") || "#";
+        const videoUrl = safeUrl(c.video_url, "remote_media");
+        const previewSrc = safeUrl(c.preview_url, "remote_media") || "assets/banner.svg";
+        const liveBadge = playableOk ? `<span class="live-pill">🕹️ 可试玩</span>` : "";
+        const hoverHint = (canHover && videoUrl) ? `<span class="hover-hint">▶ 悬停预览</span>` : "";
+        const techChips = (c.tech_stack || []).slice(0, 3).map((t) =>
+          `<button type="button" class="tech-tag" data-tech="${esc(t)}">${esc(t)}</button>`
+        ).join("");
+        const authorClean = String(c.author || "").replace(/^@+/, "");
+        const credNote = c.credited_creator ? ` <span style="font-size:11px;color:#94a3b8;">(原作: ${esc(c.credited_creator)})</span>` : "";
+        const authorHtml = authorClean
+          ? `<a class="card-author" href="https://x.com/${esc(encodeURIComponent(authorClean))}" target="_blank" rel="noopener">@${esc(authorClean)}</a>${credNote}`
+          : "";
+        const hasTeaser = Boolean(!c.prompt_id && skillSellingActive && teaserMap.has(c.id));
+        const primaryHref = playableOk ? demoUrl : postUrl;
+
+        let demoBtnHtml = "";
+        if (demoUrl) {
+          if (demoKind === "benchmark") {
+            demoBtnHtml = `<a class="btn" href="${esc(demoUrl)}" target="_blank" rel="noopener">📊 查看榜单</a>`;
+          } else if (demoKind === "hub") {
+            demoBtnHtml = `<a class="btn" href="${esc(demoUrl)}" target="_blank" rel="noopener">🗂️ 测试集主页</a>`;
+          } else {
+            demoBtnHtml = `<a class="btn btn-play" href="${esc(demoUrl)}" target="_blank" rel="noopener">🕹️ 立即试玩</a>`;
+          }
+        }
+        const repoBtnLbl = repoKind === "shared_tool" ? "🛠️ 共用技能库" : "📦 源码";
+
+        return `<article class="card" data-id="${esc(c.id)}">
+          <button type="button" class="card-media" data-video="${esc(videoUrl)}" data-id="${esc(c.id)}" aria-label="查看 ${esc(c.title)} 详情">
+            <img src="${esc(previewSrc)}" alt="${esc(c.title)}" loading="lazy">
+            <div class="media-badges">
+              <div class="model-group">${badges}</div>
+              ${liveBadge}
+            </div>
+            ${hoverHint}
+          </button>
+          <div class="card-body">
+            <h3 class="card-title"><a href="${esc(primaryHref)}" target="_blank" rel="noopener">${esc(c.title)}</a></h3>
+            <div class="card-sub">${authorHtml} ${techChips}</div>
+            <p class="card-desc">${esc(c.description)}</p>
+            <div class="card-actions">
+              ${demoBtnHtml}
+              <button type="button" class="btn btn-detail" data-id="${esc(c.id)}">${videoUrl ? "🎬 影院预览" : "🔍 详情"}</button>
+              <a class="btn" href="${esc(postUrl)}" target="_blank" rel="noopener">↗ 原帖</a>
+              ${repoUrl && c.repo_url !== c.url ? `<a class="btn" href="${esc(repoUrl)}" target="_blank" rel="noopener">${repoBtnLbl}</a>` : ""}
+              ${c.prompt_id ? `<button type="button" class="btn btn-prompt btn-detail" data-id="${esc(c.id)}">📝 免费 Prompt</button>` : (hasTeaser ? `<button type="button" class="btn btn-skill btn-detail" data-id="${esc(c.id)}">✨ 复刻配方</button>` : "")}
+            </div>
+          </div>
+        </article>`;
+      }
+
+      function renderGrid(filtered, appendFrom) {
+        const grid = document.getElementById("cardGrid");
+        const start = typeof appendFrom === "number" && appendFrom > 0 ? appendFrom : 0;
+        const slice = filtered.slice(start, state.visibleCount);
+        if (start === 0) {
+          stopHoverVideo();
+          grid.innerHTML = slice.map(renderCardHtml).join("");
+        } else if (slice.length) {
+          grid.insertAdjacentHTML("beforeend", slice.map(renderCardHtml).join(""));
+        }
+
+        const loadWrap = document.getElementById("loadMoreWrap");
+        if (filtered.length > state.visibleCount) {
+          loadWrap.style.display = "block";
+          document.getElementById("btnLoadMore").textContent =
+            `加载更多（剩余 ${filtered.length - state.visibleCount} 个案例）`;
+        } else {
+          loadWrap.style.display = "none";
+        }
+      }
+
+      function copyTextWithFallback(text, btn) {
+        const showOk = () => {
+          btn.textContent = "✅ 已复制到剪贴板！";
+          setTimeout(() => { btn.textContent = "📋 一键复制完整 Prompt"; }, 1800);
+        };
+        const fallbackCopy = () => {
+          try {
+            const ta = document.createElement("textarea");
+            ta.value = text;
+            ta.setAttribute("readonly", "");
+            ta.style.position = "fixed";
+            ta.style.opacity = "0";
+            document.body.appendChild(ta);
+            ta.select();
+            const ok = document.execCommand("copy");
+            document.body.removeChild(ta);
+            if (ok) { showOk(); return; }
+          } catch (err) { /* ignore */ }
+          btn.textContent = "⚠️ 请手动全选下方文本复制";
+          setTimeout(() => { btn.textContent = "📋 一键复制完整 Prompt"; }, 2400);
+        };
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+          navigator.clipboard.writeText(text).then(showOk).catch(fallbackCopy);
+        } else {
+          fallbackCopy();
+        }
+      }
+
+      let lastOpenerEl = null;
+      let modalGeneration = 0;
+      let savedBodyOverflow = null;
+      const bgRegions = [
+        document.querySelector("header.hero"),
+        document.querySelector(".toolbar-wrap"),
+        document.querySelector("main.container")
+      ].filter(Boolean);
+
+      function setBackgroundInert(inertOn) {
+        bgRegions.forEach((el) => {
+          if (inertOn) {
+            el.setAttribute("inert", "");
+            el.setAttribute("aria-hidden", "true");
+          } else {
+            el.removeAttribute("inert");
+            el.removeAttribute("aria-hidden");
+          }
+        });
+      }
+
+      function pauseAndClearModalBody() {
+        const bodyEl = document.getElementById("modalBody");
+        bodyEl.querySelectorAll("video").forEach((v) => {
+          v.pause();
+          v.removeAttribute("src");
+          v.load();
+        });
+        bodyEl.innerHTML = "";
+      }
+
+      function finalizeModalClose(expectedGen) {
+        // Ignore stale async `close` events if a new modal generation has already opened (M8)!
+        if (typeof expectedGen === "number" && expectedGen !== modalGeneration) return;
+        if (isModalOpen()) return;
+        pauseAndClearModalBody();
+        setBackgroundInert(false);
+        if (savedBodyOverflow !== null) {
+          document.body.style.overflow = savedBodyOverflow;
+          savedBodyOverflow = null;
+        }
+        const opener = lastOpenerEl;
+        lastOpenerEl = null;
+        if (opener && typeof opener.focus === "function" && document.contains(opener)) {
+          try { opener.focus({ preventScroll: true }); } catch (e) { opener.focus(); }
+        }
+      }
+
+      function openModal(caseId, openerEl) {
+        const c = caseMap.get(caseId);
+        if (!c) return;
+        stopHoverVideo();
+        const wasAlreadyOpen = isModalOpen();
+        if (savedBodyOverflow === null) {
+          savedBodyOverflow = document.body.style.overflow;
+        }
+        if (!wasAlreadyOpen || openerEl) {
+          lastOpenerEl = openerEl || document.activeElement;
+        }
+        modalGeneration += 1;
+        pauseAndClearModalBody();
+
+        const pInfo = c.prompt_id ? promptMap.get(c.prompt_id) : null;
+        const tInfo = (!pInfo && skillSellingActive) ? teaserMap.get(c.id) : null;
+
+        document.getElementById("modalTitle").innerHTML =
+          `${c.models.map((m) => `<span class="m-chip m-${esc(m)}" style="margin-right:6px;">${esc(m)}</span>`).join("")} ${esc(c.title)}`;
+
+        const videoUrl = safeUrl(c.video_url, "remote_media");
+        const previewUrl = safeUrl(c.preview_url, "remote_media") || "assets/banner.svg";
+        const demoUrl = safeUrl(c.demo_url, "external_nav");
+        const demoKind = c.demo_kind || "playable";
+        const repoUrl = safeUrl(c.repo_url, "external_nav");
+        const repoKind = c.repo_kind || "direct";
+        const authorClean = String(c.author || "creator").replace(/^@+/, "");
+        const postBtnLabel = c.credited_creator
+          ? `↗ 访问发帖人 X 原帖 (@${esc(authorClean)} · 原作/演示: ${esc(c.credited_creator)})`
+          : `↗ 访问作者 X 原帖 (@${esc(authorClean)})`;
+        const mediaHtml = videoUrl
+          ? `<div class="modal-video-wrap" id="modalMediaWrap"><video id="modalVideoPlayer" src="${esc(videoUrl)}" poster="${esc(previewUrl)}" controls autoplay loop playsinline></video></div>`
+          : `<div class="modal-video-wrap" id="modalMediaWrap"><img src="${esc(previewUrl)}" alt="${esc(c.title)}"></div>`;
+
+        let demoModalBtn = "";
+        if (demoUrl) {
+          if (demoKind === "benchmark") {
+            demoModalBtn = `<a class="btn" href="${esc(demoUrl)}" target="_blank" rel="noopener">📊 查看评测排行榜</a>`;
+          } else if (demoKind === "hub") {
+            demoModalBtn = `<a class="btn" href="${esc(demoUrl)}" target="_blank" rel="noopener">🗂️ 打开作者测试集主页</a>`;
+          } else {
+            demoModalBtn = `<a class="btn btn-play" href="${esc(demoUrl)}" target="_blank" rel="noopener">🕹️ 在新标签页启动在线试玩</a>`;
+          }
+        }
+        const repoModalLbl = repoKind === "shared_tool" ? "🛠️ 查看共用技能仓库" : "📦 查看开源源码仓库";
+
+        let promptHtml = "";
+        if (pInfo) {
+          const kindBadge = (pInfo.entry_kind && pInfo.entry_kind !== "作品生成提示词" && pInfo.entry_kind !== "生成指令")
+            ? `<div style="font-size:12px;color:#93c5fd;margin-bottom:6px;">🏷️ 条目类型：${esc(pInfo.entry_kind)}</div>`
+            : "";
+          const evLine = pInfo.evidence
+            ? `<div style="font-size:11.5px;color:#94a3b8;margin-bottom:8px;">📌 来源存证：${esc(pInfo.evidence)}</div>`
+            : "";
+          promptHtml = `
+          <div class="prompt-box">
+            <div class="prompt-hdr">
+              <strong>📝 公开原版内容（免费）：${esc(pInfo.title)}</strong>
+              <button type="button" class="btn btn-prompt" id="btnCopyPrompt">📋 一键复制完整 Prompt</button>
+            </div>
+            ${kindBadge}
+            ${pInfo.tip ? `<p class="prompt-tip">💡 复用看点：${esc(pInfo.tip)}</p>` : ""}
+            ${evLine}
+            <pre class="prompt-pre" id="promptRawText">${esc(pInfo.prompt)}</pre>
+          </div>`;
+        } else if (tInfo) {
+          const priceLabel = activeSkillPrices.join(" / ");
+          promptHtml = `
+          <div class="teaser-fade-box">
+            <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+              <strong style="color:#fbcfe8;font-size:13.5px;">✨ Masterpiece Skill 逆向复刻工程配方预览（推荐：${esc(tInfo.recommended_model)}）</strong>
+              <span style="font-size:12px;color:#93c5fd;">解锁核心：${esc(tInfo.unlock_highlights)}</span>
+            </div>
+            <div class="teaser-snippet-wrap">
+              <pre class="prompt-pre" style="max-height:none;overflow:hidden;padding-bottom:32px;">${esc(tInfo.preview_snippet)}</pre>
+              <div class="teaser-snippet-fade"></div>
+            </div>
+            <div class="teaser-fade-mask">
+              <span style="font-size:12px;color:#fde68a;font-weight:700;">🔒 完整工程指令还剩约 ${esc(tInfo.remaining_words)} 字（含完整模块拆解、核心算法参数与验收标准）</span>
+              <a class="btn btn-skill" href="prompts.html?w=${encodeURIComponent(c.id)}&ref=explorer">⚡ 解锁全套 Masterpiece Skill (${esc(priceLabel)}) →</a>
+            </div>
+          </div>`;
+        }
+
+        document.getElementById("modalBody").innerHTML = `
+          ${mediaHtml}
+          <p style="font-size:14.5px;color:#e2e8f0;">${esc(c.description)}</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            ${demoModalBtn}
+            <a class="btn" href="${esc(safeUrl(c.url, "external_nav") || "#")}" target="_blank" rel="noopener">${postBtnLabel}</a>
+            ${repoUrl && c.repo_url !== c.url ? `<a class="btn" href="${esc(repoUrl)}" target="_blank" rel="noopener">${repoModalLbl}</a>` : ""}
+          </div>
+          ${promptHtml}
+        `;
+
+        const modalVid = document.getElementById("modalVideoPlayer");
+        if (modalVid) {
+          modalVid.addEventListener("error", () => {
+            const wrap = document.getElementById("modalMediaWrap");
+            if (!wrap) return;
+            modalVid.pause();
+            modalVid.removeAttribute("src");
+            modalVid.load();
+            wrap.innerHTML = `<img src="${esc(previewUrl)}" alt="${esc(c.title)}"><div class="video-err-note">⚠️ 外部实机视频源暂不可达，已切换为预览截图；请点击下方链接访问原帖观看原片。</div>`;
+          }, { once: true });
+        }
+
+        const copyBtn = document.getElementById("btnCopyPrompt");
+        if (copyBtn && pInfo) {
+          copyBtn.onclick = () => copyTextWithFallback(pInfo.prompt, copyBtn);
+        }
+
+        document.body.style.overflow = "hidden";
+        const closeBtnEl = document.getElementById("modalClose");
+        if (typeof modalEl.showModal === "function") {
+          if (!modalEl.open) modalEl.showModal();
+          if (closeBtnEl) closeBtnEl.focus({ preventScroll: true });
+        } else {
+          modalEl.classList.add("fallback-open");
+          modalEl.setAttribute("role", "dialog");
+          modalEl.setAttribute("aria-modal", "true");
+          setBackgroundInert(true);
+          if (closeBtnEl) closeBtnEl.focus({ preventScroll: true });
+        }
+      }
+
+      function closeModal() {
+        const genAtClose = modalGeneration;
+        if (modalEl.open && typeof modalEl.close === "function") {
+          modalEl.close();
+          // Also guard in case browser fires `close` asynchronously after a synchronous reopen
+          setTimeout(() => finalizeModalClose(genAtClose), 0);
+        } else if (modalEl.classList.contains("fallback-open")) {
+          modalEl.classList.remove("fallback-open");
+          modalEl.removeAttribute("aria-modal");
+          finalizeModalClose(genAtClose);
+        }
+      }
+
+      modalEl.addEventListener("close", () => {
+        finalizeModalClose(modalGeneration);
+      });
+
+      function update() {
+        const filtered = getFiltered();
+        renderControls(filtered);
+        renderGrid(filtered, 0);
+      }
+
+      // Delegated filter bar listeners
+      document.getElementById("modelTiles").addEventListener("click", (e) => {
+        const btn = e.target.closest(".elem-tile");
+        if (!btn) return;
+        state.model = btn.dataset.m;
+        state.visibleCount = state.pageSize;
+        update();
+      });
+
+      document.getElementById("catBar").addEventListener("click", (e) => {
+        const btn = e.target.closest(".pill");
+        if (!btn) return;
+        state.category = btn.dataset.cat;
+        state.visibleCount = state.pageSize;
+        update();
+      });
+
+      // Delegated card grid clicks & singleton desktop hover video
+      const cardGrid = document.getElementById("cardGrid");
+      cardGrid.addEventListener("click", (e) => {
+        const techEl = e.target.closest(".tech-tag");
+        if (techEl) {
+          const inp = document.getElementById("searchInput");
+          inp.value = techEl.dataset.tech;
+          state.query = techEl.dataset.tech;
+          state.visibleCount = state.pageSize;
+          update();
+          return;
+        }
+        const trigger = e.target.closest(".card-media, .btn-detail");
+        if (trigger && trigger.dataset.id) {
+          openModal(trigger.dataset.id, trigger);
+        }
+      });
+
+      if (canHover) {
+        cardGrid.addEventListener("mouseover", (e) => {
+          const mediaEl = e.target.closest(".card-media");
+          if (mediaEl === activeMediaEl) return;
+          stopHoverVideo();
+          if (!mediaEl || !mediaEl.dataset.video || isModalOpen()) return;
+          activeMediaEl = mediaEl;
+          const vidSrc = mediaEl.dataset.video;
+          hoverTimer = setTimeout(() => {
+            if (activeMediaEl !== mediaEl || isModalOpen()) return;
+            sharedHoverVideo.src = vidSrc;
+            mediaEl.appendChild(sharedHoverVideo);
+            sharedHoverVideo.play().then(() => {
+              if (activeMediaEl === mediaEl) mediaEl.classList.add("playing");
+            }).catch(() => {});
+          }, 170);
+        });
+
+        cardGrid.addEventListener("mouseout", (e) => {
+          if (activeMediaEl && !activeMediaEl.contains(e.relatedTarget)) {
+            stopHoverVideo();
+          }
+        });
+      }
+
+      document.addEventListener("visibilitychange", () => {
+        if (document.hidden) stopHoverVideo();
+      });
+
+      // IME-safe debounced search input
+      const searchInput = document.getElementById("searchInput");
+      let isImeComposing = false;
+      let searchTimer = null;
+      function scheduleSearch() {
+        if (searchTimer) clearTimeout(searchTimer);
+        searchTimer = setTimeout(() => {
+          state.query = searchInput.value;
+          state.visibleCount = state.pageSize;
+          update();
+        }, 140);
+      }
+      searchInput.addEventListener("compositionstart", () => { isImeComposing = true; });
+      searchInput.addEventListener("compositionend", () => {
+        isImeComposing = false;
+        scheduleSearch();
+      });
+      searchInput.addEventListener("input", (e) => {
+        if (e.isComposing || isImeComposing) return;
+        scheduleSearch();
+      });
+
+      document.getElementById("btnFeatured").onclick = () => { state.onlyFeatured = !state.onlyFeatured; state.visibleCount = state.pageSize; update(); };
+      document.getElementById("btnPlayable").onclick = () => { state.onlyPlayable = !state.onlyPlayable; state.visibleCount = state.pageSize; update(); };
+      document.getElementById("btnPrompt").onclick = () => { state.onlyPrompt = !state.onlyPrompt; state.visibleCount = state.pageSize; update(); };
+      document.getElementById("btnReset").onclick = () => {
+        state.model = "ALL"; state.category = "ALL"; state.query = "";
+        state.onlyFeatured = false; state.onlyPlayable = false; state.onlyPrompt = false;
+        searchInput.value = "";
+        state.visibleCount = state.pageSize;
+        update();
+      };
+      document.getElementById("btnLoadMore").onclick = () => {
+        const prevCount = state.visibleCount;
+        state.visibleCount += state.pageSize;
+        renderGrid(getFiltered(), prevCount);
+      };
+
+      // Modal close & drag-select guard on <dialog> backdrop
+      document.getElementById("modalClose").onclick = closeModal;
+      let backdropMouseDown = false;
+      modalEl.addEventListener("mousedown", (e) => {
+        backdropMouseDown = (e.target === modalEl);
+      });
+      modalEl.addEventListener("click", (e) => {
+        if (backdropMouseDown && e.target === modalEl) closeModal();
+        backdropMouseDown = false;
+      });
+
+      window.addEventListener("keydown", (e) => {
+        if (isModalOpen()) {
+          if (e.key === "Escape" && modalEl.classList.contains("fallback-open")) {
+            e.preventDefault();
+            closeModal();
+            return;
+          }
+          if (e.key === "Tab") {
+            const focusables = Array.from(
+              modalEl.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), [tabindex]:not([tabindex="-1"])')
+            ).filter((el) => el.offsetParent !== null || modalEl.classList.contains("fallback-open"));
+            if (focusables.length > 0) {
+              const first = focusables[0];
+              const last = focusables[focusables.length - 1];
+              const active = document.activeElement;
+              if (!modalEl.contains(active)) {
+                e.preventDefault();
+                (e.shiftKey ? last : first).focus();
+              } else if (!e.shiftKey && active === last) {
+                e.preventDefault();
+                first.focus();
+              } else if (e.shiftKey && active === first) {
+                e.preventDefault();
+                last.focus();
+              }
+            }
+          }
+          return;
+        }
+        const shortcutPressed = isApple ? (e.metaKey && !e.ctrlKey) : (e.ctrlKey && !e.metaKey);
+        if (shortcutPressed && e.key.toLowerCase() === "k") {
+          e.preventDefault();
+          searchInput.focus();
+          searchInput.select();
+          return;
+        }
+        if (e.key === "Escape" && (searchInput.value || document.activeElement === searchInput)) {
+          if (searchInput.value) {
+            searchInput.value = "";
+            state.query = "";
+            state.visibleCount = state.pageSize;
+            update();
+          } else {
+            searchInput.blur();
+          }
+        }
+      });
+
+      update();
+
+      // Deep link support (?case=<id>) — used by prompts.html free-prompt redirect & direct sharing
+      const initCase = new URLSearchParams(location.search).get("case");
+      if (initCase && /^[a-z0-9-]{1,80}$/.test(initCase) && caseMap.has(initCase)) {
+        openModal(initCase);
+      }
+    })();
+  </script>
+</body>
+</html>
