@@ -1,19 +1,26 @@
 <a id="top"></a>
 # ✨ Shader 着色器、粒子与生成艺术 (Shaders, Particles & Generative Art)
 
-> 纯 GLSL 片元着色器、光线步进（Raymarching）黑洞与分形、万级发光粒子变形、流体软体物理与算法生成艺术。 共收录 **57** 个视觉卡片（精选代表作 16 个，扩展归档 41 个）。
+> 纯 GLSL 片元着色器、光线步进（Raymarching）黑洞与分形、万级发光粒子变形、流体软体物理与算法生成艺术。 共收录 **77** 个视觉卡片（精选代表作 19 个，扩展归档 58 个）。
 
 [← English Home (README.md)](../README.md) · [🇨🇳 中文主页 (README.zh-CN.md)](../README.zh-CN.md) · [🌐 打开交互式检索画廊](https://ecrivaine.github.io/awesome-gemini-4/index.html) · [🕹️ 在线可玩画廊](playable-demos.md) · [🤖 按模型索引](by-model.md)
 
 ## 快速跳转
 
-[⭐ 精选代表作 (16)](#featured) · [Gemini 4 Neon (18)](#model-neon) · [Gemini 4 Carbon (10)](#model-carbon) · [Gemini 4 Hydrogen (6)](#model-hydrogen) · [Gemini 4 Argon (7)](#model-argon)
+[⭐ 精选代表作 (19)](#featured) · [Gemini 4 Neon (26)](#model-neon) · [Gemini 4 Carbon (11)](#model-carbon) · [Gemini 4 Hydrogen (11)](#model-hydrogen) · [Gemini 4 Argon (10)](#model-argon)
 
 <a id="featured"></a>
 ## ⭐ 精选代表作 (Featured Highlights)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://codevember-2026-day-14.andrewvoirol.com/"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2122000359602196495.webp" width="100%" alt="Tension: A Rubber Band Ball"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://codevember-2026-day-14.andrewvoirol.com/">Tension: A Rubber Band Ball</a></b><br>
+<sub><a href="https://x.com/AI_Andrew">@AI_Andrew</a> · <code>WebGPU</code> <code>Three.js</code> <code>Soft Body</code></sub><br>
+<sub>拖动一团互相缠绕的彩色橡皮筋，观察绷紧和松开时的形变。作品来自 Andrew Voirol 的 Codevember 第十四天。</sub><br>
+<sub><a href="https://codevember-2026-day-14.andrewvoirol.com/"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/AI_Andrew/status/2122000359602196495">▶ 原帖视频</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/sonuv_dev/status/2126548176022958516"><img src="https://pbs.twimg.com/media/HYMESf9a8AE2au9.jpg" width="100%" alt="Pure GLSL Fractal Experience"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/sonuv_dev/status/2126548176022958516">Pure GLSL Fractal Experience</a></b><br>
@@ -28,6 +35,8 @@
 <sub>由 Gemini 4 Neon 生成的 18,000 个发光粒子在多种复杂 3D 几何拓扑形状之间丝滑插值变形的实时视觉演示。</sub><br>
 <sub><a href="https://x.com/srikanthvaluri/status/2126568347878002939">▶ 原帖视频</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/White1637402/status/2115819588382568478"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2115819588382568478.webp" width="100%" alt="Real-Time Kerr Black Hole Raymarching in WebGL2"></a><br>
 <img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/White1637402/status/2115819588382568478">Real-Time Kerr Black Hole Raymarching in WebGL2</a></b><br>
@@ -35,8 +44,6 @@
 <sub>使用 WebGL2 实时光线步进（Raymarching）模拟旋转克尔黑洞（Kerr Metric）的非对称光子环、吸积盘相对论多普勒增亮与时空拖拽效应。</sub><br>
 <sub><a href="https://x.com/White1637402/status/2115819588382568478">▶ 原帖视频</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/essjaykay755/status/2110294802189463868"><img src="https://media.skillry.dev/gemini-4-argon/2110294802189463868/preview.1489da92741a.webp" width="100%" alt="Cinematic Gargantua Black Hole Shader"></a><br>
 <img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/essjaykay755/status/2110294802189463868">Cinematic Gargantua Black Hole Shader</a></b><br>
@@ -51,6 +58,8 @@
 <sub>封存在透明环氧树脂方块中的微缩悬崖海滩景观，具备真实折射质感与随鼠标拨动果冻般Q弹晃动的软体水面着色器，附中文 Prompt。</sub><br>
 <sub><a href="https://x.com/Adidotdev/status/2110079828531794317">▶ 原帖视频</a> · <a href="../prompts/community-prompts.md#resin-miniature-island">📝 原版 Prompt (免费)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/dummerspast39/status/2116470583097438519"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2116470583097438519.webp" width="100%" alt="Single-Shader Coca-Cola Bottle"></a><br>
 <img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/dummerspast39/status/2116470583097438519">Single-Shader Coca-Cola Bottle</a></b><br>
@@ -58,8 +67,6 @@
 <sub>不依赖外部 3D 模型，完全通过 SDF 着色器数学建模渲染经典弧形玻璃可乐瓶身、内部碳酸气泡与冷凝水珠折射。</sub><br>
 <sub><a href="https://x.com/dummerspast39/status/2116470583097438519">▶ 原帖视频</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/majidmanzarpour/status/2123654802626220217"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-109-1-06e38f5f5820.jpg" width="100%" alt="Procedural Kaiju Creature in Three.js TSL"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/majidmanzarpour/status/2123654802626220217">Procedural Kaiju Creature in Three.js TSL</a></b><br>
@@ -74,6 +81,8 @@
 <sub>单文件实现的次表面散射（SSS）半透明彩虹软糖熊桌面玩具，支持抓取挤压形变与果冻弹性碰撞，附 2,100 字详细 Prompt。</sub><br>
 <sub><a href="https://x.com/shpotes/status/2110222482632286672">▶ 原帖视频</a> · <a href="../prompts/community-prompts.md#gummy-bears-physics">📝 原版 Prompt (免费)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/fofrAI/status/2110045963951956250"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110045963951956250.webp" width="100%" alt="Fourier Epicycles — Mona Lisa Slow Reveal"></a><br>
 <img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/fofrAI/status/2110045963951956250">Fourier Epicycles — Mona Lisa Slow Reveal</a></b><br>
@@ -81,8 +90,6 @@
 <sub>利用数百个旋转傅里叶本轮（Fourier Epicycles）级联一笔绘出《蒙娜丽莎》的数学可视化短片，附通用占位符模板 Prompt。</sub><br>
 <sub><a href="https://x.com/fofrAI/status/2110045963951956250">▶ 原帖视频</a> · <a href="../prompts/community-prompts.md#fourier-epicycles-template">📝 原版 Prompt (免费)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://sam1983aing.github.io/ticket-tear/"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2113098378942828632.webp" width="100%" alt="Tearable Concert Ticket with Holographic Foil"></a><br>
 <img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://sam1983aing.github.io/ticket-tear/">Tearable Concert Ticket with Holographic Foil</a></b><br>
@@ -97,6 +104,8 @@
 <sub>用 Gemini 4 Neon 纯代码在 Three.js 里做出 20 种 AAA 级法术视觉特效（法阵能量环、冲击波爆炸、元素粒子流等），作者后续还开源了配套 Three.js 游戏技能包。</sub><br>
 <sub><a href="https://x.com/majidmanzarpour/status/2126145225965863286">▶ 原帖视频</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://wrong-nebula.github.io/radiant"><img src="https://pbs.twimg.com/media/HYDNKyDbMAAepWa.jpg" width="100%" alt="Radiant-GI: Real-Time 3-Bounce Global Illumination for Three.js"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://wrong-nebula.github.io/radiant">Radiant-GI: Real-Time 3-Bounce Global Illumination for Three.js</a></b><br>
@@ -104,8 +113,6 @@
 <sub>零预烘焙、实时 3 次弹射（3-bounce GPU patch path tracing）全局光照引擎 Radiant-GI，由 Gemini 4 Neon 驱动实现，附在线实时 Demo 与完整开源仓库。</sub><br>
 <sub><a href="https://wrong-nebula.github.io/radiant"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/WrongNebula/status/2125937329248551253">▶ 原帖视频</a> · <a href="https://github.com/wrong-nebula/radiant">📦 源码</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/sonuv_dev/status/2125135912082571730"><img src="https://pbs.twimg.com/amplify_video_thumb/2125135078946922496/img/YkRU53jFkhb02bIK.jpg" width="100%" alt="Interactive Mediterranean Pool with Real-Time Caustics"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/sonuv_dev/status/2125135912082571730">Interactive Mediterranean Pool with Real-Time Caustics</a></b><br>
@@ -120,6 +127,8 @@
 <sub>单文件、无依赖的 2D Canvas 互动 ASCII 肖像：六种实时视觉模式、弹簧物理光标、色散冲击波、片假名解码雨和孔版纸质感，并带程序化音效。作者在自己的回复里贴出了完整提示词。</sub><br>
 <sub><a href="https://x.com/sonuv_dev/status/2126656628292505653">▶ 原帖视频</a> · <a href="../prompts/community-prompts.md#neon-ember-ascii-interactive-portrait">📝 原版 Prompt (免费)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Vexo200/status/2126747785533780311"><img src="../assets/banner.svg" width="100%" alt="20 procedural Three.js game spells"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/Vexo200/status/2126747785533780311">20 procedural Three.js game spells</a></b><br>
@@ -127,8 +136,6 @@
 <sub>Gemini 4 Neon 纯代码生成的 20 个 Three.js 法术：黑洞、火墙、锁链笼、冰刺、巨手等，程序化网格加 GLSL，粒子只作点缀。角色来自 Tripo。作者在帖中给出技能提示词，并在回复里指向 threejs-game-skills 仓库。</sub><br>
 <sub><a href="https://x.com/Vexo200/status/2126747785533780311">▶ 原帖视频</a> · <a href="https://github.com/majidmanzarpour/threejs-game-skills">🛠️ 共用技能库</a> · <a href="../prompts/community-prompts.md#neon-20-procedural-threejs-game-spells">📝 原版 Prompt (免费)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/hakimieiqbal/status/2128461103122325979"><img src="../assets/banner.svg" width="100%" alt="600 Procedural Combat VFX"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/hakimieiqbal/status/2128461103122325979">600 Procedural Combat VFX</a></b><br>
@@ -136,13 +143,29 @@
 <sub>使用 Gemini 4 Neon 以纯代码批量构建的 600 余种实时游戏战斗视觉特效库，涵盖刀光斩击、雷火冰元素魔法、首领范围预警与地面裂隙粒子，配套可逐条慢放重播的交互审片工作台（零预渲染视频）。</sub><br>
 <sub><a href="https://x.com/hakimieiqbal/status/2128461103122325979">▶ 原帖视频</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/meby_central/status/2123034440763146262"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2123034440763146262.webp" width="100%" alt="Depth of Field under Motion"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/meby_central/status/2123034440763146262">Depth of Field under Motion</a></b><br>
+<sub><a href="https://x.com/meby_central">@meby_central</a> · <code>WebGPU</code> <code>Three.js</code> <code>TSL</code></sub><br>
+<sub>作者在 Three.js 和 WebGPU 路径追踪器中让降噪参数跟随弥散圈变化，展示移动时景深边缘的稳定性。</sub><br>
+<sub><a href="https://x.com/meby_central/status/2123034440763146262">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/ottershrine/status/2131845293037523261"><img src="https://pbs.twimg.com/amplify_video_thumb/2131843004608716800/img/BdouKdFrNhxjiSnc.jpg" width="100%" alt="Meshless Relit 2D Room From Four Aligned PBR Maps"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/ottershrine/status/2131845293037523261">Meshless Relit 2D Room From Four Aligned PBR Maps</a></b><br>
+<sub><a href="https://x.com/ottershrine">@ottershrine</a> · <code>GLSL</code> <code>PBR Relighting</code> <code>2.5D Shader</code></sub><br>
+<sub>零三维网格的预渲染背景实时打光方案：利用 Nano Banana 3 生成严格对齐的颜色、深度、法线与粗糙度四张贴图，由 Gemini 4 Neon 编写自定义着色器管线，实现全分辨率手电筒动态光影与深度扫描特效。</sub><br>
+<sub><a href="https://x.com/ottershrine/status/2131845293037523261">▶ 原帖视频</a></sub>
+</td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
 
 <a id="model-neon"></a>
-## Gemini 4 Neon 扩展视觉归档 (18)
+## Gemini 4 Neon 扩展视觉归档 (26)
 
 <table>
 <tr>
@@ -283,12 +306,75 @@
 <sub><a href="https://x.com/majidmanzarpour/status/2129300901936746853">▶ 原帖视频</a></sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://spite.github.io/codevember-2026/30/"><img src="https://raw.githubusercontent.com/spite/codevember-2026/main/screenshots/30.jpg" width="100%" alt="Codevember 30: Dissolve"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://spite.github.io/codevember-2026/30/">Codevember 30: Dissolve</a></b><br>
+<sub><a href="https://github.com/spite">@spite</a> · <code>Three.js</code> <code>Particles</code> <code>Volume Rendering</code></sub><br>
+<sub>悬空雕塑从内部烧蚀，细灰随气流落到地面，逐渐堆出有自然坡度的灰堆。 Neon 负责初版，Opus 5.5 完成后续制作。</sub><br>
+<sub><a href="https://spite.github.io/codevember-2026/30/"><b>🕹️ 立即试玩</b></a> · <a href="https://github.com/spite/codevember-2026/blob/main/30/README.md">📦 项目仓库</a> · <a href="https://github.com/spite/codevember-2026/tree/main/30">📦 源码</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://spite.github.io/codevember-2026/28/"><img src="https://raw.githubusercontent.com/spite/codevember-2026/main/screenshots/28.jpg" width="100%" alt="Codevember 28: Hive"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://spite.github.io/codevember-2026/28/">Codevember 28: Hive</a></b><br>
+<sub><a href="https://github.com/spite">@spite</a> · <code>Three.js</code> <code>Reaction Diffusion</code> <code>Voronoi</code></sub><br>
+<sub>透明容器中逐渐长出蜂巢。三维反应扩散先划出两组交错的通道，再沿交界面形成蜂房。 Neon 负责初版，Opus 5.5 完成后续制作。</sub><br>
+<sub><a href="https://spite.github.io/codevember-2026/28/"><b>🕹️ 立即试玩</b></a> · <a href="https://github.com/spite/codevember-2026/blob/main/28/README.md">📦 项目仓库</a> · <a href="https://github.com/spite/codevember-2026/tree/main/28">📦 源码</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://spite.github.io/codevember-2026/27/"><img src="https://raw.githubusercontent.com/spite/codevember-2026/main/screenshots/27.jpg" width="100%" alt="Codevember 27: Burrow"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://spite.github.io/codevember-2026/27/">Codevember 27: Burrow</a></b><br>
+<sub><a href="https://github.com/spite">@spite</a> · <code>Three.js</code> <code>Ray Marching</code> <code>Materials</code></sub><br>
+<sub>聚光灯下，金属流入枝杈状空腔并逐渐冷却。磨砂树脂让内部通道若隐若现。 Neon 负责初版，Opus 5.5 完成后续制作。</sub><br>
+<sub><a href="https://spite.github.io/codevember-2026/27/"><b>🕹️ 立即试玩</b></a> · <a href="https://github.com/spite/codevember-2026/blob/main/27/README.md">📦 项目仓库</a> · <a href="https://github.com/spite/codevember-2026/tree/main/27">📦 源码</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://spite.github.io/codevember-2026/23/"><img src="https://raw.githubusercontent.com/spite/codevember-2026/main/screenshots/23.jpg" width="100%" alt="Codevember 23: Magma"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://spite.github.io/codevember-2026/23/">Codevember 23: Magma</a></b><br>
+<sub><a href="https://github.com/spite">@spite</a> · <code>Three.js</code> <code>Fluid Simulation</code> <code>Volumetrics</code></sub><br>
+<sub>暗色火山口中，一块凝固的岩壳缓慢转动，岩浆透过裂隙发亮，热浪与烟尘从表面升起。 Neon 负责初版，Opus 5.5 完成后续制作。</sub><br>
+<sub><a href="https://spite.github.io/codevember-2026/23/"><b>🕹️ 立即试玩</b></a> · <a href="https://github.com/spite/codevember-2026/blob/main/23/README.md">📦 项目仓库</a> · <a href="https://github.com/spite/codevember-2026/tree/main/23">📦 源码</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/PokeBenchTV/status/2123666452863472042"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2123666452863472042.webp" width="100%" alt="Black Hole with a Mathematical Score"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/PokeBenchTV/status/2123666452863472042">Black Hole with a Mathematical Score</a></b><br>
+<sub><a href="https://x.com/PokeBenchTV">@PokeBenchTV</a> · <code>Rendering</code> <code>Generative Audio</code> <code>Relativity</code></sub><br>
+<sub>Neon 编写图形引擎模拟光线在黑洞附近的弯曲，再用数学函数为同一段画面合成音乐。</sub><br>
+<sub><a href="https://x.com/PokeBenchTV/status/2123666452863472042">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/goodhunt/status/2123201573673386135"><img src="https://seo-single-frontend-1300249583.cos.ap-hongkong.myqcloud.com/artifacts/e626c17403c55a48967fa6c83b6bcc49504e6ae76cccbef5c65d6daa398ba177/kit/neon-g061.webp" width="100%" alt="Pendulum Wave in Color"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/goodhunt/status/2123201573673386135">Pendulum Wave in Color</a></b><br>
+<sub><a href="https://x.com/goodhunt">@goodhunt</a> · <code>Pendulum</code> <code>Generative Art</code></sub><br>
+<sub>一列彩色光点摆动时交替聚拢与散开，从侧面看形成不断移动的波。</sub><br>
+<sub><a href="https://x.com/goodhunt/status/2123201573673386135">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/studio_yebisu/status/2125660645639286894"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2125660645639286894.webp" width="100%" alt="Real-Time WebGL Fluid &amp; Particle Simulation"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/studio_yebisu/status/2125660645639286894">Real-Time WebGL Fluid &amp; Particle Simulation</a></b><br>
+<sub><a href="https://x.com/studio_yebisu">@studio_yebisu</a> · <code>WebGL</code> <code>Fluid Sim</code> <code>GLSL</code></sub><br>
+<sub>在浏览器中实时解算速度场与涡度平流的 WebGL 流体及发光粒子交互模拟。</sub><br>
+<sub><a href="https://x.com/studio_yebisu/status/2125660645639286894">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AI_Andrew/status/2126365578214420723"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2126365578214420723.webp" width="100%" alt="Copper-Plated Metallic Reflection Shader Study"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/AI_Andrew/status/2126365578214420723">Copper-Plated Metallic Reflection Shader Study</a></b><br>
+<sub><a href="https://x.com/AI_Andrew">@AI_Andrew</a> · <code>GLSL</code> <code>PBR</code> <code>Three.js</code></sub><br>
+<sub>带有拉丝紫铜镀层质感与高光各向异性反射的实时三维抽象几何着色器场景。</sub><br>
+<sub><a href="https://x.com/AI_Andrew/status/2126365578214420723">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <div align="right"><a href="#top">↑ 返回顶部</a></div>
 
 <a id="model-carbon"></a>
-## Gemini 4 Carbon 扩展视觉归档 (10)
+## Gemini 4 Carbon 扩展视觉归档 (11)
 
 <table>
 <tr>
@@ -368,7 +454,13 @@
 <sub>Carbon 配 Three.js 做苔藓特写：一片叶子都不建模，只把岩石表面逐层外推，叠出 32 层断面壳，毛边因此蓬松。</sub><br>
 <sub><a href="https://x.com/KanaWorks_AI/status/2126986788841701500">▶ 原帖视频</a></sub>
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a href="https://spite.github.io/codevember-2026/15/"><img src="https://raw.githubusercontent.com/spite/codevember-2026/main/screenshots/15.jpg" width="100%" alt="Codevember 15: Mirage"></a><br>
+<img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://spite.github.io/codevember-2026/15/">Codevember 15: Mirage</a></b><br>
+<sub><a href="https://github.com/spite">@spite</a> · <code>Three.js</code> <code>Holography</code> <code>Audio Sync</code></sub><br>
+<sub>一张卡片在复古光带中随音乐翻转。改变观看角度，卡内的全息图景和箔面反光也随之变化。 Carbon 负责初版，Opus 5.5 完成后续制作。</sub><br>
+<sub><a href="https://spite.github.io/codevember-2026/15/"><b>🕹️ 立即试玩</b></a> · <a href="https://github.com/spite/codevember-2026/blob/main/15/README.md">📦 项目仓库</a> · <a href="https://github.com/spite/codevember-2026/tree/main/15">📦 源码</a></sub>
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -376,7 +468,7 @@
 <div align="right"><a href="#top">↑ 返回顶部</a></div>
 
 <a id="model-hydrogen"></a>
-## Gemini 4 Hydrogen 扩展视觉归档 (6)
+## Gemini 4 Hydrogen 扩展视觉归档 (11)
 
 <table>
 <tr>
@@ -425,12 +517,52 @@
 <sub><a href="https://x.com/AI_Andrew/status/2121298325412745396">▶ 原帖视频</a></sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://spite.github.io/codevember-2026/19/"><img src="https://raw.githubusercontent.com/spite/codevember-2026/main/screenshots/19.jpg" width="100%" alt="Codevember 19: Erosion"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://spite.github.io/codevember-2026/19/">Codevember 19: Erosion</a></b><br>
+<sub><a href="https://github.com/spite">@spite</a> · <code>Three.js</code> <code>Glass</code> <code>Rendering</code></sub><br>
+<sub>海浪磨圆的玻璃碎片、瓶口和弹珠悬在空中，曲面折射与相互接触的边缘构成细节。 Hydrogen 负责初版，Opus 5.5 完成后续制作。</sub><br>
+<sub><a href="https://spite.github.io/codevember-2026/19/"><b>🕹️ 立即试玩</b></a> · <a href="https://github.com/spite/codevember-2026/blob/main/19/README.md">📦 项目仓库</a> · <a href="https://github.com/spite/codevember-2026/tree/main/19">📦 源码</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/parazar/status/2122355544811794832"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2122355544811794832.webp" width="100%" alt="Cartoon Shading in Spline"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/parazar/status/2122355544811794832">Cartoon Shading in Spline</a></b><br>
+<sub><a href="https://x.com/parazar">@parazar</a> · <code>Spline</code> <code>Toon Shading</code></sub><br>
+<sub>在 Spline 编辑器里，用明暗分区和轮廓线把三维环境处理成老式卡通的平面观感。</sub><br>
+<sub><a href="https://x.com/parazar/status/2122355544811794832">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/loading_X__/status/2121057739204169981"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2121057739204169981.webp" width="100%" alt="Lava Lamp Motion Test"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/loading_X__/status/2121057739204169981">Lava Lamp Motion Test</a></b><br>
+<sub><a href="https://x.com/loading_X__">@loading_X__</a> · <code>Generative Motion</code> <code>Lighting</code></sub><br>
+<sub>在暗色背景上只保留一盏熔岩灯，观察暖色液团上浮、拉伸和变形的速度。</sub><br>
+<sub><a href="https://x.com/loading_X__/status/2121057739204169981">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/HarshithLucky3/status/2120935535422374055"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2120935535422374055.webp" width="100%" alt="A Tree under 28,000 Stars"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/HarshithLucky3/status/2120935535422374055">A Tree under 28,000 Stars</a></b><br>
+<sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · <code>GLSL</code> <code>Procedural Geometry</code> <code>Reflections</code></sub><br>
+<sub>自定义 GLSL 天空和湖面倒影衬托一棵程序化生成的树。作者还加入了步行与游泳模式。</sub><br>
+<sub><a href="https://x.com/HarshithLucky3/status/2120935535422374055">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/xiax0603/status/2124761669192798306"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2124761669192798306.webp" width="100%" alt="Rainy Night Convenience Store Corner in Raw WebGL2"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/xiax0603/status/2124761669192798306">Rainy Night Convenience Store Corner in Raw WebGL2</a></b><br>
+<sub><a href="https://x.com/xiax0603">@xiax0603</a> · <code>WebGL2</code> <code>GLSL</code> <code>Wet Reflections</code></sub><br>
+<sub>不依赖高级引擎、使用原生 WebGL2 编写的雨夜街角便利店场景，呈现潮湿柏油路霓虹倒影与雨丝气氛。</sub><br>
+<sub><a href="https://x.com/xiax0603/status/2124761669192798306">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <div align="right"><a href="#top">↑ 返回顶部</a></div>
 
 <a id="model-argon"></a>
-## Gemini 4 Argon 扩展视觉归档 (7)
+## Gemini 4 Argon 扩展视觉归档 (10)
 
 <table>
 <tr>
@@ -486,6 +618,29 @@
 <sub><a href="https://x.com/Kisalay_">@Kisalay_</a> · <code>GLSL</code> <code>Shader</code></sub><br>
 <sub>零外部模型的跳动心脏：次表面散射腔室、冠状血管、X 光血流粒子，再配上实时心电图和合成心音。</sub><br>
 <sub><a href="https://x.com/Kisalay_/status/2121143526528295109">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Saboo_Shubham_/status/2112067079365160969"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2112067079365160969.webp" width="100%" alt="Sunlight on the Water in 56 KB"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/Saboo_Shubham_/status/2112067079365160969">Sunlight on the Water in 56 KB</a></b><br>
+<sub><a href="https://x.com/Saboo_Shubham_">@Saboo_Shubham_</a> · <code>Single HTML</code> <code>Water</code> <code>Generative Art</code></sub><br>
+<sub>天空和水面之间只有一道低悬的太阳，水波不断打散倒影。原作者把整段效果放进约 56 KB 的 HTML 文件。</sub><br>
+<sub><a href="https://x.com/Saboo_Shubham_/status/2112067079365160969">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/SahilPanhotra/status/2111081875934748728"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2111081875934748728.webp" width="100%" alt="An Orange You Can Stretch and Slice"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/SahilPanhotra/status/2111081875934748728">An Orange You Can Stretch and Slice</a></b><br>
+<sub><a href="https://x.com/SahilPanhotra">@SahilPanhotra</a> · <code>Single HTML</code> <code>Interaction</code> <code>Materials</code></sub><br>
+<sub>在单个 HTML 页面里抓住、拉伸和切开橙子，观察外皮起伏与剖面果肉的质感。</sub><br>
+<sub><a href="https://x.com/SahilPanhotra/status/2111081875934748728">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/LinusEkenstam/status/2110046793438220573"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110046793438220573.webp" width="100%" alt="Custom WebGL2 3D Rigid-Body Physics Engine in Rust"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/LinusEkenstam/status/2110046793438220573">Custom WebGL2 3D Rigid-Body Physics Engine in Rust</a></b><br>
+<sub><a href="https://x.com/LinusEkenstam">@LinusEkenstam</a> · <code>Rust/WASM</code> <code>WebGL2</code> <code>Physics Engine</code></sub><br>
+<sub>使用 Gemini 4 Argon 从零编写的 Rust + WebGL2 三维刚体碰撞与堆叠物理引擎浏览器实机演示。</sub><br>
+<sub><a href="https://x.com/LinusEkenstam/status/2110046793438220573">▶ 原帖视频</a></sub>
 </td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>

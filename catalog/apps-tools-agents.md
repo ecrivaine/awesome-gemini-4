@@ -1,13 +1,13 @@
 <a id="top"></a>
 # 🧰 交互应用、教学实验与智能体工作流 (Interactive Apps, Simulators & Agent Workflows)
 
-> Web 音乐合成器、电子电路与计算机模拟器、交互式 3D 科普课件、浏览器桌面系统，以及 Antigravity Swarm 多智能体协同案例。 共收录 **118** 个视觉卡片（精选代表作 12 个，扩展归档 106 个）。
+> Web 音乐合成器、电子电路与计算机模拟器、交互式 3D 科普课件、浏览器桌面系统，以及 Antigravity Swarm 多智能体协同案例。 共收录 **143** 个视觉卡片（精选代表作 13 个，扩展归档 130 个）。
 
 [← English Home (README.md)](../README.md) · [🇨🇳 中文主页 (README.zh-CN.md)](../README.zh-CN.md) · [🌐 打开交互式检索画廊](https://ecrivaine.github.io/awesome-gemini-4/index.html) · [🕹️ 在线可玩画廊](playable-demos.md) · [🤖 按模型索引](by-model.md)
 
 ## 快速跳转
 
-[⭐ 精选代表作 (12)](#featured) · [Gemini 4 Neon (44)](#model-neon) · [Gemini 4 Carbon (13)](#model-carbon) · [Gemini 4 Hydrogen (37)](#model-hydrogen) · [Gemini 4 Argon (12)](#model-argon)
+[⭐ 精选代表作 (13)](#featured) · [Gemini 4 Neon (53)](#model-neon) · [Gemini 4 Carbon (13)](#model-carbon) · [Gemini 4 Hydrogen (39)](#model-hydrogen) · [Gemini 4 Argon (25)](#model-argon)
 
 <a id="featured"></a>
 ## ⭐ 精选代表作 (Featured Highlights)
@@ -105,10 +105,21 @@
 <sub><a href="https://x.com/ivanleomk/status/2127318769064378869">▶ 原帖视频</a></sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/mwjoffe/status/2123498654770331694"><img src="https://seo-single-frontend-1300249583.cos.ap-hongkong.myqcloud.com/artifacts/6c2ae26f052aebe4186329cb6a392e7d4fcb2eb6c81a91e481b8970cc405ff62/kit/neon-g035.webp" width="100%" alt="Live Seam Carving"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/mwjoffe/status/2123498654770331694">Live Seam Carving</a></b><br>
+<sub><a href="https://x.com/mwjoffe">@mwjoffe</a> · <code>Image Processing</code> <code>Seam Carving</code></sub><br>
+<sub>缩窄照片时，工具会标出视觉影响较小的像素路径并逐条移除，让人看见内容感知缩放的每一步。</sub><br>
+<sub><a href="https://x.com/mwjoffe/status/2123498654770331694">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="model-neon"></a>
-## Gemini 4 Neon 扩展视觉归档 (44)
+## Gemini 4 Neon 扩展视觉归档 (53)
 
 <table>
 <tr>
@@ -448,6 +459,75 @@
 <sub>由 Gemini 4 Neon 打造的三维节点力导向图终端可视化系统，将大型开源代码仓库群的模块依赖、提交活跃度与跨库拓扑映射为可旋转缩放的赛博星图。</sub><br>
 <sub><a href="https://x.com/0xWifter/status/2130345472166416824">▶ 原帖视频</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/drivascos/status/2126728049085518173"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2126728049085518173.webp" width="100%" alt="Stride Playback Dashboard"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/drivascos/status/2126728049085518173">Stride Playback Dashboard</a></b><br>
+<sub><a href="https://x.com/drivascos">@drivascos</a> · <code>Video Analysis</code> <code>3D</code> <code>Dashboard</code></sub><br>
+<sub>作者把几段跑步录像送入 Neon，用三维人体图和侧栏读数回看自己的步态。</sub><br>
+<sub><a href="https://x.com/drivascos/status/2126728049085518173">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/SersiYT/status/2126688803741954474"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2126688803741954474.webp" width="100%" alt="Inside an Animal Cell"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/SersiYT/status/2126688803741954474">Inside an Animal Cell</a></b><br>
+<sub><a href="https://x.com/SersiYT">@SersiYT</a> · <code>3D</code> <code>Science Visualization</code></sub><br>
+<sub>镜头穿过细胞膜靠近细胞核，标注逐一指出画面里的细胞器，形成一段立体科普演示。</sub><br>
+<sub><a href="https://x.com/SersiYT/status/2126688803741954474">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://gemini-press.wasmer.app/"><img src="https://seo-single-frontend-1300249583.cos.ap-hongkong.myqcloud.com/artifacts/d897e92d3665b69e69e0a8560d0ea1bba746d109e40dc770068750bf47bb1e77/kit/gm-neon-n024.webp" width="100%" alt="Gemini Press Interactive Bookshelf"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://gemini-press.wasmer.app/">Gemini Press Interactive Bookshelf</a></b><br>
+<sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · <code>Antigravity</code> <code>Web UI</code> <code>3D</code></sub><br>
+<sub>Neon 通过浏览器智能体观察 Stripe Press，再把书脊、封面和出版信息做成可浏览的数字书架。</sub><br>
+<sub><a href="https://gemini-press.wasmer.app/"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/thebuggeddev/status/2125607712864264256">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/paisalrvldo/status/2125525370414014609"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2125525370414014609.webp" width="100%" alt="Clip Studio with Live Waveforms"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/paisalrvldo/status/2125525370414014609">Clip Studio with Live Waveforms</a></b><br>
+<sub><a href="https://x.com/paisalrvldo">@paisalrvldo</a> · <code>Dashboard</code> <code>Video Editing</code></sub><br>
+<sub>一个把视频片段、音频波形、实时图表和自动剪辑放进同一工作区的仪表盘原型。</sub><br>
+<sub><a href="https://x.com/paisalrvldo/status/2125525370414014609">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/ai_for_success/status/2124872708366401609"><img src="https://seo-single-frontend-1300249583.cos.ap-hongkong.myqcloud.com/artifacts/046e113e6989edbb406c9abf987cf2d057ca2dde27338337e7b56cde6c13c2a5/kit/neon-g059.webp" width="100%" alt="Character Art to a Moving Rig"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/ai_for_success/status/2124872708366401609">Character Art to a Moving Rig</a></b><br>
+<sub><a href="https://x.com/ai_for_success">@ai_for_success</a> · <code>Rigging</code> <code>MCP</code> <code>Antigravity</code></sub><br>
+<sub>从角色原画出发，演示如何在 Antigravity 中串联三维生成、骨骼绑定、动画和表情制作。</sub><br>
+<sub><a href="https://x.com/ai_for_success/status/2124872708366401609">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/crtvTeknologist/status/2123934369744326775"><img src="https://seo-single-frontend-1300249583.cos.ap-hongkong.myqcloud.com/artifacts/046e113e6989edbb406c9abf987cf2d057ca2dde27338337e7b56cde6c13c2a5/kit/neon-g055.webp" width="100%" alt="A Cube Painted by Agents"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/crtvTeknologist/status/2123934369744326775">A Cube Painted by Agents</a></b><br>
+<sub><a href="https://x.com/crtvTeknologist">@crtvTeknologist</a> · <code>Agent Swarm</code> <code>3D Canvas</code> <code>Texturing</code></sub><br>
+<sub>作者搭好三维画布，给多个 Neon 智能体分派不同绘制任务，把普通立方体装饰成奇幻道具。</sub><br>
+<sub><a href="https://x.com/crtvTeknologist/status/2123934369744326775">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/crtvTeknologist/status/2123420978709488058"><img src="https://seo-single-frontend-1300249583.cos.ap-hongkong.myqcloud.com/artifacts/d897e92d3665b69e69e0a8560d0ea1bba746d109e40dc770068750bf47bb1e77/kit/gm-neon-n029.webp" width="100%" alt="Pinball Control Kit"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/crtvTeknologist/status/2123420978709488058">Pinball Control Kit</a></b><br>
+<sub><a href="https://x.com/crtvTeknologist">@crtvTeknologist</a> · <code>UI</code> <code>Interaction</code> <code>Sound Design</code></sub><br>
+<sub>把弹球机上的弹簧、按钮和指示灯做成一套界面控件，操作时配合机械音效。</sub><br>
+<sub><a href="https://x.com/crtvTeknologist/status/2123420978709488058">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/jharohit/status/2132305694816956621"><img src="https://pbs.twimg.com/amplify_video_thumb/2132305415732117504/img/WfhIYjRTJ51P-76l.jpg" width="100%" alt="Chronicle — 3D Isometric History Podcast Timeline (3200 BCE–Present)"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/jharohit/status/2132305694816956621">Chronicle — 3D Isometric History Podcast Timeline (3200 BCE–Present)</a></b><br>
+<sub><a href="https://x.com/jharohit">@jharohit</a> · <code>Three.js</code> <code>Isometric 3D</code> <code>Data Viz</code></sub><br>
+<sub>使用 Gemini 4 Neon 与 Hermes 构建的 3D 等距视角世界历史播客时间线《Chronicle》，将公元前 3200 年至今 1,300 余期历史播客按时代脉络可视化映射，支持按世纪滑动检索与连续串播。</sub><br>
+<sub><a href="https://x.com/jharohit/status/2132305694816956621">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/jeffgrimes9/status/2131875217228304780"><img src="https://pbs.twimg.com/amplify_video_thumb/2131875021908066304/img/PLqvZzBp_S9ey4Uu.jpg" width="100%" alt="NBA Broadcast Player &amp; Court-Camera Tracker (Neon + Opus 5.5)"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/jeffgrimes9/status/2131875217228304780">NBA Broadcast Player &amp; Court-Camera Tracker (Neon + Opus 5.5)</a></b><br>
+<sub><a href="https://x.com/jeffgrimes9">@jeffgrimes9</a> · <code>Computer Vision</code> <code>Camera Calibration</code> <code>Multi-Agent</code></sub><br>
+<sub>多智能体协同构建的 NBA 转播画面实时球员追踪标注应用：由 Gemini 4 Neon 基于球场边线建立云台摄像机几何解算模型，配合 Claude Opus 5.5 识别球衣号码并逐帧运行 YOLOX 与 RTMPose 姿态估计。</sub><br>
+<sub><a href="https://x.com/jeffgrimes9/status/2131875217228304780">▶ 原帖视频</a></sub>
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -566,7 +646,7 @@
 <div align="right"><a href="#top">↑ 返回顶部</a></div>
 
 <a id="model-hydrogen"></a>
-## Gemini 4 Hydrogen 扩展视觉归档 (37)
+## Gemini 4 Hydrogen 扩展视觉归档 (39)
 
 <table>
 <tr>
@@ -853,15 +933,27 @@
 <sub>使用 Gemini 4 Hydrogen 生成的 Antigravity 多智能体集群（Swarm）实时任务分发拓扑图与并发节点状态监控可视化页面。</sub><br>
 <sub><a href="https://x.com/LuminaBench/status/2121622062317895753">▶ 原帖视频</a></sub>
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a href="https://x.com/SLKVinyl/status/2128336657053278578"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2128336657053278578.webp" width="100%" alt="Pixel Wallpaper Wake-Up"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/SLKVinyl/status/2128336657053278578">Pixel Wallpaper Wake-Up</a></b><br>
+<sub><a href="https://x.com/SLKVinyl">@SLKVinyl</a> · <code>Android</code> <code>Live Wallpaper</code></sub><br>
+<sub>作者用 Hydrogen 编写 Android 模块，恢复旧款 Pixel 动态壁纸在息屏显示和点亮屏幕之间的过渡动画。</sub><br>
+<sub><a href="https://x.com/SLKVinyl/status/2128336657053278578">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/boldbug_dev/status/2126661784077815883"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2126661784077815883.webp" width="100%" alt="Search YouTube in Plain Language"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/boldbug_dev/status/2126661784077815883">Search YouTube in Plain Language</a></b><br>
+<sub><a href="https://x.com/boldbug_dev">@boldbug_dev</a> · <code>Search</code> <code>YouTube</code></sub><br>
+<sub>作者用 Hydrogen 做了一个视频检索原型，输入日常用语描述想看的内容即可查找 YouTube 视频。</sub><br>
+<sub><a href="https://x.com/boldbug_dev/status/2126661784077815883">▶ 原帖视频</a></sub>
+</td>
 </tr>
 </table>
 
 <div align="right"><a href="#top">↑ 返回顶部</a></div>
 
 <a id="model-argon"></a>
-## Gemini 4 Argon 扩展视觉归档 (12)
+## Gemini 4 Argon 扩展视觉归档 (25)
 
 <table>
 <tr>
@@ -953,8 +1045,111 @@
 <img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://stageflow.taruma.my.id/?score=afraid">StageFlow Afraid Diorama</a></b><br>
 <sub><a href="https://x.com/tarumainfo">@tarumainfo</a> · <code>Web App</code> <code>Interactive</code></sub><br>
 <sub>Argon 把短片《Afraid》的机位和走位写成 YAML，等距三维舞台、第一人称镜头遥测和俯视雷达跟着 16 个镜头实时演出来。</sub><br>
-<sub><a href="https://stageflow.taruma.my.id/?score=afraid"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/tarumainfo/status/2121623885380796538">▶ 原帖视频</a></sub>
+<sub><a href="https://stageflow.taruma.my.id/?score=afraid"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/tarumainfo/status/2121623885380796538">▶ 原帖视频</a> · <a href="https://github.com/taruma/StageFlow">📦 源码</a></sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/rauchg/status/2121804295381377342"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2121804295381377342.webp" width="100%" alt="A Web Components Control Deck"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/rauchg/status/2121804295381377342">A Web Components Control Deck</a></b><br>
+<sub><a href="https://x.com/rauchg">@rauchg</a> · <code>Web Components</code> <code>UI SDK</code></sub><br>
+<sub>用原生 Web Components 拼出一组播放器控件，演示智能体如何复用 UI SDK 的现成交互行为。</sub><br>
+<sub><a href="https://x.com/rauchg/status/2121804295381377342">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/RoundtableSpace/status/2112706683499675695"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2112706683499675695.webp" width="100%" alt="The Elements in Concert"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/RoundtableSpace/status/2112706683499675695">The Elements in Concert</a></b><br>
+<sub><a href="https://x.com/RoundtableSpace">@RoundtableSpace</a> · <code>3D</code> <code>Data Visualization</code> <code>Audio Sync</code></sub><br>
+<sub>三维元素周期表随着《The Elements》的演唱切换焦点，同时展示电子轨道、元素数据和光谱。</sub><br>
+<sub><a href="https://x.com/RoundtableSpace/status/2112706683499675695">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/kat_kampf/status/2112627521401327712"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2112627521401327712.webp" width="100%" alt="From a Brick Bin to Building Plans"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/kat_kampf/status/2112627521401327712">From a Brick Bin to Building Plans</a></b><br>
+<sub><a href="https://x.com/kat_kampf">@kat_kampf</a> · <code>Video Analysis</code> <code>3D</code> <code>Instruction Design</code></sub><br>
+<sub>先逐帧分析玩具积木视频并列出库存，再由 Argon 根据文字创意生成交互模型和分步拼装图。</sub><br>
+<sub><a href="https://x.com/kat_kampf/status/2112627521401327712">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/soumyadesign/status/2112494073261265023"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2112494073261265023.webp" width="100%" alt="A Timeline of Monsters and Machines"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/soumyadesign/status/2112494073261265023">A Timeline of Monsters and Machines</a></b><br>
+<sub><a href="https://x.com/soumyadesign">@soumyadesign</a> · <code>Timeline</code> <code>Data Visualization</code></sub><br>
+<sub>这个电影专题站把恐怖片与科幻片放回它们的年代，沿时间线浏览银幕怪物与社会焦虑的关系。</sub><br>
+<sub><a href="https://x.com/soumyadesign/status/2112494073261265023">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Drake5112/status/2112287676162592997"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2112287676162592997.webp" width="100%" alt="From a Book PDF to an Interactive Reader"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/Drake5112/status/2112287676162592997">From a Book PDF to an Interactive Reader</a></b><br>
+<sub><a href="https://x.com/Drake5112">@Drake5112</a> · <code>Gemini Canvas</code> <code>PDF</code> <code>Data Visualization</code></sub><br>
+<sub>作者把一本厚书的 PDF 导入 Gemini Canvas，演示如何将长篇内容改造成带图表和分区导航的交互页面。</sub><br>
+<sub><a href="https://x.com/Drake5112/status/2112287676162592997">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/GlitterPixely/status/2111154246229914026"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2111154246229914026.webp" width="100%" alt="Knee Joint Fluid Sandbox"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/GlitterPixely/status/2111154246229914026">Knee Joint Fluid Sandbox</a></b><br>
+<sub><a href="https://x.com/GlitterPixely">@GlitterPixely</a> · <code>Three.js</code> <code>Simulation</code> <code>Visualization</code></sub><br>
+<sub>通过交互式膝关节剖面观察关节面相对移动和流体示意。作者用 Three.js 和 Gravitas 技能制作。</sub><br>
+<sub><a href="https://x.com/GlitterPixely/status/2111154246229914026">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/skalskip92/status/2110698310705074655"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110698310705074655.webp" width="100%" alt="Hand Landmarks from a Numbered Diagram"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/skalskip92/status/2110698310705074655">Hand Landmarks from a Numbered Diagram</a></b><br>
+<sub><a href="https://x.com/skalskip92">@skalskip92</a> · <code>Keypoints</code> <code>Video Analysis</code></sub><br>
+<sub>先给模型一张标有编号的手部关节点图，再在照片和视频帧上对照它返回的位置与连线。</sub><br>
+<sub><a href="https://x.com/skalskip92/status/2110698310705074655">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Saboo_Shubham_/status/2110609385546547532"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110609385546547532.webp" width="100%" alt="Animated Whiteboard"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/Saboo_Shubham_/status/2110609385546547532">Animated Whiteboard</a></b><br>
+<sub><a href="https://x.com/Saboo_Shubham_">@Saboo_Shubham_</a> · <code>Whiteboard</code> <code>Diagram Animation</code></sub><br>
+<sub>一块手绘风格的白板允许用户安排节点和箭头，再让流程图按顺序动起来。</sub><br>
+<sub><a href="https://x.com/Saboo_Shubham_/status/2110609385546547532">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/hqmank/status/2110345007588688284"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110345007588688284.webp" width="100%" alt="Globe View Dashboard"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/hqmank/status/2110345007588688284">Globe View Dashboard</a></b><br>
+<sub><a href="https://x.com/hqmank">@hqmank</a> · <code>Three.js</code> <code>Globe</code> <code>Dashboard</code></sub><br>
+<sub>用一张参考图和一条提示词建立地球仪仪表盘，中心的三维地球两侧排列数据与操作项。</sub><br>
+<sub><a href="https://x.com/hqmank/status/2110345007588688284">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/alwayspriyesh/status/2110243527355736460"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110243527355736460.webp" width="100%" alt="Room Designer in One HTML File"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/alwayspriyesh/status/2110243527355736460">Room Designer in One HTML File</a></b><br>
+<sub><a href="https://x.com/alwayspriyesh">@alwayspriyesh</a> · <code>Single HTML</code> <code>3D Editor</code> <code>Interior</code></sub><br>
+<sub>在房间模型两侧安排家具列表和属性面板，用户可以在同一页查看和修改室内布局。</sub><br>
+<sub><a href="https://x.com/alwayspriyesh/status/2110243527355736460">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/fofrAI/status/2110132280614064300"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110132280614064300.webp" width="100%" alt="A Voice from Python"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/fofrAI/status/2110132280614064300">A Voice from Python</a></b><br>
+<sub><a href="https://x.com/fofrAI">@fofrAI</a> · <code>Python</code> <code>Audio Synthesis</code> <code>Signal Processing</code></sub><br>
+<sub>把文字拆成音素，从周期脉冲开始合成声音。作者用波形图记录了这套纯 Python 语音实验的中间步骤。</sub><br>
+<sub><a href="https://x.com/fofrAI/status/2110132280614064300">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/DaysHakuba/status/2126321918592909429"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2126321918592909429.webp" width="100%" alt="Interactive 3D Celestial Sphere Astronomy Simulator"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/DaysHakuba/status/2126321918592909429">Interactive 3D Celestial Sphere Astronomy Simulator</a></b><br>
+<sub><a href="https://x.com/DaysHakuba">@DaysHakuba</a> · <code>Three.js</code> <code>Astronomy</code> <code>STEM EdTech</code></sub><br>
+<sub>面向天文教学的 Three.js 交互式三维天球仪模拟器，直观演示赤道坐标系、黄道倾角与周日视运动轨迹。</sub><br>
+<sub><a href="https://x.com/DaysHakuba/status/2126321918592909429">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/DaysHakuba/status/2127708126736740509"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2127708126736740509.webp" width="100%" alt="Interactive 3D Human Arm Muscle Biomechanics Simulator"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/DaysHakuba/status/2127708126736740509">Interactive 3D Human Arm Muscle Biomechanics Simulator</a></b><br>
+<sub><a href="https://x.com/DaysHakuba">@DaysHakuba</a> · <code>Three.js</code> <code>Anatomy</code> <code>STEM EdTech</code></sub><br>
+<sub>在 Three.js 中可视化人体上肢肱二头肌与肱三头肌在屈肘伸展过程中的拮抗收缩形变与骨骼杠杆关系。</sub><br>
+<sub><a href="https://x.com/DaysHakuba/status/2127708126736740509">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 

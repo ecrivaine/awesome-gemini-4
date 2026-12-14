@@ -37,7 +37,8 @@
 | **Vals Index** | 多领域真实任务 | **70.9%（总榜 #2）** | — | — | Claude Fable 5.2: 71.3% (#1) |
 | **APEX-Agents (Mercor)** | 专业长程 Agent 任务 | **82.9% Pass@1**（均分 88.9%） | — | — | — |
 | **Tuesday@Work (Surge AI)** | 职场综合复杂任务 | **71.6** | — | — | Claude Fable 5.2: 71.2 |
-| **WebDev Arena** | 人类盲测网页/应用生成 | 顶级梯队 | **1768–1769 Elo（+89 Elo 跃升）** | Argon 奠定高视觉审美基线 | — |
+| **WebDev Arena** | 人类盲测网页/应用生成 | 顶级梯队（Design Arena 游戏开发 ~1395–1397 Elo） | **1768–1769 Elo（+89 Elo 跃升）** | Argon 奠定高视觉审美基线 | — |
+| **Mini-Frontier-Lab (`arXiv:2612.17333`)** | 长程机器学习科研 Agent 前沿通过率 | **3.4%（Antigravity 环境并列前沿第一梯队）** | — | — | Claude Fable 5.2: **3.4%** |
 | **CursorBench 4.1** | IDE 真实代码库修改 | **63.7%**（默认档） | — | Hydrogen: **57.3%** | — |
 | **SEC-bench Pro / ExploitGym** | 漏洞挖掘与安全修复 | — | **88.2% / 54.8%（均为 SOTA）** | — | — |
 | **Rapidata craftBench** | Minecraft 100 题三维代码建造人类盲测（200 万票） | **排名 #1** | **排名 #2** | Argon: **排名 #3** | 30 款主流大模型同场盲测 |

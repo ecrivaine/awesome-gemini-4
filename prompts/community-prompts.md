@@ -1,6 +1,6 @@
 # 📜 Gemini 4 社区精选真实 Prompt 原文库 (Community Verbatim Prompts)
 
-> 收录自社区创作者在 X / GitHub / AI Studio 公开分享的 **224 条作品公开 Prompt 引用（221 份不同正文）**（涵盖中文、英文、日文原版指令），保留原始约束细节并附中文复用解析。通用填空模板与写法技巧请参阅 [《创意编程 Prompt 实战手册》](../docs/prompt-playbook.md)。
+> 收录自社区创作者在 X / GitHub / AI Studio 公开分享的 **227 条作品公开 Prompt 引用（223 份不同正文）**（涵盖中文、英文、日文原版指令），保留原始约束细节并附中文复用解析。通用填空模板与写法技巧请参阅 [《创意编程 Prompt 实战手册》](../docs/prompt-playbook.md)。
 
 [← English Home (README.md)](../README.md) · [🇨🇳 中文主页 (README.zh-CN.md)](../README.zh-CN.md) · [🧭 模型选型指南](../docs/model-guide.md) · [🛠️ Prompt 实战手册](../docs/prompt-playbook.md)
 
@@ -8,11 +8,11 @@
 
 - [🎮 游戏与物理交互沙盒 (Games & Physics Sandboxes)](#sec-games) (20)
 - [⚙️ 机械爆炸图与精密结构 (Mechanical & Cutaway Viewers)](#sec-mechanical) (7)
-- [🌍 3D 场景与数字孪生世界 (3D Worlds & Digital Twins)](#sec-3d) (104)
+- [🌍 3D 场景与数字孪生世界 (3D Worlds & Digital Twins)](#sec-3d) (105)
 - [🧱 体素沙盒与 Blender 程序化建模 (Voxels & Blender Scripting)](#sec-voxels) (6)
 - [✨ 着色器、材质与数学可视化 (Shaders & Mathematical Art)](#sec-shaders) (13)
 - [🎬 代码短片与多肢体动画管线 (Code Films & Complex Animation)](#sec-film) (4)
-- [✒️ SVG 矢量动画与动态图形 (SVG & Motion Showreels)](#sec-svg) (41)
+- [✒️ SVG 矢量动画与动态图形 (SVG & Motion Showreels)](#sec-svg) (43)
 - [🧰 模拟器、工具应用与知识空间 (Simulators & Interactive Apps)](#sec-apps) (29)
 
 <a id="sec-games"></a>
@@ -2867,6 +2867,18 @@ animate a harbor Ferris wheel at night with fireworks and reflections.
 
 ---
 
+<a id="comp-one-shot-blender-monster-rig-astra-carbon-fable"></a>
+### One-Shot Blender Game Monster Sculpt, Rig & Export: Astra 6.3 vs Carbon vs Fable 5.2
+- **适用/验证模型**：`Gemini 4 Carbon` · **发帖人**：[@Doctorarii](https://x.com/Doctorarii/status/2132292481337200847) · [🔗 原帖与评论区串推](https://x.com/Doctorarii/status/2132292481337200847)
+- **💡 复用看点**：仅凭一张怪物设定图与单句原版提示词，对比 GPT-6.3 Astra、Gemini 4 Carbon 与 Claude Fable 5.2 在 Blender 中一次性雕刻、贴图、骨骼绑定并导出游戏可用怪物资产；Carbon 耗时约 26 分钟并交付 4 段动作动画（附公开原版提示词）。
+- **📌 来源存证**：创作者原帖公开提示词（2026-12-14 Grok 串推核查摘录）
+
+```text
+make this model in blender so i can use it as a monster rig in a game later on
+```
+
+---
+
 <a id="sec-voxels"></a>
 ## 🧱 体素沙盒与 Blender 程序化建模 (Voxels & Blender Scripting)
 
@@ -4030,6 +4042,30 @@ create a cinematic motion graphics film using HyperFrames, turning a single dot 
 
 ```text
 创建一个 HTML，内容是 SVG 绘制一个鹈鹕骑自行车的 2D 动画，你不需要任何测试，不要有任何限制，【尽你最大的能力】
+```
+
+---
+
+<a id="carbon-solo-piano-concert-film-rendered-in-three-js"></a>
+### Solo piano concert film rendered in Three.js
+- **适用/验证模型**：`Gemini 4 Carbon` · **发帖人**：[@IamEmily2050](https://x.com/IamEmily2050/status/2120716006884786498) · [🔗 原帖与评论区串推](https://x.com/IamEmily2050/status/2120716006884786498)
+- **💡 复用看点**：Three.js实时渲染独奏钢琴音乐会影片（Gemini 4 Carbon 生成）。
+- **📌 来源存证**：创作者公开提示词（原帖逐字引文，2026-12-14 归档核实）
+
+```text
+Build a deterministic, real time capable 3 minute (180.000s, 10,800 frames at 60fps) solo piano concert film titled "PERF-01 // SYMPHONY NO. 7 IN A MAJOR, OP. 92 (II. ALLEGRETTO)" (Franz Liszt solo piano concert transcription S.464/7 of Beethoven's Allegretto) using Three.js 0.187.0 (native WebGPURenderer + three/tsl), headless Blender 5.2+ (Cycles GPU 4K OIDN baking + anatomical sculpting), AI texture lookdev, and multi-velocity grand piano synthesis.
+```
+
+---
+
+<a id="carbon-a-dynamic-motion-design-showreel-in-svg"></a>
+### A dynamic motion design showreel in SVG
+- **适用/验证模型**：`Gemini 4 Carbon` · **发帖人**：[@leo114119](https://x.com/leo114119/status/2117142662100754825) · [🔗 原帖与评论区串推](https://x.com/leo114119/status/2117142662100754825)
+- **💡 复用看点**：SVG动态设计展示短片，由 Gemini 4 Carbon 纯代码生成。
+- **📌 来源存证**：创作者公开提示词（原帖 prompt 字段逐字引文，2026-12-14 归档核实）
+
+```text
+make a dynamic 15-second motion graphics video that shows what an incredible motion designer you are, like it’s your showreel for a résumé. go all out
 ```
 
 ---

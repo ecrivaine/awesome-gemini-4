@@ -1,13 +1,13 @@
 <a id="top"></a>
 # ⚖️ 跨模型同题对比与评测基准 (Model Comparisons & Benchmarks)
 
-> Neon / Carbon / Hydrogen / Argon 与 Claude Fable 5.2 / Opus 5.5、GPT-6 系列在同一 Prompt 下的实机对比与权威榜单表现。 共收录 **240** 个视觉卡片（精选代表作 21 个，扩展归档 219 个）。
+> Neon / Carbon / Hydrogen / Argon 与 Claude Fable 5.2 / Opus 5.5、GPT-6 系列在同一 Prompt 下的实机对比与权威榜单表现。 共收录 **293** 个视觉卡片（精选代表作 29 个，扩展归档 264 个）。
 
 [← English Home (README.md)](../README.md) · [🇨🇳 中文主页 (README.zh-CN.md)](../README.zh-CN.md) · [🌐 打开交互式检索画廊](https://ecrivaine.github.io/awesome-gemini-4/index.html) · [🕹️ 在线可玩画廊](playable-demos.md) · [🤖 按模型索引](by-model.md)
 
 ## 快速跳转
 
-[⭐ 精选代表作 (21)](#featured) · [Gemini 4 Neon (114)](#model-neon) · [Gemini 4 Carbon (79)](#model-carbon) · [Gemini 4 Hydrogen (18)](#model-hydrogen) · [Gemini 4 Argon (8)](#model-argon)
+[⭐ 精选代表作 (29)](#featured) · [Gemini 4 Neon (128)](#model-neon) · [Gemini 4 Carbon (91)](#model-carbon) · [Gemini 4 Hydrogen (28)](#model-hydrogen) · [Gemini 4 Argon (17)](#model-argon)
 
 <a id="featured"></a>
 ## ⭐ 精选代表作 (Featured Highlights)
@@ -15,12 +15,21 @@
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://x.com/anxuanng/status/2110819776281079978"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110819776281079978.webp" width="100%" alt="Two Lighthouses in a Storm"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/anxuanng/status/2110819776281079978">Two Lighthouses in a Storm</a></b><br>
+<sub><a href="https://x.com/anxuanng">@anxuanng</a> · <code>Blender</code> <code>Three.js</code> <code>Ocean</code></sub><br>
+<sub>Argon 和 Opus 用 Blender 建模，再在 Three.js 中渲染风暴里的灯塔、通往海岬的小径和海浪。作者已公开两版代码。</sub><br>
+<sub><a href="https://x.com/anxuanng/status/2110819776281079978">▶ 原帖视频</a> · <a href="https://github.com/Harrydtt/3d-builds/tree/main/works/2026-10-15-battle-lighthouse">📦 源码</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://x.com/srikanthvaluri/status/2126385471421026546"><img src="https://pbs.twimg.com/amplify_video_thumb/2126384487567417344/img/xoTb4E-0wV6APm9y.jpg" width="100%" alt="Baroque Clock Tower Comparison (Carbon vs Neon vs Hydrogen)"></a><br>
 <img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/srikanthvaluri/status/2126385471421026546">Baroque Clock Tower Comparison (Carbon vs Neon vs Hydrogen)</a></b><br>
 <sub><a href="https://x.com/srikanthvaluri">@srikanthvaluri</a> · <code>Three.js</code> <code>Cross-Model</code> <code>Architecture</code></sub><br>
 <sub>Gemini 4 家族内部同题大考：Carbon / Neon / Hydrogen 在同一 Prompt 下构建华丽巴洛克 3D 钟楼的几何精细度、材质光影与耗时对比。</sub><br>
 <sub><a href="https://x.com/srikanthvaluri/status/2126385471421026546">▶ 原帖视频</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://x.com/ottollm/status/2116577106238873765"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2116577106238873765.webp" width="100%" alt="9 Capybaras Hot Spring Onsen (Carbon vs Claude Opus 5.5)"></a><br>
 <img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/ottollm/status/2116577106238873765">9 Capybaras Hot Spring Onsen (Carbon vs Claude Opus 5.5)</a></b><br>
@@ -28,8 +37,6 @@
 <sub>社区经典定量剧本盲测（「温泉里 9 只水豚 + 6 件可用道具 + 气泡升空收尾，一击无修改」）：Carbon 自然分布 9 只水豚各司其职并完整搭建日式温泉池，对比 Opus 5.5。</sub><br>
 <sub><a href="https://x.com/ottollm/status/2116577106238873765">▶ 原帖视频</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://dromexa.app/versus/cafe-racer/"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2115802517942497491.webp" width="100%" alt="Café Racer X-Ray, Cutaway &amp; Explode (Carbon vs Opus 5.5)"></a><br>
 <img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://dromexa.app/versus/cafe-racer/">Café Racer X-Ray, Cutaway &amp; Explode (Carbon vs Opus 5.5)</a></b><br>
@@ -37,6 +44,8 @@
 <sub>同一提示词要求「可 X 光透视、剖切、逐件爆炸平铺的复古改装摩托车」：直观对比 Gemini 4 Carbon 与 Claude Opus 5.5 的车架发动机造型还原度。</sub><br>
 <sub><a href="https://dromexa.app/versus/cafe-racer/"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/dromexa/status/2115802517942497491">▶ 原帖视频</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://x.com/olezhavich/status/2116606788241969445"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2116606788241969445.webp" width="100%" alt="9-Cylinder Radial Aircraft Engine Cutaway (4-Model Battle)"></a><br>
 <img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/olezhavich/status/2116606788241969445">9-Cylinder Radial Aircraft Engine Cutaway (4-Model Battle)</a></b><br>
@@ -44,8 +53,6 @@
 <sub>四模型同测「九缸星型航空发动机动态剖视图」：对比 Gemini 4 Carbon（画面最锐利精致）、Argon（光影氛围最佳）、Claude Opus 5.5（进排气管道工程感）与 GPT-6.1 Sol 的点火连杆运动。</sub><br>
 <sub><a href="https://x.com/olezhavich/status/2116606788241969445">▶ 原帖视频</a> · <a href="../prompts/community-prompts.md#comp-9-cylinder-radial-engine">📝 原版 Prompt (免费)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://x.com/SPAC89/status/2123171830739632189"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/posters/case-27-1-c7804af5b07a.jpg" width="100%" alt="3D Gear Train Across Models &amp; Reasoning Levels"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/SPAC89/status/2123171830739632189">3D Gear Train Across Models &amp; Reasoning Levels</a></b><br>
@@ -53,6 +60,8 @@
 <sub>横向对比 Gemini 4 Neon、Carbon 与 GPT-6.2 Astra / Sol 在不同推理强度档位下的 3D 多级齿轮系啮合精度。</sub><br>
 <sub><a href="https://x.com/SPAC89/status/2123171830739632189">▶ 原帖视频</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://x.com/Super_Nius/status/2123162610254442796"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/posters/case-15-1-444e97e2290b.jpg" width="100%" alt="Pelican Cycling Across Neon, Hydrogen, Astra &amp; Sol"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/Super_Nius/status/2123162610254442796">Pelican Cycling Across Neon, Hydrogen, Astra &amp; Sol</a></b><br>
@@ -60,8 +69,6 @@
 <sub>经典「鹈鹕骑自行车」测试在 Gemini 4 Neon、Hydrogen 与 GPT-6.2 Astra / Sol 四款模型上的同屏动作流畅度与车架结构对比。</sub><br>
 <sub><a href="https://x.com/Super_Nius/status/2123162610254442796">▶ 原帖视频</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://x.com/0xRhinoX/status/2115891194383200515"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2115891194383200515.webp" width="100%" alt="Rainbow Jelly Cut, Nail &amp; Torch (Carbon vs Opus 5.5)"></a><br>
 <img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/0xRhinoX/status/2115891194383200515">Rainbow Jelly Cut, Nail &amp; Torch (Carbon vs Opus 5.5)</a></b><br>
@@ -69,6 +76,8 @@
 <sub>多物理动词压力测试（「可切割、钉入、喷枪炙烤的彩虹果冻」）：Carbon 耗时 32 分钟（$4.30）实现彩色焦散投影，对比 Opus 5.5（80 分钟 / $14.00）。</sub><br>
 <sub><a href="https://x.com/0xRhinoX/status/2115891194383200515">▶ 原帖视频</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://x.com/teddyaisi/status/2123627618146959641"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-20/posters/case-100-1-201a20be9461.jpg" width="100%" alt="Kyoto Dawn Torii &amp; Bamboo Grove Walkthrough (Neon vs Astra)"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/teddyaisi/status/2123627618146959641">Kyoto Dawn Torii &amp; Bamboo Grove Walkthrough (Neon vs Astra)</a></b><br>
@@ -76,8 +85,6 @@
 <sub>20 秒黎明晨雾中的京都千本鸟居与竹林第一人称 Three.js 漫游对比：上下分屏展示 Gemini 4 Neon 与 GPT-6.2 Astra 的丁达尔体积光与地面材质。</sub><br>
 <sub><a href="https://x.com/teddyaisi/status/2123627618146959641">▶ 原帖视频</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://x.com/petergyang/status/2123620968568676457"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-20/posters/case-102-1-50188e47a613.jpg" width="100%" alt="Shibuya Crossing at Night (Neon vs Claude Opus 5.5)"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/petergyang/status/2123620968568676457">Shibuya Crossing at Night (Neon vs Claude Opus 5.5)</a></b><br>
@@ -85,6 +92,8 @@
 <sub>东京涩谷十字路口雨夜霓虹街景同题对比：展示 Gemini 4 Neon 与 Claude Opus 5.5 在建筑广告牌发光、湿滑路面反射与行人车流调度上的差异。</sub><br>
 <sub><a href="https://x.com/petergyang/status/2123620968568676457">▶ 原帖视频</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://x.com/IndependentEco/status/2123169526619758996"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/posters/case-59-1-8644c701cdea.jpg" width="100%" alt="Sword &amp; Shield 3D Combat Scene (Neon vs Claude Fable 5.2)"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/IndependentEco/status/2123169526619758996">Sword &amp; Shield 3D Combat Scene (Neon vs Claude Fable 5.2)</a></b><br>
@@ -92,8 +101,6 @@
 <sub>近战冷兵器剑盾挥砍与格挡游戏原型实测：同屏对比 Gemini 4 Neon 与 Claude Fable 5.2 的角色动作打击感与镜头震动反馈。</sub><br>
 <sub><a href="https://x.com/IndependentEco/status/2123169526619758996">▶ 原帖视频</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://x.com/DesignArena/status/2123220446074253768"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/posters/case-50-1-d867d8d5e6d7.jpg" width="100%" alt="Alpine Ski Hut One-Pass (Neon vs Argon)"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/DesignArena/status/2123220446074253768">Alpine Ski Hut One-Pass (Neon vs Argon)</a></b><br>
@@ -101,6 +108,8 @@
 <sub>DesignArena 发布的阿尔卑斯雪山木屋单次直出并排对比，直观展现 Gemini 4 Neon 相比初代 Argon 在积雪屋顶细节与木质暖光上的进化。</sub><br>
 <sub><a href="https://x.com/DesignArena/status/2123220446074253768">▶ 原帖视频</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://x.com/semichenkko/status/2116198626187706722"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2116198626187706722.webp" width="100%" alt="Voxel Castle &amp; Dragon Across 4 Follow-Up Prompts"></a><br>
 <img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/semichenkko/status/2116198626187706722">Voxel Castle &amp; Dragon Across 4 Follow-Up Prompts</a></b><br>
@@ -108,8 +117,6 @@
 <sub>极具启发性的多轮迭代实录：展示同一座城堡巨龙场景在连续 4 轮追问提示下，龙息火焰如何从最初的「9 个橙色方块」蜕变为震撼的动态粒子烈焰。</sub><br>
 <sub><a href="https://x.com/semichenkko/status/2116198626187706722">▶ 原帖视频</a> · <a href="../prompts/community-prompts.md#comp-castle-dragon-iterative-prompts">📝 原版 Prompt (免费)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://x.com/thebuggeddev/status/2124387668461236268"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2124387668461236268.webp" width="100%" alt="Carbon vs Neon Procedural Fire Lookout Tower (WebGPU)"></a><br>
 <img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/thebuggeddev/status/2124387668461236268">Carbon vs Neon Procedural Fire Lookout Tower (WebGPU)</a></b><br>
@@ -117,6 +124,8 @@
 <sub>同任务同迭代次数对比：把水彩插画转成程序化 3D 森林火警瞭望塔 WebGPU 场景——Neon 更快更省且色彩构图更忠实原图，Carbon 建筑结构更完整但耗时更长。</sub><br>
 <sub><a href="https://x.com/thebuggeddev/status/2124387668461236268">▶ 原帖视频</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://x.com/JamesMalsawm/status/2126141458763665525"><img src="https://pbs.twimg.com/amplify_video_thumb/2125979325615009792/img/ckJUz8ICznZVWCt4.jpg" width="100%" alt="Claude Opus 5.5 vs Gemini 4 Neon WebGPU Benchmark"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/JamesMalsawm/status/2126141458763665525">Claude Opus 5.5 vs Gemini 4 Neon WebGPU Benchmark</a></b><br>
@@ -124,8 +133,6 @@
 <sub>同题从零构建交互式 WebGPU 体验硬核实测：Claude Opus 5.5 耗时 54 分 05 秒（成本 $13.45），Gemini 4 Neon 仅耗时 5 分 32 秒（成本 $0.077，省 174 倍）。</sub><br>
 <sub><a href="https://x.com/JamesMalsawm/status/2126141458763665525">▶ 原帖视频</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://x.com/leo114119/status/2124746198141849605"><img src="https://pbs.twimg.com/amplify_video_thumb/2124745788014333952/img/MZOgsqRT85BAttLg.jpg" width="100%" alt="GLM 5.4 vs Gemini 4 Hydrogen Glass Mechanical Peacock SVG"></a><br>
 <img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/leo114119/status/2124746198141849605">GLM 5.4 vs Gemini 4 Hydrogen Glass Mechanical Peacock SVG</a></b><br>
@@ -133,6 +140,8 @@
 <sub>同题「琉璃机械孔雀开屏」SVG 前端动画对比：GLM 5.4 耗时约 1 小时呈现出逼真琉璃金属光影质感，Gemini 4 Hydrogen 仅需数分钟极速出片但画面偏扁平设计感。</sub><br>
 <sub><a href="https://x.com/leo114119/status/2124746198141849605">▶ 原帖视频</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://x.com/blmario669/status/2126124715924431185"><img src="../assets/banner.svg" width="100%" alt="山海经归墟禁地：Neon、Astra 与 Opus"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/blmario669/status/2126124715924431185">山海经归墟禁地：Neon、Astra 与 Opus</a></b><br>
@@ -140,8 +149,6 @@
 <sub>Neon、Astra 6.1 与 Opus 5.5 按同一份分镜，用代码做血月禁地里的巨角异兽短片，比雾气、鳞甲裂纹和巨物尺度。</sub><br>
 <sub><a href="https://x.com/blmario669/status/2126124715924431185">▶ 原帖视频</a> · <a href="../prompts/community-prompts.md#comp-shanhaijing-guixu-3d-film-arena">📝 原版 Prompt (免费)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://lab.finiyang.com/#forbidden-tower:split"><img src="../assets/banner.svg" width="100%" alt="故宫角楼：Astra vs Neon 斗拱爆炸"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://lab.finiyang.com/#forbidden-tower:split">故宫角楼：Astra vs Neon 斗拱爆炸</a></b><br>
@@ -149,6 +156,8 @@
 <sub>Astra 与 Neon 零外部模型复刻故宫角楼，一边塞进约 257 万三角面的博物馆图鉴，一边做飞雪宫灯和榫卯斗拱爆炸拆解，网页里可同屏旋转。</sub><br>
 <sub><a href="https://lab.finiyang.com/#forbidden-tower:split"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/FiniYang/status/2126224946619888016">▶ 原帖视频</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://x.com/aijoey/status/2127076289823813762"><img src="../assets/banner.svg" width="100%" alt="Cutaway Espresso Machine: Neon vs Opus"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/aijoey/status/2127076289823813762">Cutaway Espresso Machine: Neon vs Opus</a></b><br>
@@ -156,8 +165,6 @@
 <sub>Neon 与 Opus 5.5 同题用 Three.js 做可玩的博物馆级透明剖视意式咖啡机和微型吧台，机器内部的管路和机构才是主角。</sub><br>
 <sub><a href="https://x.com/aijoey/status/2127076289823813762">▶ 原帖视频</a> · <a href="../prompts/community-prompts.md#comp-cutaway-espresso-machine-neon-vs-opus">📝 原版 Prompt (免费)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://x.com/xsj0413/status/2126898164896850228"><img src="../assets/banner.svg" width="100%" alt="大闹天宫纯代码四模对决"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/xsj0413/status/2126898164896850228">大闹天宫纯代码四模对决</a></b><br>
@@ -165,6 +172,8 @@
 <sub>Neon、Astra、Opus 5.5 与 Sonnet 各用纯代码一次直出 60 秒《大闹天宫》，画面、配乐和卡点全部自己写，禁止图像和视频生成模型。</sub><br>
 <sub><a href="https://x.com/xsj0413/status/2126898164896850228">▶ 原帖视频</a> · <a href="../prompts/community-prompts.md#comp-havoc-in-heaven-code-film-4-models">📝 原版 Prompt (免费)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://x.com/teddyaisi/status/2129068450081292694"><img src="../assets/banner.svg" width="100%" alt="Comparison of models building a brass clockwork orrery"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/teddyaisi/status/2129068450081292694">Comparison of models building a brass clockwork orrery</a></b><br>
@@ -172,8 +181,6 @@
 <sub>四款旗舰模型（Gemini 4 Neon $11.27 / Carbon $11.84 / Claude Opus 5.5 $41.57 / GPT-6.2 Astra $19.05）经 3 轮视觉反馈使用 Three.js WebGPU 与 TSL 着色语言构建「午夜雷雨维多利亚天文台内的写实黄铜发条太阳系仪」巅峰对决。</sub><br>
 <sub><a href="https://x.com/teddyaisi/status/2129068450081292694">▶ 原帖视频</a> · <a href="../prompts/community-prompts.md#comp-victorian-brass-clockwork-orrery-webgpu-tsl">📝 原版 Prompt (免费)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://x.com/teddyaisi/status/2129454770297688133"><img src="../assets/banner.svg" width="100%" alt="Model comparison generating 3D Gaussian splatting diorama"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/teddyaisi/status/2129454770297688133">Model comparison generating 3D Gaussian splatting diorama</a></b><br>
@@ -181,12 +188,69 @@
 <sub>零网格、零 `.ply` 扫描文件与零外部贴图条件下，同题对比 Gemini 4 Neon、Carbon、Claude Opus 5.5 与 GPT-6.2 Astra 从零手写实时 3D 高斯泼溅（15 万–36 万颗程序化高斯点）叠加 400×400 拜耳抖动像素风渲染「雨夜拉面小巷微缩景箱」。</sub><br>
 <sub><a href="https://x.com/teddyaisi/status/2129454770297688133">▶ 原帖视频</a> · <a href="../prompts/community-prompts.md#comp-rainy-ramen-alley-from-scratch-3dgs-bayer-dither">📝 原版 Prompt (免费)</a></sub>
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://x.com/muku_sns/status/2123350518856597619"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2123350518856597619.webp" width="100%" alt="Tokyo Station in the Snow"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/muku_sns/status/2123350518856597619">Tokyo Station in the Snow</a></b><br>
+<sub><a href="https://x.com/muku_sns">@muku_sns</a> · <code>Three.js</code> <code>Single HTML</code> <code>Architecture</code></sub><br>
+<sub>四个模型各交付一份单文件 Three.js 东京站雪景，比较车站立面、积雪和夜间窗灯。</sub><br>
+<sub><a href="https://x.com/muku_sns/status/2123350518856597619">▶ 原帖视频</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://x.com/anxuanng/status/2110713337407574314"><img src="https://raw.githubusercontent.com/Harrydtt/3d-builds/main/works/2026-10-11-spider-opus-vs-argon/poster.jpg" width="100%" alt="Steam Spider Walk Cycle"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/anxuanng/status/2110713337407574314">Steam Spider Walk Cycle</a></b><br>
+<sub><a href="https://x.com/anxuanng">@anxuanng</a> · <code>Blender</code> <code>Three.js</code> <code>Inverse Kinematics</code></sub><br>
+<sub>同一张参考图交给 Argon 和 Opus，分别在 Blender 搭建蒸汽机械蜘蛛，再用 Three.js 和逆向运动学驱动步态。</sub><br>
+<sub><a href="https://x.com/anxuanng/status/2110713337407574314">▶ 原帖视频</a> · <a href="https://github.com/Harrydtt/3d-builds/tree/main/works/2026-10-11-spider-opus-vs-argon">📦 源码</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://x.com/WalterVoell/status/2132457453652410421"><img src="https://pbs.twimg.com/amplify_video_thumb/2132455807857967105/img/egNov7qVRKHuXAGW.jpg" width="100%" alt="WebGPU Godzilla Boss Fight: GPT-6.3 Astra vs Antigravity Gemini 4 Swarm"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/WalterVoell/status/2132457453652410421">WebGPU Godzilla Boss Fight: GPT-6.3 Astra vs Antigravity Gemini 4 Swarm</a></b><br>
+<sub><a href="https://x.com/WalterVoell">@WalterVoell</a> · <code>WebGPU</code> <code>Antigravity Swarm</code> <code>3D Game</code></sub><br>
+<sub>同一提示词、零手动修 Bug 对比 GPT-6.3 Astra 与 Antigravity Gemini 4 多智能体集群（2×Neon + 6×Hydrogen）生成的马斯特里赫特城市 WebGPU 哥斯拉 Boss 战，具备约 60 FPS 实时反射与完整战术 HUD。</sub><br>
+<sub><a href="https://x.com/WalterVoell/status/2132457453652410421">▶ 原帖视频</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://x.com/Doctorarii/status/2132292481337200847"><img src="https://pbs.twimg.com/amplify_video_thumb/2132290080169402368/img/pgsbYvwgqhWE8lzL.jpg" width="100%" alt="One-Shot Blender Game Monster Sculpt, Rig &amp; Export: Astra 6.3 vs Carbon vs Fable 5.2"></a><br>
+<img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/Doctorarii/status/2132292481337200847">One-Shot Blender Game Monster Sculpt, Rig &amp; Export: Astra 6.3 vs Carbon vs Fable 5.2</a></b><br>
+<sub><a href="https://x.com/Doctorarii">@Doctorarii</a> · <code>Blender</code> <code>Rigging</code> <code>Benchmark</code></sub><br>
+<sub>仅凭一张怪物设定图与单句原版提示词，对比 GPT-6.3 Astra、Gemini 4 Carbon 与 Claude Fable 5.2 在 Blender 中一次性雕刻、贴图、骨骼绑定并导出游戏可用怪物资产；Carbon 耗时约 26 分钟并交付 4 段动作动画（附公开原版提示词）。</sub><br>
+<sub><a href="https://x.com/Doctorarii/status/2132292481337200847">▶ 原帖视频</a> · <a href="../prompts/community-prompts.md#comp-one-shot-blender-monster-rig-astra-carbon-fable">📝 原版 Prompt (免费)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://kostikoneuro.github.io/neon-vs-opus-gta/"><img src="../assets/banner.svg" width="100%" alt="6-Stage Open-World Browser GTA Challenge: Gemini 4 Neon vs Claude Opus 5.5"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://kostikoneuro.github.io/neon-vs-opus-gta/">6-Stage Open-World Browser GTA Challenge: Gemini 4 Neon vs Claude Opus 5.5</a></b><br>
+<sub><a href="https://github.com/KostiKoNeuro">@KostiKoNeuro</a> · <code>Three.js</code> <code>Open World</code> <code>Playable Benchmark</code></sub><br>
+<sub>六阶段连续迭代开放世界网页版 GTA 同题对决（从零建 3D 城市、行人车流、犯罪追缉玩法、按玩家吐槽修 Bug、小地图本地化到游戏内实机预告片），每阶段仅一条提示词无人工提示，全部六个阶段均支持浏览器直接试玩并开源提示词与代码。</sub><br>
+<sub><a href="https://kostikoneuro.github.io/neon-vs-opus-gta/"><b>🕹️ 立即试玩</b></a> · <a href="https://github.com/KostiKoNeuro/neon-vs-opus-gta">📦 项目仓库</a> · <a href="https://github.com/KostiKoNeuro/neon-vs-opus-gta/tree/main/06-trailer/neon">📦 源码</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://kostikoneuro.github.io/gemini-carbon-vs-fable-5-2/"><img src="../assets/banner.svg" width="100%" alt="Arcade Racer, Voxel Night-Market &amp; Intro (2:1): Gemini 4 Carbon vs Claude Fable 5.2"></a><br>
+<img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://kostikoneuro.github.io/gemini-carbon-vs-fable-5-2/">Arcade Racer, Voxel Night-Market &amp; Intro (2:1): Gemini 4 Carbon vs Claude Fable 5.2</a></b><br>
+<sub><a href="https://github.com/KostiKoNeuro">@KostiKoNeuro</a> · <code>Three.js</code> <code>Voxel Diorama</code> <code>Playable Benchmark</code></sub><br>
+<sub>Gemini 4 Carbon 与 Claude Fable 5.2 单次提示词零修改三项盲测（80 年代霓虹街机赛车、深圳夜市 3D 体素微缩漫游、10 秒频道片头），Carbon 以 2:1 获胜（拿下赛车与体素夜市），全套作品均可在浏览器直接试玩并开源。</sub><br>
+<sub><a href="https://kostikoneuro.github.io/gemini-carbon-vs-fable-5-2/"><b>🕹️ 立即试玩</b></a> · <a href="https://github.com/KostiKoNeuro/gemini-carbon-vs-fable-5-2">📦 项目仓库</a> · <a href="https://github.com/KostiKoNeuro/gemini-carbon-vs-fable-5-2/tree/main/prompts">📦 源码</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://kostikoneuro.github.io/ai-horror-games/episode-2-five-nights/gemini-4-argon/"><img src="https://raw.githubusercontent.com/KostiKoNeuro/ai-horror-games/main/media/ep2_argon.jpg" width="100%" alt="Five Nights Survival Horror Challenge ($25 / 3h): Gemini 4 Argon vs Opus 5.5 vs Kimi K3.1"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://kostikoneuro.github.io/ai-horror-games/episode-2-five-nights/gemini-4-argon/">Five Nights Survival Horror Challenge ($25 / 3h): Gemini 4 Argon vs Opus 5.5 vs Kimi K3.1</a></b><br>
+<sub><a href="https://github.com/KostiKoNeuro">@KostiKoNeuro</a> · <code>Survival Horror</code> <code>Web Audio</code> <code>Playable Benchmark</code></sub><br>
+<sub>限定每款模型 25 美元预算与 3 小时独立构建全离线《玩具熊的五夜后宫》风格万圣节披萨店恐怖生存网页游戏（含监控切换、双门电力消耗与 3 个差异化 AI 玩偶行为树，程序化或自生成全部音画资产），可直接在线试玩 Gemini 4 Argon 完整关卡并查看源码。</sub><br>
+<sub><a href="https://kostikoneuro.github.io/ai-horror-games/episode-2-five-nights/gemini-4-argon/"><b>🕹️ 立即试玩</b></a> · <a href="https://github.com/KostiKoNeuro/ai-horror-games">📦 项目仓库</a> · <a href="https://github.com/KostiKoNeuro/ai-horror-games/tree/main/episode-2-five-nights/gemini-4-argon">📦 源码</a></sub>
+</td>
 <td width="50%" valign="top"></td>
 </tr>
 </table>
 
 <a id="model-neon"></a>
-## Gemini 4 Neon 扩展视觉归档 (114)
+## Gemini 4 Neon 扩展视觉归档 (128)
 
 <table>
 <tr>
@@ -1063,12 +1127,121 @@
 <sub><a href="https://x.com/Lumitri_x/status/2129979501178126580">▶ 原帖视频</a></sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/maxt3chno/status/2129581565843824872"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2129581565843824872.webp" width="100%" alt="Two Post-Apocalyptic Blender Drives"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/maxt3chno/status/2129581565843824872">Two Post-Apocalyptic Blender Drives</a></b><br>
+<sub><a href="https://x.com/maxt3chno">@maxt3chno</a> · <code>Blender</code> <code>CLI</code> <code>Animation</code></sub><br>
+<sub>两个模型从同一份场景说明出发，通过 Blender 命令行生成末世公路的行车镜头，对照光线与道路细节。</sub><br>
+<sub><a href="https://x.com/maxt3chno/status/2129581565843824872">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/SaniAiTech/status/2128874161414226239"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2128874161414226239.webp" width="100%" alt="Blender Environments with M4 and Neon"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/SaniAiTech/status/2128874161414226239">Blender Environments with M4 and Neon</a></b><br>
+<sub><a href="https://x.com/SaniAiTech">@SaniAiTech</a> · <code>Blender</code> <code>Lighting</code></sub><br>
+<sub>上下画面展示 MiniMax M4 和 Neon 的 Blender 场景，重点观察背景层次、表面纹理和光线。</sub><br>
+<sub><a href="https://x.com/SaniAiTech/status/2128874161414226239">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/laopai1990/status/2128525194151211261"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2128525194151211261.webp" width="100%" alt="Amusement Park after Dark"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/laopai1990/status/2128525194151211261">Amusement Park after Dark</a></b><br>
+<sub><a href="https://x.com/laopai1990">@laopai1990</a> · <code>3D</code> <code>Lighting</code> <code>Animation</code></sub><br>
+<sub>四个模型各用一轮提示创建灯光游乐园，同屏展示夜间的设施、运动和照明布局。</sub><br>
+<sub><a href="https://x.com/laopai1990/status/2128525194151211261">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/maxt3chno/status/2127361564760211490"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2127361564760211490.webp" width="100%" alt="One Gauntlet at Two Neon Effort Levels"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/maxt3chno/status/2127361564760211490">One Gauntlet at Two Neon Effort Levels</a></b><br>
+<sub><a href="https://x.com/maxt3chno">@maxt3chno</a> · <code>Blender</code> <code>Model Evaluation</code></sub><br>
+<sub>在 Blender 中固定机械手套的提示词，只改变 Neon 的推理档位，观察轮廓、关节与装甲细节。</sub><br>
+<sub><a href="https://x.com/maxt3chno/status/2127361564760211490">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xOrionVega/status/2127136624328769595"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2127136624328769595.webp" width="100%" alt="Kabuto and Mask Reference Test"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/0xOrionVega/status/2127136624328769595">Kabuto and Mask Reference Test</a></b><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · <code>Blender</code> <code>Reference Modeling</code></sub><br>
+<sub>给 Neon 和 Opus 相同的头盔与面具参考图，比较 Blender 模型如何处理盔顶装饰和脸部轮廓。</sub><br>
+<sub><a href="https://x.com/0xOrionVega/status/2127136624328769595">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xRhinoX/status/2126764014004793356"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2126764014004793356.webp" width="100%" alt="A 1900 Pocket Watch in Blender"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/0xRhinoX/status/2126764014004793356">A 1900 Pocket Watch in Blender</a></b><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · <code>Blender</code> <code>Horology</code></sub><br>
+<sub>同一张世纪之交金怀表参考图，分别交给 Neon 和 Opus。对照表冠、吊环和表盘的建模结果。</sub><br>
+<sub><a href="https://x.com/0xRhinoX/status/2126764014004793356">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xRhinoX/status/2126374228475723924"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2126374228475723924.webp" width="100%" alt="Vintage Diving Helmet Reference Test"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/0xRhinoX/status/2126374228475723924">Vintage Diving Helmet Reference Test</a></b><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · <code>Blender</code> <code>Reference Modeling</code></sub><br>
+<sub>Neon 与 Opus 都根据同一张老式潜水头盔照片建模，用窗口、接缝和圆顶的形状检验还原程度。</sub><br>
+<sub><a href="https://x.com/0xRhinoX/status/2126374228475723924">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://quicksilverpro.io/blog/claude-gpt-gemini-deepseek-ski-game/play/neon.htm"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2126036406372082082.webp" width="100%" alt="Alpen Carve: One Button, Four Ski Games"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://quicksilverpro.io/blog/claude-gpt-gemini-deepseek-ski-game/play/neon.htm">Alpen Carve: One Button, Four Ski Games</a></b><br>
+<sub><a href="https://x.com/qspro_ai">@qspro_ai</a> · <code>Browser Game</code> <code>Arcade</code> <code>Benchmark</code></sub><br>
+<sub>四个模型各写一款单键滑雪游戏，原帖列出各自的制作耗时。试玩链接直接打开 Neon 版本。</sub><br>
+<sub><a href="https://quicksilverpro.io/blog/claude-gpt-gemini-deepseek-ski-game/play/neon.htm"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/qspro_ai/status/2126036406372082082">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/MrTacticalX/status/2125278509849571596"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2125278509849571596.webp" width="100%" alt="Windmill Island in Blender"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/MrTacticalX/status/2125278509849571596">Windmill Island in Blender</a></b><br>
+<sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · <code>Blender</code> <code>Diorama</code></sub><br>
+<sub>同一座风车浮岛的两种建模方式。Neon 与 Opus 均从空场景开始，比较岛体轮廓、植被和风车。</sub><br>
+<sub><a href="https://x.com/MrTacticalX/status/2125278509849571596">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/FiniYang/status/2123261287253864558"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2123261287253864558.webp" width="100%" alt="Triple-Axis Tourbillon Trial"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/FiniYang/status/2123261287253864558">Triple-Axis Tourbillon Trial</a></b><br>
+<sub><a href="https://x.com/FiniYang">@FiniYang</a> · <code>Horology</code> <code>Kinematics</code></sub><br>
+<sub>将 Neon、Carbon 和 Astra 生成的同款三轴陀飞轮腕表放在一起，对照表壳、机芯细节与转动效果。</sub><br>
+<sub><a href="https://x.com/FiniYang/status/2123261287253864558">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/remoteugur/status/2123416610794848660"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2123416610794848660.webp" width="100%" alt="A Working Wristwatch in Pieces"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/remoteugur/status/2123416610794848660">A Working Wristwatch in Pieces</a></b><br>
+<sub><a href="https://x.com/remoteugur">@remoteugur</a> · <code>Horology</code> <code>Exploded View</code></sub><br>
+<sub>作者要求两个模型制作既能走时又能分解的机械腕表，左右对照零件展开和表盘运动。</sub><br>
+<sub><a href="https://x.com/remoteugur/status/2123416610794848660">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/21stSellout/status/2132161068646748288"><img src="https://pbs.twimg.com/amplify_video_thumb/2131791409048887296/img/eWMKJBsDtlTY0lxM.jpg" width="100%" alt="Custom WebGL Voxel Engine From Scratch: GPT-6.3 Astra vs Gemini 4 Neon"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/21stSellout/status/2132161068646748288">Custom WebGL Voxel Engine From Scratch: GPT-6.3 Astra vs Gemini 4 Neon</a></b><br>
+<sub><a href="https://x.com/21stSellout">@21stSellout</a> · <code>WebGL</code> <code>Voxel Engine</code> <code>Benchmark</code></sub><br>
+<sub>让 GPT-6.3 Astra 与 Gemini 4 Neon 各自从零手写底层 WebGL 体素渲染引擎，并在同屏视频中并排对比两套体素世界的光照、地形分块与帧率表现。</sub><br>
+<sub><a href="https://x.com/21stSellout/status/2132161068646748288">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/One2xDatalab/status/2132381031319875652"><img src="https://pbs.twimg.com/amplify_video_thumb/2132379485215559681/img/YhUcnLC6D8S1mFLw.jpg" width="100%" alt="Pure-Code Blender 5.2.1 EEVEE Turntable: GPT-6.3 Astra vs Gemini 4 Neon"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/One2xDatalab/status/2132381031319875652">Pure-Code Blender 5.2.1 EEVEE Turntable: GPT-6.3 Astra vs Gemini 4 Neon</a></b><br>
+<sub><a href="https://x.com/One2xDatalab">@One2xDatalab</a> · <code>Blender Python</code> <code>EEVEE</code> <code>Benchmark</code></sub><br>
+<sub>同一纯代码 Showreel 提示词、零外部 3D 资产，在 Blender 5.2.1 EEVEE 中生成 6 秒 360 度建筑转台动画对比 GPT-6.3 Astra 与 Gemini 4 Neon 的老虎窗、阳台几何细节与环境布景表现。</sub><br>
+<sub><a href="https://x.com/One2xDatalab/status/2132381031319875652">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xBroomberg/status/2132331921657229332"><img src="https://pbs.twimg.com/amplify_video_thumb/2132326755180720128/img/_ivLlk_nrdCqCW4g.jpg" width="100%" alt="Monochrome Blender Article-to-Film Pipeline: GPT-6.3 Astra vs Gemini 4 Neon"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/0xBroomberg/status/2132331921657229332">Monochrome Blender Article-to-Film Pipeline: GPT-6.3 Astra vs Gemini 4 Neon</a></b><br>
+<sub><a href="https://x.com/0xBroomberg">@0xBroomberg</a> · <code>Blender</code> <code>Antigravity</code> <code>Code Film</code></sub><br>
+<sub>在 Antigravity 上用同一提示词将长文交给 GPT-6.3 Astra 与 Gemini 4 Neon（High），端到端完成关键帧分镜、Blender 三维动画渲染与视觉自检，并排对比两支黑白短片成片。</sub><br>
+<sub><a href="https://x.com/0xBroomberg/status/2132331921657229332">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <div align="right"><a href="#top">↑ 返回顶部</a></div>
 
 <a id="model-carbon"></a>
-## Gemini 4 Carbon 扩展视觉归档 (79)
+## Gemini 4 Carbon 扩展视觉归档 (91)
 
 <table>
 <tr>
@@ -1677,6 +1850,98 @@
 <sub>多模型同题在 Three.js 中构建双层三维剖面玩具屋（3D Dollhouse）对比，展示客厅、卧室、楼梯家具陈设与温暖室内点光源布局。</sub><br>
 <sub><a href="https://x.com/marcthecreatorr/status/2128465701849424260">▶ 原帖视频</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/maxt3chno/status/2126062479017165147"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2126062479017165147.webp" width="100%" alt="One Blender Brief across Four Gemini Models"></a><br>
+<img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/maxt3chno/status/2126062479017165147">One Blender Brief across Four Gemini Models</a></b><br>
+<sub><a href="https://x.com/maxt3chno">@maxt3chno</a> · <code>Blender</code> <code>Procedural Modeling</code></sub><br>
+<sub>把同一项三维任务交给四款 Gemini 4 模型，不提供参考图或现成素材。四格画面同时列出各次渲染的时间。</sub><br>
+<sub><a href="https://x.com/maxt3chno/status/2126062479017165147">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/srikanthvaluri/status/2125567189256466919"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2125567189256466919.webp" width="100%" alt="Three Interpretations of a Monument"></a><br>
+<img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/srikanthvaluri/status/2125567189256466919">Three Interpretations of a Monument</a></b><br>
+<sub><a href="https://x.com/srikanthvaluri">@srikanthvaluri</a> · <code>Architecture</code> <code>3D</code></sub><br>
+<sub>同一座纪念建筑，Carbon 增加铺地、路灯和行人，Hydrogen 突出坡屋顶，Neon 着重柱廊与穹顶。</sub><br>
+<sub><a href="https://x.com/srikanthvaluri/status/2125567189256466919">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Stefan_3D_AI/status/2123451478237200817"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2123451478237200817.webp" width="100%" alt="Blender Scenes and Game Prototypes Compared"></a><br>
+<img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/Stefan_3D_AI/status/2123451478237200817">Blender Scenes and Game Prototypes Compared</a></b><br>
+<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · <code>Blender</code> <code>Rigging</code> <code>Game Development</code></sub><br>
+<sub>一组跨任务演示把 Carbon、Astra 与 Fable 的场景建模、角色骨架、动画与小游戏放在一起。</sub><br>
+<sub><a href="https://x.com/Stefan_3D_AI/status/2123451478237200817">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Yumslef/status/2122796047206371737"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2122796047206371737.webp" width="100%" alt="Mossy Pond and Moving Water"></a><br>
+<img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/Yumslef/status/2122796047206371737">Mossy Pond and Moving Water</a></b><br>
+<sub><a href="https://x.com/Yumslef">@Yumslef</a> · <code>Shaders</code> <code>Water</code> <code>3D</code></sub><br>
+<sub>Carbon、Astra 和 Fable 同题生成可交互池塘。三段画面让人比较岩石苔藓、水波和实时着色。</sub><br>
+<sub><a href="https://x.com/Yumslef/status/2122796047206371737">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/insomnia_vip/status/2121897847020806350"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2121897847020806350.webp" width="100%" alt="Racing with Carbon and Fable"></a><br>
+<img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/insomnia_vip/status/2121897847020806350">Racing with Carbon and Fable</a></b><br>
+<sub><a href="https://x.com/insomnia_vip">@insomnia_vip</a> · <code>3D Racing</code> <code>Game UI</code></sub><br>
+<sub>并排播放两个三维赛车原型，观察追车视角、赛道识别和车辆转向的差别。</sub><br>
+<sub><a href="https://x.com/insomnia_vip/status/2121897847020806350">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AiHubMix/status/2121129353128161297"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2121129353128161297.webp" width="100%" alt="The End of Time in Three.js"></a><br>
+<img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/AiHubMix/status/2121129353128161297">The End of Time in Three.js</a></b><br>
+<sub><a href="https://x.com/AiHubMix">@AiHubMix</a> · <code>Three.js</code> <code>Particles</code> <code>Web Design</code></sub><br>
+<sub>以《时间尽头》为题，Carbon、Argon 和 Fable 各写一个交互网页，靠构图、光照和粒子表现抽象概念。</sub><br>
+<sub><a href="https://x.com/AiHubMix/status/2121129353128161297">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.4elements.dev/"><img src="https://raw.githubusercontent.com/TheOrcDev/4elements/main/apps/playground/public/og-image.png" width="100%" alt="4 Elements WebGL Playground"></a><br>
+<img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://www.4elements.dev/">4 Elements WebGL Playground</a></b><br>
+<sub><a href="https://github.com/TheOrcDev">@TheOrcDev</a> · <code>WebGL</code> <code>Shaders</code> <code>Benchmark</code></sub><br>
+<sub>同一套火、水、土、风主题分别生成独立的 WebGL 场景。可以在 Carbon 的四个户外环境和 Argon 的元素装置之间切换。</sub><br>
+<sub><a href="https://www.4elements.dev/"><b>🕹️ 立即试玩</b></a> · <a href="https://github.com/TheOrcDev/4elements">📦 项目仓库</a> · <a href="https://github.com/TheOrcDev/4elements/tree/main/apps">📦 源码</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/LeeonLog/status/2131733284078186532"><img src="https://pbs.twimg.com/media/HZVv01lacAAcSoi.jpg" width="100%" alt="Rolling-Physics Pelican SVG (440 px/s): Gemini 4 Carbon vs GPT-6.3 Astra"></a><br>
+<img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/LeeonLog/status/2131733284078186532">Rolling-Physics Pelican SVG (440 px/s): Gemini 4 Carbon vs GPT-6.3 Astra</a></b><br>
+<sub><a href="https://x.com/LeeonLog">@LeeonLog</a> · <code>SVG</code> <code>Kinematics</code> <code>Benchmark</code></sub><br>
+<sub>同题生成鹈鹕骑自行车动态 SVG 对比：Gemini 4 Carbon 精确将路面滚动线速度对齐车轮周长角速度（2π×70 = 440 px/s 无滑移滚动物理），GPT-6.3 Astra 审阅代码识别出该物理细节后给出了改进回应版动画。</sub><br>
+<sub><a href="https://x.com/LeeonLog/status/2131733284078186532">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/QubitO1/status/2115509328472113629"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2115509328472113629.webp" width="100%" alt="Water Droplet Refraction &amp; Surface Tension Model Comparison"></a><br>
+<img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/QubitO1/status/2115509328472113629">Water Droplet Refraction &amp; Surface Tension Model Comparison</a></b><br>
+<sub><a href="https://x.com/QubitO1">@QubitO1</a> · <code>GLSL</code> <code>Refraction</code> <code>Benchmark</code></sub><br>
+<sub>以Gemini 4 Carbon 为核心横向对比多款前沿模型在实时水滴折射、焦散高光与表面张力形变着色上的物理还原度。</sub><br>
+<sub><a href="https://x.com/QubitO1/status/2115509328472113629">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/exploraX_/status/2115841153635418347"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2115841153635418347.webp" width="100%" alt="3D White House Architectural Comparison in Three.js"></a><br>
+<img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/exploraX_/status/2115841153635418347">3D White House Architectural Comparison in Three.js</a></b><br>
+<sub><a href="https://x.com/exploraX_">@exploraX_</a> · <code>Three.js</code> <code>Architecture</code> <code>Benchmark</code></sub><br>
+<sub>在 Three.js 中同题生成美国白宫柱廊立面、圆顶门厅与草坪灯光的跨模型三维建筑精度对比（含 Gemini 4 Carbon）。</sub><br>
+<sub><a href="https://x.com/exploraX_/status/2115841153635418347">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/noclipepe/status/2115953941808550313"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2115953941808550313.webp" width="100%" alt="Chrome Dino Runner Multi-Model Generation Benchmark"></a><br>
+<img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/noclipepe/status/2115953941808550313">Chrome Dino Runner Multi-Model Generation Benchmark</a></b><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · <code>Web Game</code> <code>Canvas/3D</code> <code>Benchmark</code></sub><br>
+<sub>对比 Gemini 4 Carbon 与 Claude、GPT 同题复刻并升级 Chrome 离线小恐龙跳跃跑酷游戏的物理手感、障碍生成与视觉细节。</sub><br>
+<sub><a href="https://x.com/noclipepe/status/2115953941808550313">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/marcthecreatorr/status/2116148349791346698"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2116148349791346698.webp" width="100%" alt="PS5 DualSense Controller Vector SVG Comparison"></a><br>
+<img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/marcthecreatorr/status/2116148349791346698">PS5 DualSense Controller Vector SVG Comparison</a></b><br>
+<sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · <code>SVG</code> <code>Industrial Design</code> <code>Benchmark</code></sub><br>
+<sub>对比 Gemini 4 Carbon 等多款模型用纯 SVG 矢量路径绘制 PS5 DualSense 手柄双色流线握把、对称摇杆与按键光影的精准度。</sub><br>
+<sub><a href="https://x.com/marcthecreatorr/status/2116148349791346698">▶ 原帖视频</a></sub>
+</td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
@@ -1685,7 +1950,7 @@
 <div align="right"><a href="#top">↑ 返回顶部</a></div>
 
 <a id="model-hydrogen"></a>
-## Gemini 4 Hydrogen 扩展视觉归档 (18)
+## Gemini 4 Hydrogen 扩展视觉归档 (28)
 
 <table>
 <tr>
@@ -1826,12 +2091,92 @@
 <sub><a href="https://x.com/noclipepe/status/2122349082723176738">▶ 原帖视频</a></sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/sshayahmet/status/2129665465844896244"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2129665465844896244.webp" width="100%" alt="Balloon Ride over a Voxel Nile"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/sshayahmet/status/2129665465844896244">Balloon Ride over a Voxel Nile</a></b><br>
+<sub><a href="https://x.com/sshayahmet">@sshayahmet</a> · <code>Three.js</code> <code>Voxel</code> <code>Flight</code></sub><br>
+<sub>把尼罗河与金字塔放上悬浮的体素岛，再乘热气球俯瞰。作者对照 Hydrogen 与 Sonnet 的地形和飞行镜头。</sub><br>
+<sub><a href="https://x.com/sshayahmet/status/2129665465844896244">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/srikanthvaluri/status/2129258441017532678"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2129258441017532678.webp" width="100%" alt="Shelby Cobra in Four Virtual Studios"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/srikanthvaluri/status/2129258441017532678">Shelby Cobra in Four Virtual Studios</a></b><br>
+<sub><a href="https://x.com/srikanthvaluri">@srikanthvaluri</a> · <code>Three.js</code> <code>Automotive</code> <code>3D</code></sub><br>
+<sub>四个模型分别把 1965 年款 Shelby Cobra 放进可交互的 Three.js 展台，比较车身曲线与轮毂细节。</sub><br>
+<sub><a href="https://x.com/srikanthvaluri/status/2129258441017532678">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/srikanthvaluri/status/2126294695173349498"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2126294695173349498.webp" width="100%" alt="Three Mechanical Ants"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/srikanthvaluri/status/2126294695173349498">Three Mechanical Ants</a></b><br>
+<sub><a href="https://x.com/srikanthvaluri">@srikanthvaluri</a> · <code>Mechanical Design</code> <code>3D</code></sub><br>
+<sub>让 Hydrogen、Haiku 和 DeepSeek 按相同要求创建机械蚂蚁，对照齿轮、外壳与反射细节。</sub><br>
+<sub><a href="https://x.com/srikanthvaluri/status/2126294695173349498">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/SerikaOnoe61787/status/2126063337452831153"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2126063337452831153.webp" width="100%" alt="A Voxel Skeleton Falls Apart"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/SerikaOnoe61787/status/2126063337452831153">A Voxel Skeleton Falls Apart</a></b><br>
+<sub><a href="https://x.com/SerikaOnoe61787">@SerikaOnoe61787</a> · <code>Three.js</code> <code>Voxel</code> <code>Physics</code></sub><br>
+<sub>在 Gemini 应用中把相同指令交给 Hydrogen 与 Neon，慢放体素骨架碎裂时方块分离和下落的过程。</sub><br>
+<sub><a href="https://x.com/SerikaOnoe61787/status/2126063337452831153">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/YxzRainy/status/2123710061633782184"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2123710061633782184.webp" width="100%" alt="Two Attempts at a Xiaomi SU7 Ultra"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/YxzRainy/status/2123710061633782184">Two Attempts at a Xiaomi SU7 Ultra</a></b><br>
+<sub><a href="https://x.com/YxzRainy">@YxzRainy</a> · <code>3D Modeling</code> <code>Automotive</code></sub><br>
+<sub>Hydrogen 和 Neon 各用一次提示生成小米 SU7 Ultra，作者把车灯和车身比例的偏差放在一起展示。</sub><br>
+<sub><a href="https://x.com/YxzRainy/status/2123710061633782184">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/runable_hq/status/2121596515474964556"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2121596515474964556.webp" width="100%" alt="Temple Escape in Light and Shadow"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/runable_hq/status/2121596515474964556">Temple Escape in Light and Shadow</a></b><br>
+<sub><a href="https://x.com/runable_hq">@runable_hq</a> · <code>Runable</code> <code>Game Design</code></sub><br>
+<sub>同一款神庙逃脱游戏在 Hydrogen 与 Argon 的版本中分别呈现昏暗和明亮的环境，对照路径与障碍物的可见度。</sub><br>
+<sub><a href="https://x.com/runable_hq/status/2121596515474964556">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/marcthecreatorr/status/2121221667619852660"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2121221667619852660.webp" width="100%" alt="Two Ships from One Brief"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/marcthecreatorr/status/2121221667619852660">Two Ships from One Brief</a></b><br>
+<sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · <code>3D Modeling</code> <code>Ocean</code></sub><br>
+<sub>同一份三维帆船任务交给 Hydrogen 和 Sonnet，画面对照船身比例、帆面与海面的处理。</sub><br>
+<sub><a href="https://x.com/marcthecreatorr/status/2121221667619852660">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/sugarcanebkk/status/2121121271538991281"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2121121271538991281.webp" width="100%" alt="Dominoes on a Pastel Desk"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/sugarcanebkk/status/2121121271538991281">Dominoes on a Pastel Desk</a></b><br>
+<sub><a href="https://x.com/sugarcanebkk">@sugarcanebkk</a> · <code>Three.js</code> <code>Single HTML</code> <code>Materials</code></sub><br>
+<sub>单文件 Three.js 场景包含多米诺骨牌和发光玻璃球。对照两版光照与材质，Hydrogen 版还带视频导出。</sub><br>
+<sub><a href="https://x.com/sugarcanebkk/status/2121121271538991281">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AnikaCodes/status/2119081083153297774"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2119081083153297774.webp" width="100%" alt="Colosseum in Blocks"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/AnikaCodes/status/2119081083153297774">Colosseum in Blocks</a></b><br>
+<sub><a href="https://x.com/AnikaCodes">@AnikaCodes</a> · <code>Voxel</code> <code>Architecture</code></sub><br>
+<sub>同一套体素斗兽场指令交给 Hydrogen 和 Gemini 3.8 Flash，观察拱门重复结构与看台层次。</sub><br>
+<sub><a href="https://x.com/AnikaCodes/status/2119081083153297774">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://kostikoneuro.github.io/qwen4-vs-hydrogen/"><img src="../assets/banner.svg" width="100%" alt="Neon Night Racer &amp; Shenzhen Voxel Market: Gemini 4 Hydrogen vs Qwen4-Max"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://kostikoneuro.github.io/qwen4-vs-hydrogen/">Neon Night Racer &amp; Shenzhen Voxel Market: Gemini 4 Hydrogen vs Qwen4-Max</a></b><br>
+<sub><a href="https://github.com/KostiKoNeuro">@KostiKoNeuro</a> · <code>Three.js</code> <code>Voxel</code> <code>Playable Benchmark</code></sub><br>
+<sub>Gemini 4 Hydrogen 与 Qwen4-Max 在最高推理档位下的单提示词无干预三连测（网页街机赛车《Neon Night Racer》、支持自由镜头的深圳夜市 30 秒体素巡游与动态片头），附在线试玩与完整提示词仓库。</sub><br>
+<sub><a href="https://kostikoneuro.github.io/qwen4-vs-hydrogen/"><b>🕹️ 立即试玩</b></a> · <a href="https://github.com/KostiKoNeuro/qwen4-vs-hydrogen">📦 项目仓库</a> · <a href="https://github.com/KostiKoNeuro/qwen4-vs-hydrogen/tree/main/prompts">📦 源码</a></sub>
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <div align="right"><a href="#top">↑ 返回顶部</a></div>
 
 <a id="model-argon"></a>
-## Gemini 4 Argon 扩展视觉归档 (8)
+## Gemini 4 Argon 扩展视觉归档 (17)
 
 <table>
 <tr>
@@ -1894,6 +2239,75 @@
 <sub><a href="https://x.com/kinderlayer">@kinderlayer</a> · <code>Benchmark</code> <code>3D</code></sub><br>
 <sub>四款模型（Gemini 4 Hydrogen、Gemini 4 Argon、Claude Fable 5.2、GPT-6 Astra）同题构建单缸四冲程内燃机燃油喷射点火与顶置凸轮旋转剖视图盲测对比。</sub><br>
 <sub><a href="https://x.com/kinderlayer/status/2122651038029086720">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/vipinxtwt/status/2123355350338343007"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2123355350338343007.webp" width="100%" alt="Two Procedural Seaplanes in Blender"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/vipinxtwt/status/2123355350338343007">Two Procedural Seaplanes in Blender</a></b><br>
+<sub><a href="https://x.com/vipinxtwt">@vipinxtwt</a> · <code>Blender</code> <code>Python</code> <code>Procedural Geometry</code></sub><br>
+<sub>Argon 和 Carbon 分别用 Python 在 Blender 中创建水上飞机，对照机身构造、岸边植被与水面反射。</sub><br>
+<sub><a href="https://x.com/vipinxtwt/status/2123355350338343007">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AIMind_Ai/status/2110792641277198383"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110792641277198383.webp" width="100%" alt="One Cherry Tree through Four Seasons"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/AIMind_Ai/status/2110792641277198383">One Cherry Tree through Four Seasons</a></b><br>
+<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · <code>3D</code> <code>Time Lapse</code></sub><br>
+<sub>十六秒里让同一棵樱树依次开花、结果、落叶并覆雪，对比两个模型如何保持树形和过渡连贯。</sub><br>
+<sub><a href="https://x.com/AIMind_Ai/status/2110792641277198383">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/neviannn/status/2110766037062844874"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110766037062844874.webp" width="100%" alt="Porsche 911 in Voxels"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/neviannn/status/2110766037062844874">Porsche 911 in Voxels</a></b><br>
+<sub><a href="https://x.com/neviannn">@neviannn</a> · <code>Three.js</code> <code>Voxel</code> <code>Automotive</code></sub><br>
+<sub>三款模型把保时捷 911 GT3 RS 的曲面转译为方块，比较不同体素密度下的车身比例和可辨识度。</sub><br>
+<sub><a href="https://x.com/neviannn/status/2110766037062844874">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/TypingMindApp/status/2110328641360146658"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110328641360146658.webp" width="100%" alt="A Horse Made of Liquid"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/TypingMindApp/status/2110328641360146658">A Horse Made of Liquid</a></b><br>
+<sub><a href="https://x.com/TypingMindApp">@TypingMindApp</a> · <code>Three.js</code> <code>Materials</code> <code>Animation</code></sub><br>
+<sub>让 Argon 与 Opus 用 Three.js 表现液态马匹奔跑，比较反光表面在四肢快速变化时如何保持形状。</sub><br>
+<sub><a href="https://x.com/TypingMindApp/status/2110328641360146658">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Avenoxai/status/2110249491140071834"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110249491140071834.webp" width="100%" alt="Two Neighborhood Produce Stalls"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/Avenoxai/status/2110249491140071834">Two Neighborhood Produce Stalls</a></b><br>
+<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · <code>3D</code> <code>Environment Design</code></sub><br>
+<sub>同题制作三维蔬果店，把货架、遮阳棚和街边摊位的布局放在上下两幅画面里比较。</sub><br>
+<sub><a href="https://x.com/Avenoxai/status/2110249491140071834">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/LeeLinAI123/status/2110195194092044742"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110195194092044742.webp" width="100%" alt="Stretchy Capybara Physics"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/LeeLinAI123/status/2110195194092044742">Stretchy Capybara Physics</a></b><br>
+<sub><a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · <code>Soft Body</code> <code>Physics</code></sub><br>
+<sub>用同一套拖拽、挤压、抛起与堆叠操作测试两组水豚模型，观察它们变形后如何恢复。</sub><br>
+<sub><a href="https://x.com/LeeLinAI123/status/2110195194092044742">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Avenoxai/status/2110125129053200430"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110125129053200430.webp" width="100%" alt="Hagia Sophia Block by Block"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/Avenoxai/status/2110125129053200430">Hagia Sophia Block by Block</a></b><br>
+<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · <code>Voxel</code> <code>Single HTML</code> <code>Time Lapse</code></sub><br>
+<sub>Argon 和 Sonnet 各用一份 HTML 动画，从空地开始逐块搭建圣索菲亚大教堂，六十秒展示圆顶和塔楼成形。</sub><br>
+<sub><a href="https://x.com/Avenoxai/status/2110125129053200430">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/EnvolDev/status/2110116583016419760"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110116583016419760.webp" width="100%" alt="The Space Train"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/EnvolDev/status/2110116583016419760">The Space Train</a></b><br>
+<sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · <code>3D</code> <code>Animation</code></sub><br>
+<sub>用同一份太空列车提示词生成两段动画，对照车厢内外视角、窗外星体和行驶时的光线变化。</sub><br>
+<sub><a href="https://x.com/EnvolDev/status/2110116583016419760">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/itsPolloAI/status/2110041939978694766"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110041939978694766.webp" width="100%" alt="A Spaceship Mission in Two Worlds"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/itsPolloAI/status/2110041939978694766">A Spaceship Mission in Two Worlds</a></b><br>
+<sub><a href="https://x.com/itsPolloAI">@itsPolloAI</a> · <code>3D Game</code> <code>Flight</code></sub><br>
+<sub>同一项飞船驾驶任务分别交给 Argon 和 Opus，比较两款三维游戏的航线提示和环境设计。</sub><br>
+<sub><a href="https://x.com/itsPolloAI/status/2110041939978694766">▶ 原帖视频</a></sub>
 </td>
 <td width="33%" valign="top"></td>
 </tr>

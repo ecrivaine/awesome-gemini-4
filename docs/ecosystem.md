@@ -4,6 +4,8 @@
 
 [← English Home (README.md)](../README.md) · [🇨🇳 中文主页 (README.zh-CN.md)](../README.zh-CN.md) · [🧭 模型选型指南](model-guide.md) · [🛠️ Prompt 实战手册](prompt-playbook.md) · [📜 真实 Prompt 原文库](../prompts/community-prompts.md)
 
+[2026-12-13 新增的 188 件作品及原始来源 / 188 additions and original sources](2026-12-13-additions.md)
+
 ---
 
 ## 1. Gemini 4 细分模型专题仓库
@@ -37,6 +39,9 @@
 - [google-gemini/cookbook](https://github.com/google-gemini/cookbook) - Google 官方 Gemini API 示例代码库与最佳实践指南。
 - [aaronhuff/awesome-gemini](https://github.com/aaronhuff/awesome-gemini) - 偏向通用 Gemini 周边工具、SDK、插件与开发工作流的综合列表。
 - [GitHub Topic: `gemini-4`](https://github.com/topics/gemini-4) - GitHub 上带有 `gemini-4` 标签的最新开源应用、网关工具与实验项目动态聚合页。
+- [zhuyansen/awesome-gemini-4-prompts](https://github.com/zhuyansen/awesome-gemini-4-prompts) - 收录 420+ 个单帖 5,000+ 浏览量的 Gemini 4 代码生成案例、235+ 组跨模型同题对比与创作者公开 Prompt 检索库。
+- [jammyfu/awesome-ai-model-showcases](https://github.com/jammyfu/awesome-ai-model-showcases) - 跨九大模型家族、严格校验原始出处与授权的 245+ 个 AI 动画、交互 Demo 与游戏图鉴（含 Gemini 4 全系专题）。
+- [KostiKoNeuro/neon-vs-opus-gta](https://github.com/KostiKoNeuro/neon-vs-opus-gta) · [gemini-carbon-vs-fable-5-2](https://github.com/KostiKoNeuro/gemini-carbon-vs-fable-5-2) · [ai-horror-games](https://github.com/KostiKoNeuro/ai-horror-games) - 全程无人工修补、每个阶段均部署在 GitHub Pages 可直接在线游玩的 Gemini 4 横向游戏对决与开源提示词套件。
 - [fengyiqicoder/awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) - 跨模型生态参考标杆：收录数百个可直接在线打开试玩的 Claude Fable 5.2 网页游戏与 3D 作品，极具同题横向灵感参考价值。
 
 ---

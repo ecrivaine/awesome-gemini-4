@@ -1,19 +1,26 @@
 <a id="top"></a>
 # ⚙️ 机械工程、机器人与爆炸剖视图 (Mechanical Engineering, Robotics & Cutaways)
 
-> 支持透视（X-Ray）、剖切（Cutaway）与逐件爆炸拆解（Exploded View）的精密钟表、航空/汽车引擎、古机械与机器人仿真。 共收录 **55** 个视觉卡片（精选代表作 18 个，扩展归档 37 个）。
+> 支持透视（X-Ray）、剖切（Cutaway）与逐件爆炸拆解（Exploded View）的精密钟表、航空/汽车引擎、古机械与机器人仿真。 共收录 **79** 个视觉卡片（精选代表作 23 个，扩展归档 56 个）。
 
 [← English Home (README.md)](../README.md) · [🇨🇳 中文主页 (README.zh-CN.md)](../README.zh-CN.md) · [🌐 打开交互式检索画廊](https://ecrivaine.github.io/awesome-gemini-4/index.html) · [🕹️ 在线可玩画廊](playable-demos.md) · [🤖 按模型索引](by-model.md)
 
 ## 快速跳转
 
-[⭐ 精选代表作 (18)](#featured) · [Gemini 4 Neon (17)](#model-neon) · [Gemini 4 Carbon (12)](#model-carbon) · [Gemini 4 Hydrogen (4)](#model-hydrogen) · [Gemini 4 Argon (4)](#model-argon)
+[⭐ 精选代表作 (23)](#featured) · [Gemini 4 Neon (24)](#model-neon) · [Gemini 4 Carbon (12)](#model-carbon) · [Gemini 4 Hydrogen (9)](#model-hydrogen) · [Gemini 4 Argon (11)](#model-argon)
 
 <a id="featured"></a>
 ## ⭐ 精选代表作 (Featured Highlights)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://glass-works.ai/cameras"><img src="https://glass-works.ai/assets/cameras/503cx-v2.webp" width="100%" alt="GlassWorks Film Cameras"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://glass-works.ai/cameras">GlassWorks Film Cameras</a></b><br>
+<sub><a href="https://x.com/trondw">@trondw</a> · <code>Three.js</code> <code>Optics</code> <code>Procedural Modeling</code></sub><br>
+<sub>九款胶片相机和配套镜头按毫米尺度程序化建模。可检查机身、光圈与快门的联动，作者同时公开了源码。</sub><br>
+<sub><a href="https://glass-works.ai/cameras"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/trondw/status/2126375249201783194">▶ 原帖视频</a> · <a href="https://github.com/TrondW/glassworks-cameras">📦 源码</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/noclipepe/status/2115556254101692515"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2115556254101692515.webp" width="100%" alt="Robotic Eye Blinking, Focusing &amp; Exploding into Parts"></a><br>
 <img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/noclipepe/status/2115556254101692515">Robotic Eye Blinking, Focusing &amp; Exploding into Parts</a></b><br>
@@ -28,6 +35,8 @@
 <sub>基于 WebGL2 实时渲染的大复杂功能陀飞轮机械腕表，展现蓝宝石表镜折射、金属倒角拉丝与多层擒纵轮系精密联动。</sub><br>
 <sub><a href="https://x.com/noahvisualsx/status/2120319133254557926">▶ 原帖视频</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/lemomo_ai/status/2110187446906613901"><img src="https://media.skillry.dev/gemini-4-argon/2110187446906613901/preview.dcc7fc44f1fa.webp" width="100%" alt="Interactive Exploded Automatic Mechanical Watch"></a><br>
 <img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/lemomo_ai/status/2110187446906613901">Interactive Exploded Automatic Mechanical Watch</a></b><br>
@@ -35,8 +44,6 @@
 <sub>单文件 `index.html` 实现的可交互、可逐层拆解自动上链机械腕表 3D 模型，附极具参考价值的 1,000 字中文工程约束 Prompt。</sub><br>
 <sub><a href="https://x.com/lemomo_ai/status/2110187446906613901">▶ 原帖视频</a> · <a href="../prompts/community-prompts.md#exploded-mechanical-watch">📝 原版 Prompt (免费)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/SamuelAlbanie/status/2123174403038982379"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/posters/case-33-1-e80ac8cce5ad.jpg" width="100%" alt="Babbage&#x27;s Difference Engine No. 2"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/SamuelAlbanie/status/2123174403038982379">Babbage&#x27;s Difference Engine No. 2</a></b><br>
@@ -51,6 +58,8 @@
 <sub>古希腊安提基特拉机械（Antikythera Mechanism）3D 交互复原，支持在海底出土残骸态、内部重建青铜齿轮组与天文历法表盘之间切换。</sub><br>
 <sub><a href="https://x.com/SamuelAlbanie/status/2123174406419828813">▶ 原帖视频</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://thtbee.github.io/waggles/kestrel-k1/"><img src="https://media.skillry.dev/gemini-4-argon/2110390964028330106/preview.608fd92657c6.webp" width="100%" alt="Kestrel K1 Futuristic Humanoid Robot"></a><br>
 <img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://thtbee.github.io/waggles/kestrel-k1/">Kestrel K1 Futuristic Humanoid Robot</a></b><br>
@@ -58,8 +67,6 @@
 <sub>结合 Three.js 与 Blender 迭代构建的未来派双足人形机器人交互检视器，支持全身装甲爆炸拆解视图与多种预设姿态切换，附在线试玩与源码。</sub><br>
 <sub><a href="https://thtbee.github.io/waggles/kestrel-k1/"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/thtbee_/status/2110390964028330106">▶ 原帖视频</a> · <a href="https://github.com/thtbee/waggles">📦 源码</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/SamuelAlbanie/status/2123174409284260270"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/posters/case-35-1-acc3f3a6f94a.jpg" width="100%" alt="3D Aerodynamic Visual Wind Tunnel"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/SamuelAlbanie/status/2123174409284260270">3D Aerodynamic Visual Wind Tunnel</a></b><br>
@@ -74,6 +81,8 @@
 <sub>支持旋翼倾斜盘、涡轴发动机舱与机身结构分层检视的交互式 3D 直升机工程查看器。</sub><br>
 <sub><a href="https://x.com/RoundtableSpace/status/2115794531136258115">▶ 原帖视频</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://seraphimserapis.github.io/Argon-18-Nitrogen-Pro-Demo/"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110041849767383472.webp" width="100%" alt="Argon 18 Nitrogen Pro Road Bike Demo"></a><br>
 <img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://seraphimserapis.github.io/Argon-18-Nitrogen-Pro-Demo/">Argon 18 Nitrogen Pro Road Bike Demo</a></b><br>
@@ -81,8 +90,6 @@
 <sub>碳纤维气动公路车 Argon 18 Nitrogen Pro 的交互式 3D 产品展示页，支持在线自由旋转检视车架几何与传动套件。</sub><br>
 <sub><a href="https://seraphimserapis.github.io/Argon-18-Nitrogen-Pro-Demo/"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/SeraAndroid/status/2110041849767383472">▶ 原帖视频</a> · <a href="https://github.com/SeraphimSerapis/Argon-18-Nitrogen-Pro-Demo">📦 源码</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/thebuggeddev/status/2123170821250400282"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2123170821250400282.webp" width="100%" alt="Robotic Quadruped Animated from Single Image"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/thebuggeddev/status/2123170821250400282">Robotic Quadruped Animated from Single Image</a></b><br>
@@ -97,6 +104,8 @@
 <sub>用 Gemini 4 Hydrogen 构建的可交互操控线粒体 ATP 合酶分子马达 3D 生物纳米机械模型，直观演示质子梯度驱动转子合成过程。</sub><br>
 <sub><a href="https://sidramiconi.com/atp-synthase/"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/SidraMiconi/status/2121745863827697687">▶ 原帖视频</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/thebuggeddev/status/2126004214560383328"><img src="https://pbs.twimg.com/amplify_video_thumb/2126003187874512896/img/S58idkTVvQHP2nlz.jpg" width="100%" alt="Mechanical Octopus with 135-Bone IK &amp; Cosserat Physics"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/thebuggeddev/status/2126004214560383328">Mechanical Octopus with 135-Bone IK &amp; Cosserat Physics</a></b><br>
@@ -104,8 +113,6 @@
 <sub>Gemini 4 Neon 在 Three.js WebGPU 中实现的硬核仿生机械章鱼：135 骨骼程序化绑定、地形自适应逆运动学（IK）、Cosserat 弹性杆游泳物理与 9 阶段触手抓取系统。</sub><br>
 <sub><a href="https://x.com/thebuggeddev/status/2126004214560383328">▶ 原帖视频</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/thebuggeddev/status/2127396006254006300"><img src="../assets/banner.svg" width="100%" alt="Interactive Zeitmaschine mechanical sim"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/thebuggeddev/status/2127396006254006300">Interactive Zeitmaschine mechanical sim</a></b><br>
@@ -120,6 +127,8 @@
 <sub>同一份 Three.js 简报交给 Carbon、Argon 和 Hydrogen：表内微距、旋转的玫瑰金陀飞轮框架，以及一张会胀缩的蓝钢游丝。</sub><br>
 <sub><a href="https://x.com/teddyaisi/status/2121786734124175574">▶ 原帖视频</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kimmonismus/status/2120940734090276969"><img src="../assets/banner.svg" width="100%" alt="VANTA CORE 可拆解装置"></a><br>
 <img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/kimmonismus/status/2120940734090276969">VANTA CORE 可拆解装置</a></b><br>
@@ -127,8 +136,6 @@
 <sub>虚构装置 VANTA CORE 的交互剖视：Three.js 材质加着色器驱动的核心，滑杆把六组部件拉开，方便逐层检视。</sub><br>
 <sub><a href="https://x.com/kimmonismus/status/2120940734090276969">▶ 原帖视频</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AI_Insta07/status/2121167304037642446"><img src="../assets/banner.svg" width="100%" alt="Exploded Butterfly"></a><br>
 <img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/AI_Insta07/status/2121167304037642446">Exploded Butterfly</a></b><br>
@@ -143,6 +150,8 @@
 <sub>使用 Gemini 4 Neon 驱动 Blender 5.3 构建的 1,232 零件保时捷 911 GT3 4.0L 水平对置六缸发动机逐层拆解动画，严格遵循 102×81.5mm 缸径冲程、138mm 钛合金连杆、双滚子正时链条与六独立节气门工程规格，在 720 帧内沿真实装配轴线完成爆炸展开。</sub><br>
 <sub><a href="https://x.com/Motion_Viz/status/2127393962034119006">▶ 原帖视频</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/alohaproxy/status/2122609183837049037"><img src="../assets/banner.svg" width="100%" alt="Sci-Fi Mech Assembling and Launching in Three.js"></a><br>
 <img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/alohaproxy/status/2122609183837049037">Sci-Fi Mech Assembling and Launching in Three.js</a></b><br>
@@ -150,11 +159,42 @@
 <sub>由 Gemini 4 Hydrogen 在 5 分钟内单次生成的 Three.js 电影级科幻机甲自组装升空动画：装甲模块逐件飞入咬合锁死、胸口反应堆充能点亮，随后伴随等离子推进尾焰与地面冲击波拔地冲天。</sub><br>
 <sub><a href="https://x.com/alohaproxy/status/2122609183837049037">▶ 原帖视频</a> · <a href="../prompts/community-prompts.md#hydrogen-sci-fi-mech-piece-by-piece-assembly-launch">📝 原版 Prompt (免费)</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/_AndrewBiernat/status/2123586091173413201"><img src="https://seo-single-frontend-1300249583.cos.ap-hongkong.myqcloud.com/artifacts/6c2ae26f052aebe4186329cb6a392e7d4fcb2eb6c81a91e481b8970cc405ff62/kit/neon-g024.webp" width="100%" alt="A 1968 Spectrometer Revisited"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/_AndrewBiernat/status/2123586091173413201">A 1968 Spectrometer Revisited</a></b><br>
+<sub><a href="https://x.com/_AndrewBiernat">@_AndrewBiernat</a> · <code>3D</code> <code>Blueprints</code> <code>Science Visualization</code></sub><br>
+<sub>作者将家人保存的 1968 年仪器图纸交给 Neon，把当年为 NASA 制造的光谱仪做成可交互的立体模型。</sub><br>
+<sub><a href="https://x.com/_AndrewBiernat/status/2123586091173413201">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/FiniYang/status/2122303514907214287"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2122303514907214287.webp" width="100%" alt="Steam Locomotive in 68 Parts"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/FiniYang/status/2122303514907214287">Steam Locomotive in 68 Parts</a></b><br>
+<sub><a href="https://x.com/FiniYang">@FiniYang</a> · <code>Three.js</code> <code>Exploded View</code> <code>Kinematics</code></sub><br>
+<sub>沿装配方向拆开蒸汽机车的 68 个程序化零件，观察连杆、阀动机构以及锅炉内的铜管。</sub><br>
+<sub><a href="https://x.com/FiniYang/status/2122303514907214287">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://sam1983aing.github.io/senna-800kg/"><img src="https://raw.githubusercontent.com/Sam1983Aing/senna-800kg/main/media/senna-hero.jpg" width="100%" alt="Senna 800KG"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://sam1983aing.github.io/senna-800kg/">Senna 800KG</a></b><br>
+<sub><a href="https://github.com/Sam1983Aing">@Sam1983Aing</a> · <code>Three.js</code> <code>Scroll Animation</code> <code>Automotive</code></sub><br>
+<sub>滚动页面让镜头沿风洞里的汽车移动，查看气流轨迹、透视车身并更换车漆。作者记录了 Argon 参与的首轮设计。</sub><br>
+<sub><a href="https://sam1983aing.github.io/senna-800kg/"><b>🕹️ 立即试玩</b></a> · <a href="https://github.com/Sam1983Aing/senna-800kg">📦 项目仓库</a> · <a href="https://github.com/Sam1983Aing/senna-800kg/tree/main/src">📦 源码</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/TheCodeOfJoel/status/2132471922067665281"><img src="https://pbs.twimg.com/amplify_video_thumb/2132380773382823936/img/p-qmTjZSE9Qhvsym.jpg" width="100%" alt="Bambu Station L One-Shot 3D Hardware Model &amp; Blender Animation"></a><br>
+<img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/TheCodeOfJoel/status/2132471922067665281">Bambu Station L One-Shot 3D Hardware Model &amp; Blender Animation</a></b><br>
+<sub><a href="https://x.com/TheCodeOfJoel">@TheCodeOfJoel</a> · <code>Blender</code> <code>Antigravity</code> <code>3D Modeling</code></sub><br>
+<sub>在 Antigravity 中驱动 Gemini 4 Carbon 仅凭参考照片在约 15 分钟内一次性完成 Bambu Station L 硬件工业建模与 Blender 机械开合动画渲染。</sub><br>
+<sub><a href="https://x.com/TheCodeOfJoel/status/2132471922067665281">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
 <a id="model-neon"></a>
-## Gemini 4 Neon 扩展视觉归档 (17)
+## Gemini 4 Neon 扩展视觉归档 (24)
 
 <table>
 <tr>
@@ -287,7 +327,59 @@
 <sub>使用 Gemini 4 Neon 零 Blender 依赖直接在浏览器中生成的交互式三维 V6 发动机总成剖视图，支持任意旋转审视六缸 V 型夹角活塞连杆、曲轴配重与顶置凸轮轴结构。</sub><br>
 <sub><a href="https://x.com/merccante/status/2130368791938838997">▶ 原帖视频</a></sub>
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a href="https://x.com/AI_Screening/status/2126263261515632967"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2126263261515632967.webp" width="100%" alt="Four-Stroke Engine Viewer"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/AI_Screening/status/2126263261515632967">Four-Stroke Engine Viewer</a></b><br>
+<sub><a href="https://x.com/AI_Screening">@AI_Screening</a> · <code>Three.js</code> <code>Mechanical Animation</code></sub><br>
+<sub>在 Three.js 交互模型中观察活塞往复运动和曲轴旋转如何配合完成四冲程循环。</sub><br>
+<sub><a href="https://x.com/AI_Screening/status/2126263261515632967">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/GoogleDeepMind/status/2125694207197110560"><img src="https://seo-single-frontend-1300249583.cos.ap-hongkong.myqcloud.com/artifacts/046e113e6989edbb406c9abf987cf2d057ca2dde27338337e7b56cde6c13c2a5/kit/neon-g053.webp" width="100%" alt="Arcade Chain Reaction"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/GoogleDeepMind/status/2125694207197110560">Arcade Chain Reaction</a></b><br>
+<sub><a href="https://x.com/GoogleDeepMind">@GoogleDeepMind</a> · <code>Physics</code> <code>Antigravity</code> <code>Lyria</code></sub><br>
+<sub>Google DeepMind 展示了一台设在八十年代街机厅里的连锁机关。弹球撞上缓冲器，接连点亮玻璃灯管。</sub><br>
+<sub><a href="https://x.com/GoogleDeepMind/status/2125694207197110560">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/srikanthvaluri/status/2125253560921358463"><img src="https://seo-single-frontend-1300249583.cos.ap-hongkong.myqcloud.com/artifacts/e626c17403c55a48967fa6c83b6bcc49504e6ae76cccbef5c65d6daa398ba177/kit/neon-g073.webp" width="100%" alt="Galaxy Z TriFold Unboxing"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/srikanthvaluri/status/2125253560921358463">Galaxy Z TriFold Unboxing</a></b><br>
+<sub><a href="https://x.com/srikanthvaluri">@srikanthvaluri</a> · <code>Single HTML</code> <code>Interaction</code> <code>Procedural Audio</code></sub><br>
+<sub>在单个 HTML 文件中抬起盒盖、揭开保护膜并展开手机的两道铰链，连拆封的声音也由代码生成。</sub><br>
+<sub><a href="https://x.com/srikanthvaluri/status/2125253560921358463">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://spite.github.io/codevember-2026/24/"><img src="https://raw.githubusercontent.com/spite/codevember-2026/main/screenshots/24.jpg" width="100%" alt="Codevember 24: Nest"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://spite.github.io/codevember-2026/24/">Codevember 24: Nest</a></b><br>
+<sub><a href="https://github.com/spite">@spite</a> · <code>Three.js</code> <code>Procedural Modeling</code> <code>SDF</code></sub><br>
+<sub>套娃沿接缝旋开，露出壁厚、内侧木纹和下一层娃娃。每次打开都能看到新的几何纹样。 Neon 负责初版，Opus 5.5 完成后续制作。</sub><br>
+<sub><a href="https://spite.github.io/codevember-2026/24/"><b>🕹️ 立即试玩</b></a> · <a href="https://github.com/spite/codevember-2026/blob/main/24/README.md">📦 项目仓库</a> · <a href="https://github.com/spite/codevember-2026/tree/main/24">📦 源码</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/srikanthvaluri/status/2123386204314124437"><img src="https://seo-single-frontend-1300249583.cos.ap-hongkong.myqcloud.com/artifacts/6c2ae26f052aebe4186329cb6a392e7d4fcb2eb6c81a91e481b8970cc405ff62/kit/neon-g030.webp" width="100%" alt="DualShock 4 from SVG to WebGL"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/srikanthvaluri/status/2123386204314124437">DualShock 4 from SVG to WebGL</a></b><br>
+<sub><a href="https://x.com/srikanthvaluri">@srikanthvaluri</a> · <code>SVG</code> <code>CSS</code> <code>WebGL</code></sub><br>
+<sub>从手柄矢量图和 CSS 动画开始，逐步改成带自定义着色器的原生 WebGL 三维展示。</sub><br>
+<sub><a href="https://x.com/srikanthvaluri/status/2123386204314124437">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/catmanyau/status/2123463914524393956"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2123463914524393956.webp" width="100%" alt="Quadruped Robot Dog With Railgun Recoil Dynamics"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/catmanyau/status/2123463914524393956">Quadruped Robot Dog With Railgun Recoil Dynamics</a></b><br>
+<sub><a href="https://x.com/catmanyau">@catmanyau</a> · <code>Three.js</code> <code>Kinematics</code> <code>Robotics</code></sub><br>
+<sub>基于 Three.js 渲染的四足机器狗搭载电磁轨道炮三维动力学模拟，展现步态支撑、炮塔瞄准与发射后坐力姿态恢复。</sub><br>
+<sub><a href="https://x.com/catmanyau/status/2123463914524393956">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/digitalxbunker/status/2126415514259816830"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2126415514259816830.webp" width="100%" alt="Procedural 3D Salvage Rifle &amp; Scrap Pistol Models"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/digitalxbunker/status/2126415514259816830">Procedural 3D Salvage Rifle &amp; Scrap Pistol Models</a></b><br>
+<sub><a href="https://x.com/digitalxbunker">@digitalxbunker</a> · <code>3D Modeling</code> <code>Hard Surface</code> <code>Props</code></sub><br>
+<sub>使用 Gemini 4 Neon 构建精细枪管散热护木、机匣铆钉与握把磨损材质的废土风 3D 废料步枪与废铁手枪硬表面模型。</sub><br>
+<sub><a href="https://x.com/digitalxbunker/status/2126415514259816830">▶ 原帖视频</a></sub>
+</td>
 </tr>
 </table>
 
@@ -394,7 +486,7 @@
 <div align="right"><a href="#top">↑ 返回顶部</a></div>
 
 <a id="model-hydrogen"></a>
-## Gemini 4 Hydrogen 扩展视觉归档 (4)
+## Gemini 4 Hydrogen 扩展视觉归档 (9)
 
 <table>
 <tr>
@@ -428,15 +520,50 @@
 <sub>Gemini 4 Hydrogen 在 Google AI Studio 中耗时 15 分钟零外部模型与零 HDRI 直出的 60fps 实时 Three.js 废土机器人场景，包含多层剥落铁锈程序化着色器、机身涂鸦贴花与 10 秒机械循环动作。</sub><br>
 <sub><a href="https://x.com/NotEnoughDash/status/2129304190069412327">▶ 原帖视频</a></sub>
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a href="https://x.com/seeedstudio/status/2126269810082206037"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2126269810082206037.webp" width="100%" alt="SO-101 Calibration Study"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/seeedstudio/status/2126269810082206037">SO-101 Calibration Study</a></b><br>
+<sub><a href="https://x.com/seeedstudio">@seeedstudio</a> · <code>Robotics</code> <code>Antigravity</code> <code>SO-101</code></sub><br>
+<sub>Seeed Studio 记录了 Hydrogen 与机器人插件配合的过程，镜头和终端并排展示机械臂运动与自动校准。</sub><br>
+<sub><a href="https://x.com/seeedstudio/status/2126269810082206037">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/dragono64v/status/2121994622511845677"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2121994622511845677.webp" width="100%" alt="Mechanical Butterfly"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/dragono64v/status/2121994622511845677">Mechanical Butterfly</a></b><br>
+<sub><a href="https://x.com/dragono64v">@dragono64v</a> · <code>Three.js</code> <code>Mechanical Design</code></sub><br>
+<sub>机械蝴蝶的翅膀由细长杆件和透明薄片组成，转动视角可以看清翼根和躯干的连接。</sub><br>
+<sub><a href="https://x.com/dragono64v/status/2121994622511845677">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/camperaigg/status/2121209712465297565"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2121209712465297565.webp" width="100%" alt="Mechanical Bird in Motion"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/camperaigg/status/2121209712465297565">Mechanical Bird in Motion</a></b><br>
+<sub><a href="https://x.com/camperaigg">@camperaigg</a> · <code>Three.js</code> <code>Kinematics</code></sub><br>
+<sub>通过近距离镜头观察机械鸟躯干、关节与翼面如何一起运动，整个模型在 Three.js 里搭建。</sub><br>
+<sub><a href="https://x.com/camperaigg/status/2121209712465297565">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/LuminaBench/status/2118646043902386503"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2118646043902386503.webp" width="100%" alt="Formula Car in Exploded View"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/LuminaBench/status/2118646043902386503">Formula Car in Exploded View</a></b><br>
+<sub><a href="https://x.com/LuminaBench">@LuminaBench</a> · <code>3D</code> <code>Exploded View</code> <code>Telemetry</code></sub><br>
+<sub>在同一演示里从驾驶视角切换到分解、透视和线框模式，并查看车速、油门及制动温度等读数。</sub><br>
+<sub><a href="https://x.com/LuminaBench/status/2118646043902386503">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/prayag_sonar/status/2128489963696410977"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2128489963696410977.webp" width="100%" alt="Transparent X-Ray Animations of Complex Mechanisms"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/prayag_sonar/status/2128489963696410977">Transparent X-Ray Animations of Complex Mechanisms</a></b><br>
+<sub><a href="https://x.com/prayag_sonar">@prayag_sonar</a> · <code>Three.js</code> <code>X-Ray Cutaway</code> <code>Kinematics</code></sub><br>
+<sub>由 Gemini 4 Hydrogen 生成的半透明外壳透视复杂机械内部齿轮传动与活塞连杆联动交互演示。</sub><br>
+<sub><a href="https://x.com/prayag_sonar/status/2128489963696410977">▶ 原帖视频</a></sub>
+</td>
 </tr>
 </table>
 
 <div align="right"><a href="#top">↑ 返回顶部</a></div>
 
 <a id="model-argon"></a>
-## Gemini 4 Argon 扩展视觉归档 (4)
+## Gemini 4 Argon 扩展视觉归档 (11)
 
 <table>
 <tr>
@@ -470,7 +597,59 @@
 <sub>在 Google AI Studio 中使用 Gemini 4 Argon 构建的交互式交通工具内部结构剖视演示。</sub><br>
 <sub><a href="https://ai.studio/apps/92c7aed2-b283-4c15-9857-7d8dd21a2755"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/fanxing321/status/2110050580886651250">▶ 原帖视频</a></sub>
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a href="https://x.com/CadX_Studio/status/2116991975169880277"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2116991975169880277.webp" width="100%" alt="Parametric Sunglasses in CAD"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/CadX_Studio/status/2116991975169880277">Parametric Sunglasses in CAD</a></b><br>
+<sub><a href="https://x.com/CadX_Studio">@CadX_Studio</a> · <code>CAD</code> <code>Parametric Modeling</code></sub><br>
+<sub>在 CadXStudio 中把一段文字变成可编辑的三维眼镜，镜片、镜架和铰链分别保留参数。</sub><br>
+<sub><a href="https://x.com/CadX_Studio/status/2116991975169880277">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/vamsibatchuk/status/2112675646606356605"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2112675646606356605.webp" width="100%" alt="Six Animated Technical Diagrams"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/vamsibatchuk/status/2112675646606356605">Six Animated Technical Diagrams</a></b><br>
+<sub><a href="https://x.com/vamsibatchuk">@vamsibatchuk</a> · <code>Single HTML</code> <code>Technical Illustration</code></sub><br>
+<sub>作者给 Argon 加入 ColorFigures 技能，生成六份独立的 HTML 动态图解，其中一份展示咖啡机内部构造。</sub><br>
+<sub><a href="https://x.com/vamsibatchuk/status/2112675646606356605">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/GeekCatX/status/2111126153406849494"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2111126153406849494.webp" width="100%" alt="A Wooden Walking Ox"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/GeekCatX/status/2111126153406849494">A Wooden Walking Ox</a></b><br>
+<sub><a href="https://x.com/GeekCatX">@GeekCatX</a> · <code>3D</code> <code>Mechanical Design</code></sub><br>
+<sub>把木牛流马的平面概念图转成立体机械模型，侧面的连杆和足部结构可以从不同角度观察。</sub><br>
+<sub><a href="https://x.com/GeekCatX/status/2111126153406849494">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Yarilo7brigada/status/2110429931314503852"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110429931314503852.webp" width="100%" alt="1939 GMC Pickup Field Guide"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/Yarilo7brigada/status/2110429931314503852">1939 GMC Pickup Field Guide</a></b><br>
+<sub><a href="https://x.com/Yarilo7brigada">@Yarilo7brigada</a> · <code>3D Viewer</code> <code>Automotive</code> <code>Technical Illustration</code></sub><br>
+<sub>把有凹痕和锈迹的皮卡模型放进老式技术手册界面，实物视角与旁边的线稿互相补充。</sub><br>
+<sub><a href="https://x.com/Yarilo7brigada/status/2110429931314503852">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/OsoneHiroyuki/status/2110342050621407399"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110342050621407399.webp" width="100%" alt="A Humanoid Picks Up a Bottle"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/OsoneHiroyuki/status/2110342050621407399">A Humanoid Picks Up a Bottle</a></b><br>
+<sub><a href="https://x.com/OsoneHiroyuki">@OsoneHiroyuki</a> · <code>Robotics</code> <code>Computer Vision</code></sub><br>
+<sub>视频记录宇树 G1 机器人根据视觉输入拾取塑料瓶的过程，展示从识别目标到执行抓取的衔接。</sub><br>
+<sub><a href="https://x.com/OsoneHiroyuki/status/2110342050621407399">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/luellamech/status/2110310573762130387"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110310573762130387.webp" width="100%" alt="Humanoid Robot Cornhole Throw Physics Simulation"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/luellamech/status/2110310573762130387">Humanoid Robot Cornhole Throw Physics Simulation</a></b><br>
+<sub><a href="https://x.com/luellamech">@luellamech</a> · <code>Robotics</code> <code>Physics Sim</code> <code>3D</code></sub><br>
+<sub>双足人形机器人投掷沙包（Cornhole）全身逆运动学挥臂轨迹与沙包滑板入洞物理仿真。</sub><br>
+<sub><a href="https://x.com/luellamech/status/2110310573762130387">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/thebuggeddev/status/2115425928503550344"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2115425928503550344.webp" width="100%" alt="Procedural 3D Mechanical Spider Turret From Single Image"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/thebuggeddev/status/2115425928503550344">Procedural 3D Mechanical Spider Turret From Single Image</a></b><br>
+<sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · <code>Three.js</code> <code>Procedural Mech</code> <code>IK</code></sub><br>
+<sub>仅参考单张概念图，由 Gemini 4 Argon 用纯代码生成的六足机械蜘蛛炮塔三维模型与多关节步态。</sub><br>
+<sub><a href="https://x.com/thebuggeddev/status/2115425928503550344">▶ 原帖视频</a></sub>
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

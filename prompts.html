@@ -244,7 +244,7 @@
     <div class="wrap nav">
       <a class="brand" id="navBrand" href="index.html">✦ Awesome Gemini 4</a>
       <nav class="nav-links" id="mainNav" aria-label="Primary navigation">
-        <a href="index.html" id="navGalleryCount">🕹️ Web Gallery (973)</a>
+        <a href="index.html" id="navGalleryCount">🕹️ Web Gallery</a>
         <a href="prompts/community-prompts.md" data-md-path="prompts/community-prompts.md" id="navFreeCount">📝 Verbatim Prompts (224)</a>
         <a href="docs/prompt-playbook.md" data-md-path="docs/prompt-playbook.md" id="navPlaybookDoc">🛠️ Prompt Templates</a>
         <button type="button" class="lang-switch" id="btnLangToggle" aria-label="切换为简体中文" title="切换为简体中文">🌐 中文</button>
@@ -321,7 +321,7 @@
     <div class="free-banner" id="pitchFreeBanner"></div>
   </main>
 
-  <script src="data/teasers.js?v=2.2"></script>
+  <script src="data/teasers.js?v=20261214"></script>
   <script>
     (function () {
       document.addEventListener("error", (e) => {
@@ -398,7 +398,7 @@
 
       const keys = Array.from(teaserMap.keys());
       const totalTeasers = keys.length || 220;
-      const totalCases = DATA.total_cases || (DATA.cases && DATA.cases.length) || 973;
+      const totalCases = DATA.total_cases ?? window.AWESOME_GEMINI_DATA?.cases?.length ?? "—";
       const freeCnt = DATA.free_prompt_count || Object.keys(DATA.prompts || {}).length || freeTitleMap.size || 224;
       const freeDistinct = DATA.free_prompt_distinct_count || freeCnt;
 

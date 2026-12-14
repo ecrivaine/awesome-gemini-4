@@ -1,19 +1,26 @@
 <a id="top"></a>
 # 🎬 SVG 矢量、动态图形与代码短片 (SVG, Motion Graphics & Code Films)
 
-> 精密交互式 SVG 矢量绘图、无缝循环运动学动画、动态排版 Showreel，以及确定性 60fps 音画同步代码电影。 共收录 **117** 个视觉卡片（精选代表作 10 个，扩展归档 107 个）。
+> 精密交互式 SVG 矢量绘图、无缝循环运动学动画、动态排版 Showreel，以及确定性 60fps 音画同步代码电影。 共收录 **156** 个视觉卡片（精选代表作 12 个，扩展归档 144 个）。
 
 [← English Home (README.md)](../README.md) · [🇨🇳 中文主页 (README.zh-CN.md)](../README.zh-CN.md) · [🌐 打开交互式检索画廊](https://ecrivaine.github.io/awesome-gemini-4/index.html) · [🕹️ 在线可玩画廊](playable-demos.md) · [🤖 按模型索引](by-model.md)
 
 ## 快速跳转
 
-[⭐ 精选代表作 (10)](#featured) · [Gemini 4 Neon (30)](#model-neon) · [Gemini 4 Carbon (59)](#model-carbon) · [Gemini 4 Hydrogen (4)](#model-hydrogen) · [Gemini 4 Argon (14)](#model-argon)
+[⭐ 精选代表作 (12)](#featured) · [Gemini 4 Neon (59)](#model-neon) · [Gemini 4 Carbon (59)](#model-carbon) · [Gemini 4 Hydrogen (8)](#model-hydrogen) · [Gemini 4 Argon (18)](#model-argon)
 
 <a id="featured"></a>
 ## ⭐ 精选代表作 (Featured Highlights)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/itsfazley/status/2130232918354358637"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2130232918354358637.webp" width="100%" alt="Midnight Viaduct in ASCII"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/itsfazley/status/2130232918354358637">Midnight Viaduct in ASCII</a></b><br>
+<sub><a href="https://x.com/itsfazley">@itsfazley</a> · <code>Canvas</code> <code>ASCII</code> <code>Single HTML</code></sub><br>
+<sub>深夜的蒸汽机车驶过石拱桥。单个 Canvas 用字符画出车灯光束、转动的连杆和水面倒影。</sub><br>
+<sub><a href="https://x.com/itsfazley/status/2130232918354358637">▶ 原帖视频</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/IamEmily2050/status/2120605361615073681"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2120605361615073681.webp" width="100%" alt="Nocturne in D Minor — 3-Min 60fps Violin Concert Film"></a><br>
 <img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/IamEmily2050/status/2120605361615073681">Nocturne in D Minor — 3-Min 60fps Violin Concert Film</a></b><br>
@@ -28,6 +35,8 @@
 <sub>纯原生 JavaScript 编写的济慈名诗《秋颂》（*To Autumn*）诗意粒子与手绘笔触动态视觉化作品（由 @vamsibatchuk 发帖分享并致谢创作者 @GeokenAI）。</sub><br>
 <sub><a href="https://x.com/vamsibatchuk/status/2123170948568535488">▶ 原帖视频</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://ai.studio/apps/222fea70-e8f5-4ab6-8fbc-4977978a415d"><img src="https://media.skillry.dev/gemini-4-argon/2110049836204687857/preview.dbcb7a4b27f7.webp" width="100%" alt="Disney 3D Animation Principles 8s Seamless Loop"></a><br>
 <img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://ai.studio/apps/222fea70-e8f5-4ab6-8fbc-4977978a415d">Disney 3D Animation Principles 8s Seamless Loop</a></b><br>
@@ -35,8 +44,6 @@
 <sub>单 HTML 演绎挤压拉伸、预备动作、跟随重叠等经典动画十二法则的 8 秒无缝循环 3D 短片，附在线预览与 4,200 字完整分镜 Prompt。</sub><br>
 <sub><a href="https://ai.studio/apps/222fea70-e8f5-4ab6-8fbc-4977978a415d"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/fanxing321/status/2110049836204687857">▶ 原帖视频</a> · <a href="../prompts/community-prompts.md#3d-animation-principles-loop">📝 原版 Prompt (免费)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/xiaolinnihao/status/2110139482091741428"><img src="https://media.skillry.dev/gemini-4-argon/2110139482091741428/preview.57e7ab1ec188.webp" width="100%" alt="Deep-Sea Octopus Reel-to-Reel Tape DJ"></a><br>
 <img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/xiaolinnihao/status/2110139482091741428">Deep-Sea Octopus Reel-to-Reel Tape DJ</a></b><br>
@@ -51,6 +58,8 @@
 <sub>纯代码生成的连续数量级微距推进动画：从书房桌面一路潜入 MacBook 内部 M4 芯片晶体管、原子核直至夸克尺度，支持在线观看。</sub><br>
 <sub><a href="https://ai.studio/apps/9c035576-7c25-4f44-8d2d-99d99a306f20"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/fanxing321/status/2110054004650852659">▶ 原帖视频</a> · <a href="../prompts/community-prompts.md#room-to-quark-zoom">📝 原版 Prompt (免费)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/dummerspast39/status/2112999200472596959"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2112999200472596959.webp" width="100%" alt="Photorealistic Cola Can Vector SVG"></a><br>
 <img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/dummerspast39/status/2112999200472596959">Photorealistic Cola Can Vector SVG</a></b><br>
@@ -58,8 +67,6 @@
 <sub>纯内联 SVG 矢量渐变与高光路径绘制的写实金属易拉罐，展示 Gemini 4 Carbon 在复杂贝塞尔曲线与高光过渡上的惊人精度。</sub><br>
 <sub><a href="https://x.com/dummerspast39/status/2112999200472596959">▶ 原帖视频</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/marcthecreatorr/status/2112894985267761333"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-carbon-guide-and-use-cases/posters/2112894899636862976-279e5a90cd0e.jpg" width="100%" alt="Interactive PS5 DualSense Controller SVG"></a><br>
 <img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/marcthecreatorr/status/2112894985267761333">Interactive PS5 DualSense Controller SVG</a></b><br>
@@ -74,6 +81,8 @@
 <sub>随页面滚动驱动平坦纸张实时折叠变形为纸船、蝴蝶与鲸鱼等立体折纸造型的交互式创意轮播网页。</sub><br>
 <sub><a href="https://x.com/thebuggeddev/status/2124916161083314420">▶ 原帖视频</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/leo114119/status/2115823149849714738"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2115823149849714738.webp" width="100%" alt="15-Second Pure SVG Motion Design Showreel"></a><br>
 <img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/leo114119/status/2115823149849714738">15-Second Pure SVG Motion Design Showreel</a></b><br>
@@ -81,8 +90,6 @@
 <sub>100% 纯 SVG 生成的 15 秒高密度几何转场与动态排版作品集短片（Showreel），附激发模型极限表现力的简短 Prompt。</sub><br>
 <sub><a href="https://x.com/leo114119/status/2115823149849714738">▶ 原帖视频</a> · <a href="../prompts/community-prompts.md#showreel-15s-motion-design">📝 原版 Prompt (免费)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://share.gemini.google/imypiaPVQtWm"><img src="https://media.skillry.dev/gemini-4-argon/2110223926974640423/preview.788974015e1a.webp" width="100%" alt="Pelican Driving a Convertible Sports Car SVG"></a><br>
 <img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://share.gemini.google/imypiaPVQtWm">Pelican Driving a Convertible Sports Car SVG</a></b><br>
@@ -90,13 +97,18 @@
 <sub>趣味升级版鹈鹕测试：单文件 SVG 绘制戴墨镜鹈鹕驾驶敞篷跑车疾驰的流畅循环 2D 动画，附 Gemini Share 在线链接。</sub><br>
 <sub><a href="https://share.gemini.google/imypiaPVQtWm"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/suandao_island/status/2110223926974640423">▶ 原帖视频</a> · <a href="../prompts/community-prompts.md#argon-pelican-sports-car-svg">📝 原版 Prompt (免费)</a></sub>
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a href="https://www.rege-dev.xyz/lab/word-fold"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2112082421063819273.webp" width="100%" alt="Word Fold"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://www.rege-dev.xyz/lab/word-fold">Word Fold</a></b><br>
+<sub><a href="https://x.com/rege_dev">@rege_dev</a> · <code>Kinetic Typography</code> <code>Motion Design</code></sub><br>
+<sub>把文字折叠、翻转和展开做成连续的动态排版试验。作者的实验页附有动画文件和配套技能。</sub><br>
+<sub><a href="https://www.rege-dev.xyz/lab/word-fold"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/rege_dev/status/2112082421063819273">▶ 原帖视频</a></sub>
+</td>
 </tr>
 </table>
 
 <a id="model-neon"></a>
-## Gemini 4 Neon 扩展视觉归档 (30)
+## Gemini 4 Neon 扩展视觉归档 (59)
 
 <table>
 <tr>
@@ -329,6 +341,230 @@
 <sub><a href="https://x.com/chetaslua/status/2128800489404051899">▶ 原帖视频</a></sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/paojiaofty/status/2130106239808077867"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2130106239808077867.webp" width="100%" alt="OneTake UI Film"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/paojiaofty/status/2130106239808077867">OneTake UI Film</a></b><br>
+<sub><a href="https://x.com/paojiaofty">@paojiaofty</a> · <code>HTML</code> <code>Motion Design</code> <code>UI</code></sub><br>
+<sub>把应用界面重建为 HTML，让镜头连续穿过不同页面，串成一镜到底的产品短片。</sub><br>
+<sub><a href="https://x.com/paojiaofty/status/2130106239808077867">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/momotomo1/status/2129923738271715383"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2129923738271715383.webp" width="100%" alt="Sharing Earbuds"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/momotomo1/status/2129923738271715383">Sharing Earbuds</a></b><br>
+<sub><a href="https://x.com/momotomo1">@momotomo1</a> · <code>Music Video</code> <code>CG</code> <code>Suno</code></sub><br>
+<sub>日语原创歌曲《イヤホンはんぶんこ》的配乐、插画与剪辑分别制作，Neon 为这支三分钟音乐短片绘制背景 CG。</sub><br>
+<sub><a href="https://x.com/momotomo1/status/2129923738271715383">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/chetaslua/status/2129901556812435675"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2129901556812435675.webp" width="100%" alt="An Eye Made of Words"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/chetaslua/status/2129901556812435675">An Eye Made of Words</a></b><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · <code>Typography</code> <code>Generative Art</code></sub><br>
+<sub>密密麻麻的字词沿曲面排列，汇成眼睛的轮廓和虹膜。整个镜头由代码驱动。</sub><br>
+<sub><a href="https://x.com/chetaslua/status/2129901556812435675">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/wolframs91/status/2129887119552463131"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2129887119552463131.webp" width="100%" alt="Lollercopter in the Terminal"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/wolframs91/status/2129887119552463131">Lollercopter in the Terminal</a></b><br>
+<sub><a href="https://x.com/wolframs91">@wolframs91</a> · <code>Terminal</code> <code>ASCII</code></sub><br>
+<sub>彩色字符在终端里拼成一架直升机，靠逐行刷新的文字表现旋翼运动。</sub><br>
+<sub><a href="https://x.com/wolframs91/status/2129887119552463131">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/happy_place247/status/2128429149349921117"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2128429149349921117.webp" width="100%" alt="Two Fictional Brand Idents"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/happy_place247/status/2128429149349921117">Two Fictional Brand Idents</a></b><br>
+<sub><a href="https://x.com/happy_place247">@happy_place247</a> · <code>Motion Design</code> <code>Branding</code></sub><br>
+<sub>同一作者为两个虚构品牌制作动态标识，对照文字入场、图形变化和配色如何传递不同个性。</sub><br>
+<sub><a href="https://x.com/happy_place247/status/2128429149349921117">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/aChow_hz/status/2127775283122262350"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2127775283122262350.webp" width="100%" alt="Sixteen Motion Studies"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/aChow_hz/status/2127775283122262350">Sixteen Motion Studies</a></b><br>
+<sub><a href="https://x.com/aChow_hz">@aChow_hz</a> · <code>Motion Design</code> <code>Antigravity</code></sub><br>
+<sub>把十六段动效放进同一块分屏画布，展示作者用 Antigravity 与 Neon 组织本地动画制作的过程。</sub><br>
+<sub><a href="https://x.com/aChow_hz/status/2127775283122262350">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/marktechson/status/2127555324974690492"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2127555324974690492.webp" width="100%" alt="Orbit Motion Study"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/marktechson/status/2127555324974690492">Orbit Motion Study</a></b><br>
+<sub><a href="https://x.com/marktechson">@marktechson</a> · <code>Canvas</code> <code>CSS</code> <code>JavaScript</code></sub><br>
+<sub>用 Canvas、CSS 和 JavaScript 编排圆环与轨道的运动，展示几何形状如何围绕固定中心变化。</sub><br>
+<sub><a href="https://x.com/marktechson/status/2127555324974690492">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/smithstephen/status/2127219655576334551"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2127219655576334551.webp" width="100%" alt="A Blender Holiday Greeting"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/smithstephen/status/2127219655576334551">A Blender Holiday Greeting</a></b><br>
+<sub><a href="https://x.com/smithstephen">@smithstephen</a> · <code>Blender</code> <code>FFmpeg</code> <code>Animation</code></sub><br>
+<sub>从住宅外景开始的节日动画，由 Neon 和 Fable 5.2 共同参与制作，结合 Blender 渲染与 FFmpeg 剪辑。</sub><br>
+<sub><a href="https://x.com/smithstephen/status/2127219655576334551">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/capythanh/status/2127072003312271627"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2127072003312271627.webp" width="100%" alt="Upcoming Events in Motion"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/capythanh/status/2127072003312271627">Upcoming Events in Motion</a></b><br>
+<sub><a href="https://x.com/capythanh">@capythanh</a> · <code>Remotion</code> <code>UI</code> <code>Sound Design</code></sub><br>
+<sub>用 Remotion 制作活动日历的新界面演示，Neon 同时生成转场和音效。</sub><br>
+<sub><a href="https://x.com/capythanh/status/2127072003312271627">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/7998l201/status/2126863121629188381"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2126863121629188381.webp" width="100%" alt="Four Ways to Animate an Aurora Launch"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/7998l201/status/2126863121629188381">Four Ways to Animate an Aurora Launch</a></b><br>
+<sub><a href="https://x.com/7998l201">@7998l201</a> · <code>Python</code> <code>Motion Canvas</code> <code>Animation</code></sub><br>
+<sub>同一段雪山极光与升空镜头用四套引擎编排，画面从数学曲线切换到二维图形与立体场景。</sub><br>
+<sub><a href="https://x.com/7998l201/status/2126863121629188381">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/7998l201/status/2126683019323031722"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2126683019323031722.webp" width="100%" alt="Motion Canvas Tutorial in Motion"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/7998l201/status/2126683019323031722">Motion Canvas Tutorial in Motion</a></b><br>
+<sub><a href="https://x.com/7998l201">@7998l201</a> · <code>Motion Canvas</code> <code>TypeScript</code></sub><br>
+<sub>把一篇介绍代码视频制作方法的中文文章编成宽屏动画，使用 TypeScript 控制二维文字与图形。</sub><br>
+<sub><a href="https://x.com/7998l201/status/2126683019323031722">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/7998l201/status/2126577175243403591"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2126577175243403591.webp" width="100%" alt="One Theme in Four Renderers"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/7998l201/status/2126577175243403591">One Theme in Four Renderers</a></b><br>
+<sub><a href="https://x.com/7998l201">@7998l201</a> · <code>Three.js</code> <code>Python</code> <code>Motion Canvas</code></sub><br>
+<sub>同一主题分别做成 Three.js 粒子星系、Python 频谱、Motion Canvas 矢量动画和 Blender 光追画面，四格同步播放。</sub><br>
+<sub><a href="https://x.com/7998l201/status/2126577175243403591">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Ali_F_Dev/status/2126501833455907223"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2126501833455907223.webp" width="100%" alt="Barnaby’s Christmas Hearth"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/Ali_F_Dev/status/2126501833455907223">Barnaby’s Christmas Hearth</a></b><br>
+<sub><a href="https://x.com/Ali_F_Dev">@Ali_F_Dev</a> · <code>Cel Animation</code> <code>Antigravity</code></sub><br>
+<sub>作者用 Neon 编写圣诞卡通短片，在积雪的村庄里试验 Antigravity 插件的传统赛璐璐动画模式。</sub><br>
+<sub><a href="https://x.com/Ali_F_Dev/status/2126501833455907223">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/tshikimi/status/2126481245731438965"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2126481245731438965.webp" width="100%" alt="Fading in the Morning Light"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/tshikimi/status/2126481245731438965">Fading in the Morning Light</a></b><br>
+<sub><a href="https://x.com/tshikimi">@tshikimi</a> · <code>Lyric Video</code> <code>Motion Design</code></sub><br>
+<sub>一支围绕梦中故友的歌词短片。作者与 Neon 共同导演，动态文字和图形由 Opus 5.5 制作。</sub><br>
+<sub><a href="https://x.com/tshikimi/status/2126481245731438965">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/SahilPanhotra/status/2125962636122784238"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2125962636122784238.webp" width="100%" alt="The Runaway Progress Bar"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/SahilPanhotra/status/2125962636122784238">The Runaway Progress Bar</a></b><br>
+<sub><a href="https://x.com/SahilPanhotra">@SahilPanhotra</a> · <code>Single HTML</code> <code>Procedural Audio</code></sub><br>
+<sub>进度条长出六条腿跑掉，路由器接手了故事。一个 HTML 文件同时生成桌面动画和合成音效。</sub><br>
+<sub><a href="https://x.com/SahilPanhotra/status/2125962636122784238">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/SKaleworks/status/2125703839424917514"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2125703839424917514.webp" width="100%" alt="An Ancient Visitor Looks at Today"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/SKaleworks/status/2125703839424917514">An Ancient Visitor Looks at Today</a></b><br>
+<sub><a href="https://x.com/SKaleworks">@SKaleworks</a> · <code>Animation Engine</code> <code>Antigravity</code></sub><br>
+<sub>自制动画引擎用轮廓和文字讨论一个问题：古人看到现代发明时，会更惊讶于装置本身还是它的原理？</sub><br>
+<sub><a href="https://x.com/SKaleworks/status/2125703839424917514">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/omidaziz/status/2125665118273077607"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2125665118273077607.webp" width="100%" alt="Blocking a Volleyball Rally"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/omidaziz/status/2125665118273077607">Blocking a Volleyball Rally</a></b><br>
+<sub><a href="https://x.com/omidaziz">@omidaziz</a> · <code>3D Previsualization</code> <code>Seedance</code></sub><br>
+<sub>先让 Neon 用代码安排排球来回、人物动作与机位，再交给 Seedance 生成成片。上下分屏保留原始三维预演。</sub><br>
+<sub><a href="https://x.com/omidaziz/status/2125665118273077607">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/HarshithLucky3/status/2125580654100316333"><img src="https://seo-single-frontend-1300249583.cos.ap-hongkong.myqcloud.com/artifacts/d897e92d3665b69e69e0a8560d0ea1bba746d109e40dc770068750bf47bb1e77/kit/gm-neon-n028.webp" width="100%" alt="The Invisible Artist"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/HarshithLucky3/status/2125580654100316333">The Invisible Artist</a></b><br>
+<sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · <code>Blender</code> <code>Short Film</code></sub><br>
+<sub>九十秒 Blender 短片把镜头放进一间空工作室，靠桌上的工具、屏幕和窗外光线暗示创作者的存在。</sub><br>
+<sub><a href="https://x.com/HarshithLucky3/status/2125580654100316333">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Motion_Viz/status/2125301927143723319"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2125301927143723319.webp" width="100%" alt="Matching a Train Shot in Blender"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/Motion_Viz/status/2125301927143723319">Matching a Train Shot in Blender</a></b><br>
+<sub><a href="https://x.com/Motion_Viz">@Motion_Viz</a> · <code>Blender</code> <code>MCP</code> <code>Previsualization</code></sub><br>
+<sub>把成片和 Blender 视口并排展示，比较同一车厢镜头中的透视、构图和运动。</sub><br>
+<sub><a href="https://x.com/Motion_Viz/status/2125301927143723319">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shanyanggm/status/2124510501447311401"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2124510501447311401.webp" width="100%" alt="A History Short in Two Languages"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/shanyanggm/status/2124510501447311401">A History Short in Two Languages</a></b><br>
+<sub><a href="https://x.com/shanyanggm">@shanyanggm</a> · <code>Motion Design</code> <code>ElevenLabs</code></sub><br>
+<sub>同一套动画流程分别生成英语和粤语历史短片，配音与卡通人物、地图和字幕一起推进叙事。</sub><br>
+<sub><a href="https://x.com/shanyanggm/status/2124510501447311401">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/CodeByNZ/status/2124048415718007093"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2124048415718007093.webp" width="100%" alt="Origami in Motion"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/CodeByNZ/status/2124048415718007093">Origami in Motion</a></b><br>
+<sub><a href="https://x.com/CodeByNZ">@CodeByNZ</a> · <code>Origami</code> <code>Motion Design</code></sub><br>
+<sub>一张白纸在暗色背景上收拢、翻折，折痕投下细小的阴影，让观众看清纸面朝向的变化。</sub><br>
+<sub><a href="https://x.com/CodeByNZ/status/2124048415718007093">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/xpcharan/status/2123819510813868235"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2123819510813868235.webp" width="100%" alt="Solstice"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/xpcharan/status/2123819510813868235">Solstice</a></b><br>
+<sub><a href="https://x.com/xpcharan">@xpcharan</a> · <code>Code Film</code> <code>Generative Audio</code></sub><br>
+<sub>作者让 Neon 自选主题、写动画代码并制作音乐。短片用极简的圆与线表现光线和时间的变化。</sub><br>
+<sub><a href="https://x.com/xpcharan/status/2123819510813868235">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/fofrAI/status/2123421426606866449"><img src="https://seo-single-frontend-1300249583.cos.ap-hongkong.myqcloud.com/artifacts/d897e92d3665b69e69e0a8560d0ea1bba746d109e40dc770068750bf47bb1e77/kit/gm-neon-n009.webp" width="100%" alt="Monstera Takes a Walk"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/fofrAI/status/2123421426606866449">Monstera Takes a Walk</a></b><br>
+<sub><a href="https://x.com/fofrAI">@fofrAI</a> · <code>Character Animation</code> <code>Pixel Art</code></sub><br>
+<sub>作者把龟背竹拟成小角色，让它用叶片迈步、跳跃和挥手，观察植物形态如何变成肢体动作。</sub><br>
+<sub><a href="https://x.com/fofrAI/status/2123421426606866449">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Givancai/status/2123189264074633706"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2123189264074633706.webp" width="100%" alt="Neon at 120 BPM"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/Givancai/status/2123189264074633706">Neon at 120 BPM</a></b><br>
+<sub><a href="https://x.com/Givancai">@Givancai</a> · <code>Remotion</code> <code>SVG</code> <code>Python</code></sub><br>
+<sub>React 和 SVG 负责动态画面，Python 合成每分钟 120 拍的音乐与碰撞音效，最后由 Remotion 对齐节拍。</sub><br>
+<sub><a href="https://x.com/Givancai/status/2123189264074633706">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/srikanthvaluri/status/2123181843835207955"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2123181843835207955.webp" width="100%" alt="The Cycling Red Fox"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/srikanthvaluri/status/2123181843835207955">The Cycling Red Fox</a></b><br>
+<sub><a href="https://x.com/srikanthvaluri">@srikanthvaluri</a> · <code>SVG</code> <code>Animation</code></sub><br>
+<sub>红狐狸骑车穿过起伏的山丘。矢量动画将车轮、踩踏动作和向后移动的景物组合在一起。</sub><br>
+<sub><a href="https://x.com/srikanthvaluri/status/2123181843835207955">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Inmerson/status/2123181538544374002"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2123181538544374002.webp" width="100%" alt="Siamese Cat by the Window"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/Inmerson/status/2123181538544374002">Siamese Cat by the Window</a></b><br>
+<sub><a href="https://x.com/Inmerson">@Inmerson</a> · <code>SVG</code> <code>Illustration</code></sub><br>
+<sub>月色从窗外照进室内，暹罗猫坐在盆栽与烛光之间。整个场景用 SVG 绘制。</sub><br>
+<sub><a href="https://x.com/Inmerson/status/2123181538544374002">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Inmerson/status/2123180572784640063"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2123180572784640063.webp" width="100%" alt="Vice City in Vector Light"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/Inmerson/status/2123180572784640063">Vice City in Vector Light</a></b><br>
+<sub><a href="https://x.com/Inmerson">@Inmerson</a> · <code>SVG</code> <code>AI Studio</code></sub><br>
+<sub>紫红色天空、棕榈树和汽车尾灯构成一幅纵深街景，作者在 AI Studio 中用 SVG 完成。</sub><br>
+<sub><a href="https://x.com/Inmerson/status/2123180572784640063">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/srikanthvaluri/status/2123168004175462796"><img src="https://seo-single-frontend-1300249583.cos.ap-hongkong.myqcloud.com/artifacts/e626c17403c55a48967fa6c83b6bcc49504e6ae76cccbef5c65d6daa398ba177/kit/neon-g080.webp" width="100%" alt="Sails at Sunset"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/srikanthvaluri/status/2123168004175462796">Sails at Sunset</a></b><br>
+<sub><a href="https://x.com/srikanthvaluri">@srikanthvaluri</a> · <code>SVG</code> <code>Antigravity</code></sub><br>
+<sub>SVG 画出落日下的多桅帆船，船身和太阳的倒影被波纹分成一段段色带。</sub><br>
+<sub><a href="https://x.com/srikanthvaluri/status/2123168004175462796">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/teddyaisi/status/2128496526779728055"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2128496526779728055.webp" width="100%" alt="Atmospheric Horror Short Film Rendered in Three.js"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/teddyaisi/status/2128496526779728055">Atmospheric Horror Short Film Rendered in Three.js</a></b><br>
+<sub><a href="https://x.com/teddyaisi">@teddyaisi</a> · <code>Three.js</code> <code>Code Film</code> <code>Lighting</code></sub><br>
+<sub>完全在 Three.js 中用代码编排昏暗走廊频闪灯光、镜头呼吸感与压迫氛围音效的日式恐怖短片。</sub><br>
+<sub><a href="https://x.com/teddyaisi/status/2128496526779728055">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <div align="right"><a href="#top">↑ 返回顶部</a></div>
@@ -396,7 +632,7 @@
 <img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/IamEmily2050/status/2120716006884786498">Solo piano concert film rendered in Three.js</a></b><br>
 <sub><a href="https://x.com/IamEmily2050">@IamEmily2050</a> · <code>Three.js</code> <code>Web Audio</code></sub><br>
 <sub>Three.js实时渲染独奏钢琴音乐会影片（Gemini 4 Carbon 生成）。</sub><br>
-<sub><a href="https://x.com/IamEmily2050/status/2120716006884786498">▶ 原帖视频</a></sub>
+<sub><a href="https://x.com/IamEmily2050/status/2120716006884786498">▶ 原帖视频</a> · <a href="../prompts/community-prompts.md#carbon-solo-piano-concert-film-rendered-in-three-js">📝 原版 Prompt (免费)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Inmerson/status/2114276034527056089"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2114276034527056089.webp" width="100%" alt="Animated SVG movie of Le Pélican de Paris"></a><br>
@@ -458,7 +694,7 @@
 <img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/leo114119/status/2117142662100754825">A dynamic motion design showreel in SVG</a></b><br>
 <sub><a href="https://x.com/leo114119">@leo114119</a> · <code>SVG</code></sub><br>
 <sub>SVG动态设计展示短片，由 Gemini 4 Carbon 纯代码生成。</sub><br>
-<sub><a href="https://x.com/leo114119/status/2117142662100754825">▶ 原帖视频</a></sub>
+<sub><a href="https://x.com/leo114119/status/2117142662100754825">▶ 原帖视频</a> · <a href="../prompts/community-prompts.md#carbon-a-dynamic-motion-design-showreel-in-svg">📝 原版 Prompt (免费)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/pipeline_os/status/2117624981521592790"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2117624981521592790.webp" width="100%" alt="Code-generated video by Gemini 4 Carbon"></a><br>
@@ -796,7 +1032,7 @@
 <div align="right"><a href="#top">↑ 返回顶部</a></div>
 
 <a id="model-hydrogen"></a>
-## Gemini 4 Hydrogen 扩展视觉归档 (4)
+## Gemini 4 Hydrogen 扩展视觉归档 (8)
 
 <table>
 <tr>
@@ -830,7 +1066,36 @@
 <sub>探讨「尽最大能力」修饰词对轻量高推理模型审美影响的 Gemini 4 Hydrogen 纯 SVG 鹈鹕骑自行车 2D 动画实测样本。</sub><br>
 <sub><a href="https://x.com/qingzhoucloud/status/2121068143502397863">▶ 原帖视频</a> · <a href="../prompts/community-prompts.md#hydrogen-unconstrained-max-effort-pelican-cycling-svg">📝 原版 Prompt (免费)</a></sub>
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a href="https://x.com/prayag_sonar/status/2125618568511557979"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2125618568511557979.webp" width="100%" alt="Dwarka in Paper Layers"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/prayag_sonar/status/2125618568511557979">Dwarka in Paper Layers</a></b><br>
+<sub><a href="https://x.com/prayag_sonar">@prayag_sonar</a> · <code>Paper Animation</code> <code>Motion Design</code></sub><br>
+<sub>用分层纸片式动画描绘德瓦尔卡的建筑，作者说明制作过程没有调用图像生成模型。</sub><br>
+<sub><a href="https://x.com/prayag_sonar/status/2125618568511557979">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/kesarisandeep4u/status/2121896295220785467"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2121896295220785467.webp" width="100%" alt="Wyvern over the Canyon"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/kesarisandeep4u/status/2121896295220785467">Wyvern over the Canyon</a></b><br>
+<sub><a href="https://x.com/kesarisandeep4u">@kesarisandeep4u</a> · <code>Blender</code> <code>Rigging</code> <code>Animation</code></sub><br>
+<sub>三十五秒的 Blender 动画为双足飞龙制作专用骨架，串联步行、峡谷咆哮与飞行。</sub><br>
+<sub><a href="https://x.com/kesarisandeep4u/status/2121896295220785467">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/An_zuoan/status/2132464086864818461"><img src="https://pbs.twimg.com/amplify_video_thumb/2132463480641081344/img/-q_OHFGxXWKoW-6_.jpg" width="100%" alt="After the Last Train — Multi-Model AI Music Video Pipeline"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/An_zuoan/status/2132464086864818461">After the Last Train — Multi-Model AI Music Video Pipeline</a></b><br>
+<sub><a href="https://x.com/An_zuoan">@An_zuoan</a> · <code>Video Pipeline</code> <code>Audio Sync</code> <code>Creative Film</code></sub><br>
+<sub>由 Gemini 4 Hydrogen 负责节奏剪辑编排、结合 Suno 音乐、Seedream 5.0 画面与 GPT-6.3 Astra 美术指导联合完成的音乐短片《末班车之后》。</sub><br>
+<sub><a href="https://x.com/An_zuoan/status/2132464086864818461">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/leo114119/status/2120921538421735676"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2120921538421735676.webp" width="100%" alt="Glazed Mechanical Peacock Feather-Spread SVG Animation"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/leo114119/status/2120921538421735676">Glazed Mechanical Peacock Feather-Spread SVG Animation</a></b><br>
+<sub><a href="https://x.com/leo114119">@leo114119</a> · <code>SVG</code> <code>Clockwork Art</code> <code>Animation</code></sub><br>
+<sub>用 Gemini 4 Hydrogen 生成的琉璃质感机械孔雀逐层展开尾羽精密矢量 SVG 动画。</sub><br>
+<sub><a href="https://x.com/leo114119/status/2120921538421735676">▶ 原帖视频</a></sub>
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -838,7 +1103,7 @@
 <div align="right"><a href="#top">↑ 返回顶部</a></div>
 
 <a id="model-argon"></a>
-## Gemini 4 Argon 扩展视觉归档 (14)
+## Gemini 4 Argon 扩展视觉归档 (18)
 
 <table>
 <tr>
@@ -948,7 +1213,36 @@
 <sub>鹈鹕骑自行车的2D SVG动画，作者公开了生成提示词。</sub><br>
 <sub><a href="https://x.com/LiuweijiaVip/status/2110048380412199047">▶ 原帖视频</a> · <a href="../prompts/community-prompts.md#argon-svg-pelican-cycling-devin-test">📝 原版 Prompt (免费)</a></sub>
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a href="https://x.com/paojiaofty/status/2122725218561200410"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2122725218561200410.webp" width="100%" alt="Sea Train in Clay and Color"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/paojiaofty/status/2122725218561200410">Sea Train in Clay and Color</a></b><br>
+<sub><a href="https://x.com/paojiaofty">@paojiaofty</a> · <code>Blender</code> <code>Cel Shading</code> <code>Animation</code></sub><br>
+<sub>Hydrogen 规划镜头，Argon 在 Blender 中完成制作。上下画面对照海上列车的灰模和卡通着色效果。</sub><br>
+<sub><a href="https://x.com/paojiaofty/status/2122725218561200410">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/GoogleCL/status/2113653624320458902"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2113653624320458902.webp" width="100%" alt="ASCII on the Streets of New York"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/GoogleCL/status/2113653624320458902">ASCII on the Streets of New York</a></b><br>
+<sub><a href="https://x.com/GoogleCL">@GoogleCL</a> · <code>ASCII</code> <code>Stop Motion</code></sub><br>
+<sub>作者用 Argon 生成字符动画，将两百帧热敏打印到纸上，再带到纽约街头逐帧拍摄。</sub><br>
+<sub><a href="https://x.com/GoogleCL/status/2113653624320458902">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/fofrAI/status/2110343012421181485"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110343012421181485.webp" width="100%" alt="A Bird Redrawn Frame by Frame"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/fofrAI/status/2110343012421181485">A Bird Redrawn Frame by Frame</a></b><br>
+<sub><a href="https://x.com/fofrAI">@fofrAI</a> · <code>DSL</code> <code>Frame Animation</code></sub><br>
+<sub>作者借助 Argon 写的绘图语言逐帧重画小鸟，再来回播放短片，调整飞行动作的连贯性。</sub><br>
+<sub><a href="https://x.com/fofrAI/status/2110343012421181485">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/kepochnik/status/2110329505969484045"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110329505969484045.webp" width="100%" alt="A Trip through Space"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/kepochnik/status/2110329505969484045">A Trip through Space</a></b><br>
+<sub><a href="https://x.com/kepochnik">@kepochnik</a> · <code>Space</code> <code>Animation</code></sub><br>
+<sub>镜头在明亮恒星、暗面行星与远处星系之间移动，作者用一次提示生成这段太空动画。</sub><br>
+<sub><a href="https://x.com/kepochnik/status/2110329505969484045">▶ 原帖视频</a></sub>
+</td>
 </tr>
 </table>
 

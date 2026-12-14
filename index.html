@@ -621,7 +621,7 @@
     </div>
   </dialog>
 
-  <script src="data/cases.js?v=2.2"></script>
+  <script src="data/cases.js?v=20261214"></script>
   <script>
     (function () {
       const isApple = /Mac|iPhone|iPad|iPod/i.test(navigator.platform || navigator.userAgent || "");
@@ -734,7 +734,7 @@
         if (promptsScriptLoading) return;
         promptsScriptLoading = true;
         const s = document.createElement("script");
-        s.src = "data/prompts.js?v=2.2";
+        s.src = "data/prompts.js?v=20261214";
         s.onload = () => {
           promptsScriptLoading = false;
           if (window.AWESOME_GEMINI_PROMPTS) {

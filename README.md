@@ -4,7 +4,7 @@
 
 <h3>Playable games, 3D worlds, mechanical cutaways, and shaders built with Google Gemini 4 (Neon · Carbon · Hydrogen · Argon)</h3>
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/verified_works-973-ec4899)](#contents) [![Playable](https://img.shields.io/badge/playable_%26_code-174-10b981)](#playable-showcase) [![Prompts](https://img.shields.io/badge/verbatim_prompts-224-f59e0b)](prompts/community-prompts.md) [![Updated](https://img.shields.io/badge/updated-2026--12--12-3b82f6)](data/cases.json) [![License: MIT](https://img.shields.io/badge/License-MIT-lightgrey.svg)](LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/verified_works-1213-ec4899)](#contents) [![Playable](https://img.shields.io/badge/playable_%26_code-211-10b981)](#playable-showcase) [![Prompts](https://img.shields.io/badge/verbatim_prompts-227-f59e0b)](prompts/community-prompts.md) [![Updated](https://img.shields.io/badge/updated-2026--12--14-3b82f6)](data/cases.json) [![License: MIT](https://img.shields.io/badge/License-MIT-lightgrey.svg)](LICENSE)
 
 **🇺🇸 English** · [🇨🇳 简体中文](README.zh-CN.md) · [🌐 Interactive Web Gallery](https://ecrivaine.github.io/awesome-gemini-4/index.html) · [🧭 Model Guide](docs/model-guide.md) · [🛠️ Prompt Playbook](docs/prompt-playbook.md) · [📜 Verbatim Prompts](prompts/community-prompts.md)
 
@@ -13,13 +13,13 @@
 <a id="contents"></a>
 ## 📑 Contents
 
-[⭐ Hall of Fame](#hall-of-fame) · [🕹️ Playable Showcase](#playable-showcase) 174 · [⚖️ Visual Model Arena](#visual-arena) 240 · [🎮 Games & Playable Worlds](#games) 142 · [🌍 3D Scenes & Interactive Experiences](#3d-scenes) 201 · [🧱 Voxel Worlds & Procedural Architecture](#voxels-architecture) 43 · [⚙️ Mechanical Engineering, Robotics & Cutaways](#mechanical-cutaways) 55 · [✨ Shaders, Particles & Generative Art](#shaders-particles) 57 · [🎬 SVG, Motion Graphics & Code Films](#svg-motion-film) 117 · [🧰 Interactive Apps, Simulators & Agent Workflows](#apps-tools-agents) 118 · [📚 Guides & Ecosystem](#guides-ecosystem)
+[⭐ Hall of Fame](#hall-of-fame) · [🕹️ Playable Showcase](#playable-showcase) 211 · [⚖️ Visual Model Arena](#visual-arena) 293 · [🎮 Games & Playable Worlds](#games) 171 · [🌍 3D Scenes & Interactive Experiences](#3d-scenes) 232 · [🧱 Voxel Worlds & Procedural Architecture](#voxels-architecture) 62 · [⚙️ Mechanical Engineering, Robotics & Cutaways](#mechanical-cutaways) 79 · [✨ Shaders, Particles & Generative Art](#shaders-particles) 77 · [🎬 SVG, Motion Graphics & Code Films](#svg-motion-film) 156 · [🧰 Interactive Apps, Simulators & Agent Workflows](#apps-tools-agents) 143 · [📚 Guides & Ecosystem](#guides-ecosystem)
 
 <table><tr>
-<td width="25%" valign="top"><img src="assets/badges/neon.svg" height="16" alt="Neon"> <b><code>10 Ne</code></b><br><sub>Fast frontier workhorse — best balance of generation speed, generous quota, and top-tier single-HTML 3D game, GLSL shader, and Antigravity Swarm quality.</sub><br><sub><a href="catalog/by-model.md#gemini-4-neon"><b>Browse 435 primary works →</b></a></sub></td>
-<td width="25%" valign="top"><img src="assets/badges/carbon.svg" height="16" alt="Carbon"> <b><code>6 C</code></b><br><sub>Deep-reasoning flagship — excels at intricate mechanical exploded views, high-density voxel architecture, cutaways, and long-horizon deterministic pipelines.</sub><br><sub><a href="catalog/by-model.md#gemini-4-carbon"><b>Browse 312 primary works →</b></a></sub></td>
-<td width="25%" valign="top"><img src="assets/badges/hydrogen.svg" height="16" alt="Hydrogen"> <b><code>1 H</code></b><br><sub>High-speed low-latency pioneer — ideal for rapid 1–15 min prototyping, interactive 3D STEM explainers, and massively parallel multi-agent generation.</sub><br><sub><a href="catalog/by-model.md#gemini-4-hydrogen"><b>Browse 106 primary works →</b></a></sub></td>
-<td width="25%" valign="top"><img src="assets/badges/argon.svg" height="16" alt="Argon"> <b><code>18 Ar</code></b><br><sub>First-gen Gemini 4 creative coding pioneer — rich community archive of playable open-source games (argon-games), Three.js visuals, and public prompts (auto-routed to Carbon starting 2026-12-15; use Neon or Carbon for new builds).</sub><br><sub><a href="catalog/by-model.md#gemini-4-argon"><b>Browse 120 primary works →</b></a></sub></td>
+<td width="25%" valign="top"><img src="assets/badges/neon.svg" height="16" alt="Neon"> <b><code>10 Ne</code></b><br><sub>Fast frontier workhorse — best balance of generation speed, generous quota, and top-tier single-HTML 3D game, GLSL shader, and Antigravity Swarm quality.</sub><br><sub><a href="catalog/by-model.md#gemini-4-neon"><b>Browse 547 primary works →</b></a></sub></td>
+<td width="25%" valign="top"><img src="assets/badges/carbon.svg" height="16" alt="Carbon"> <b><code>6 C</code></b><br><sub>Deep-reasoning flagship — excels at intricate mechanical exploded views, high-density voxel architecture, cutaways, and long-horizon deterministic pipelines.</sub><br><sub><a href="catalog/by-model.md#gemini-4-carbon"><b>Browse 331 primary works →</b></a></sub></td>
+<td width="25%" valign="top"><img src="assets/badges/hydrogen.svg" height="16" alt="Hydrogen"> <b><code>1 H</code></b><br><sub>High-speed low-latency pioneer — ideal for rapid 1–15 min prototyping, interactive 3D STEM explainers, and massively parallel multi-agent generation.</sub><br><sub><a href="catalog/by-model.md#gemini-4-hydrogen"><b>Browse 161 primary works →</b></a></sub></td>
+<td width="25%" valign="top"><img src="assets/badges/argon.svg" height="16" alt="Argon"> <b><code>18 Ar</code></b><br><sub>First-gen Gemini 4 creative coding pioneer — rich community archive of playable open-source games (argon-games), Three.js visuals, and public prompts (auto-routed to Carbon starting 2026-12-15; use Neon or Carbon for new builds).</sub><br><sub><a href="catalog/by-model.md#gemini-4-argon"><b>Browse 174 primary works →</b></a></sub></td>
 </tr></table>
 
 <a id="hall-of-fame"></a>
@@ -128,6 +128,52 @@ Click any preview or **🕹️ Play Live** to open and play directly in your bro
 <table>
 <tr>
 <td width="33%" valign="top">
+<a href="https://neon-scramble.ai.studio"><img src="https://seo-single-frontend-1300249583.cos.ap-hongkong.myqcloud.com/artifacts/d897e92d3665b69e69e0a8560d0ea1bba746d109e40dc770068750bf47bb1e77/kit/gm-neon-08.webp" width="100%" alt="Neon Scramble"></a><br>
+<img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://neon-scramble.ai.studio">Neon Scramble</a></b><br>
+<sub><a href="https://x.com/Google">@Google</a> · <code>OpenStreetMap</code> <code>3D</code> <code>Runner</code></sub><br>
+<sub>Google turns OpenStreetMap roads, railways and building footprints into a 3D runner. Guide Pegman across Shibuya&#x27;s scramble crossing.</sub><br>
+<sub><a href="https://neon-scramble.ai.studio"><b>🕹️ Play Live</b></a> · <a href="https://x.com/Google/status/2123548127080656938">▶ Video / Post</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://glass-works.ai/cameras"><img src="https://glass-works.ai/assets/cameras/503cx-v2.webp" width="100%" alt="GlassWorks Film Cameras"></a><br>
+<img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://glass-works.ai/cameras">GlassWorks Film Cameras</a></b><br>
+<sub><a href="https://x.com/trondw">@trondw</a> · <code>Three.js</code> <code>Optics</code> <code>Procedural Modeling</code></sub><br>
+<sub>Explore nine film cameras and their lenses at millimeter scale. The source shows how procedural bodies, apertures and shutters fit together.</sub><br>
+<sub><a href="https://glass-works.ai/cameras"><b>🕹️ Play Live</b></a> · <a href="https://x.com/trondw/status/2126375249201783194">▶ Video / Post</a> · <a href="https://github.com/TrondW/glassworks-cameras">📦 Source</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/anxuanng/status/2110819776281079978"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110819776281079978.webp" width="100%" alt="Two Lighthouses in a Storm"></a><br>
+<img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/anxuanng/status/2110819776281079978">Two Lighthouses in a Storm</a></b><br>
+<sub><a href="https://x.com/anxuanng">@anxuanng</a> · <code>Blender</code> <code>Three.js</code> <code>Ocean</code></sub><br>
+<sub>Argon and Opus model a stormy lighthouse in Blender and render it in Three.js. Both versions include the path to the headland and breaking waves.</sub><br>
+<sub><a href="https://x.com/anxuanng/status/2110819776281079978">▶ Video / Post</a> · <a href="https://github.com/Harrydtt/3d-builds/tree/main/works/2026-10-15-battle-lighthouse">📦 Source</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://codevember-2026-day-14.andrewvoirol.com/"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2122000359602196495.webp" width="100%" alt="Tension: A Rubber Band Ball"></a><br>
+<img src="assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://codevember-2026-day-14.andrewvoirol.com/">Tension: A Rubber Band Ball</a></b><br>
+<sub><a href="https://x.com/AI_Andrew">@AI_Andrew</a> · <code>WebGPU</code> <code>Three.js</code> <code>Soft Body</code></sub><br>
+<sub>Pull at a tangle of colored rubber bands in Andrew Voirol&#x27;s WebGPU study of tension and release for Codevember day fourteen.</sub><br>
+<sub><a href="https://codevember-2026-day-14.andrewvoirol.com/"><b>🕹️ Play Live</b></a> · <a href="https://x.com/AI_Andrew/status/2122000359602196495">▶ Video / Post</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://vestigial-ruins.ai.studio"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2111932070079701238.webp" width="100%" alt="Vestigia: Five Ruins in 3D"></a><br>
+<img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://vestigial-ruins.ai.studio">Vestigia: Five Ruins in 3D</a></b><br>
+<sub><a href="https://x.com/soumyadesign">@soumyadesign</a> · <code>Three.js</code> <code>WebGL2</code> <code>GLSL</code></sub><br>
+<sub>Explore five historic ruins with six spatial annotations per monument. An SVG information layer follows the WebGL2 geometry.</sub><br>
+<sub><a href="https://vestigial-ruins.ai.studio"><b>🕹️ Play Live</b></a> · <a href="https://x.com/soumyadesign/status/2111932070079701238">▶ Video / Post</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://spite.github.io/codevember-2026/13/"><img src="https://raw.githubusercontent.com/spite/codevember-2026/main/screenshots/13.jpg" width="100%" alt="Codevember 13: Labyrinth"></a><br>
+<img src="assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://spite.github.io/codevember-2026/13/">Codevember 13: Labyrinth</a></b><br>
+<sub><a href="https://github.com/spite">@spite</a> · <code>Three.js</code> <code>WebGL2</code> <code>Maze</code></sub><br>
+<sub>Rotate a handheld marble maze carved into one of fourteen closed surfaces, including a sphere and a torus. Carbon started the build and Opus 5.5 finished it.</sub><br>
+<sub><a href="https://spite.github.io/codevember-2026/13/"><b>🕹️ Play Live</b></a> · <a href="https://github.com/spite/codevember-2026/blob/main/13/README.md">📦 Repository</a> · <a href="https://github.com/spite/codevember-2026/tree/main/13">📦 Source</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://luminabench.com/games/lumina-fighter-jets/"><img src="https://pbs.twimg.com/amplify_video_thumb/2123752394026569728/img/ZAO63gcgMrKdYGx9.jpg" width="100%" alt="Gemini 4 Neon Fighter Jets Game"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://luminabench.com/games/lumina-fighter-jets/">Gemini 4 Neon Fighter Jets Game</a></b><br>
 <sub><a href="https://x.com/LuminaBench">@LuminaBench</a> · <code>Single HTML</code> <code>Three.js</code> <code>Zero Assets</code></sub><br>
@@ -142,62 +188,16 @@ Click any preview or **🕹️ Play Live** to open and play directly in your bro
 <sub><a href="https://feeling-free.wasmer.app/"><b>🕹️ Play Live</b></a> · <a href="https://x.com/thebuggeddev/status/2126560362988527728">▶ Video / Post</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-valley/"><img src="https://raw.githubusercontent.com/ammaarreshi/argon-games/main/docs/screenshots/argon-valley.png" width="100%" alt="Argon Valley"></a><br>
-<img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-valley/">Argon Valley</a></b><br>
-<sub><a href="https://x.com/ammaar">@ammaar</a> · <code>Three.js</code> <code>Vertex Shader</code> <code>Life Sim</code></sub><br>
-<sub>Cozy 3D island valley life simulation using a custom rolling curved-world vertex shader, supporting fishing, bug catching, woodcutting and crafting, and four time-of-day lighting cycles.</sub><br>
-<sub><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-valley/"><b>🕹️ Play Live</b></a> · <a href="https://x.com/ammaar/status/2110057930020303246">▶ Video / Post</a> · <a href="https://github.com/ammaarreshi/argon-games/tree/main/argon-valley">📦 Source</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-airspace/"><img src="https://raw.githubusercontent.com/ammaarreshi/argon-games/main/docs/screenshots/argon-airspace.png" width="100%" alt="Argon Airspace"></a><br>
-<img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-airspace/">Argon Airspace</a></b><br>
-<sub><a href="https://x.com/ammaar">@ammaar</a> · <code>Three.js</code> <code>Spline Physics</code> <code>Web Audio</code></sub><br>
-<sub>1950s retro air traffic control strategy game featuring drag-drawn smooth Catmull-Rom spline approach paths, TCAS collision alerts, crosswind weather, and cabin/radio voice announcements.</sub><br>
-<sub><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-airspace/"><b>🕹️ Play Live</b></a> · <a href="https://x.com/ammaar/status/2110057940527018259">▶ Video / Post</a> · <a href="https://github.com/ammaarreshi/argon-games/tree/main/argon-airspace">📦 Source</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-towers/"><img src="https://raw.githubusercontent.com/ammaarreshi/argon-games/main/docs/screenshots/argon-towers.png" width="100%" alt="Argon Towers"></a><br>
-<img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-towers/">Argon Towers</a></b><br>
-<sub><a href="https://x.com/ammaar">@ammaar</a> · <code>Three.js</code> <code>Dynamic A*</code> <code>Tower Defense</code></sub><br>
-<sub>2.5D tactical tower defense game with open-field mazing, recalculating dynamic A* pathfinding with anti-blocking path previews on every turret placement across 100 land, sea, and air waves.</sub><br>
-<sub><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-towers/"><b>🕹️ Play Live</b></a> · <a href="https://x.com/ammaar/status/2110057936579973350">▶ Video / Post</a> · <a href="https://github.com/ammaarreshi/argon-games/tree/main/argon-towers">📦 Source</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/the-corridor/"><img src="https://raw.githubusercontent.com/ammaarreshi/argon-games/main/docs/screenshots/the-corridor.png" width="100%" alt="The Corridor"></a><br>
-<img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/the-corridor/">The Corridor</a></b><br>
-<sub><a href="https://x.com/ammaar">@ammaar</a> · <code>Three.js</code> <code>Post-Processing GLSL</code> <code>PBR Lighting</code></sub><br>
-<sub>Photorealistic first-person psychological horror puzzle game paying homage to P.T., built with a custom 35mm surveillance-film chromatic grain post-processing shader, PBR flashlight shadow cones, and five mutating corridor loops.</sub><br>
-<sub><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/the-corridor/"><b>🕹️ Play Live</b></a> · <a href="https://x.com/ammaar/status/2110057932658254195">▶ Video / Post</a> · <a href="https://github.com/ammaarreshi/argon-games/tree/main/the-corridor">📦 Source</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://play-mahjong.ai.studio"><img src="https://media.skillry.dev/gemini-4-argon/2110051476253102492/preview.4655dcf9614f.webp" width="100%" alt="WebGL Mahjong with Tile Physics"></a><br>
-<img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://play-mahjong.ai.studio">WebGL Mahjong with Tile Physics</a></b><br>
-<sub><a href="https://x.com/soumyadesign">@soumyadesign</a> · <code>WebGL</code> <code>Three.js</code> <code>Physics</code></sub><br>
-<sub>3D physics-driven WebGL Mahjong game built in Google AI Studio, featuring realistic clear-coat tile reflections and crisp collision interactions.</sub><br>
-<sub><a href="https://play-mahjong.ai.studio"><b>🕹️ Play Live</b></a> · <a href="https://x.com/soumyadesign/status/2110051476253102492">▶ Video / Post</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://perigee-sycamore-court-2608.netlify.app/"><img src="https://media.skillry.dev/gemini-4-argon/2110179213487534366/preview.52e53c5adb9b.webp" width="100%" alt="Imminence — Atmospheric Sci-Fi Game"></a><br>
-<img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://perigee-sycamore-court-2608.netlify.app/">Imminence — Atmospheric Sci-Fi Game</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · <code>Single HTML</code> <code>Three.js</code> <code>Narrative</code></sub><br>
-<sub>Immersive atmospheric sci-fi exploration game with a playable live demo, generated by Ethan Mollick from a vague one-sentence mood prompt about a giant unknown presence descending on the suburbs and a sense of imminence.</sub><br>
-<sub><a href="https://perigee-sycamore-court-2608.netlify.app/"><b>🕹️ Play Live</b></a> · <a href="https://x.com/emollick/status/2110179213487534366">▶ Video / Post</a> · <a href="prompts/community-prompts.md#argon-imminence-game">📝 Creator's Prompt (Free)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://taj-vice.sahilpanhotra.workers.dev"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gemini-4-hydrogen-use-cases/hydrogen-20261117/media/2121909681514074328-1-poster-50008d63d16b.jpg" width="100%" alt="TAJ VICE in a Single HTML File"></a><br>
-<img src="assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://taj-vice.sahilpanhotra.workers.dev">TAJ VICE in a Single HTML File</a></b><br>
-<sub><a href="https://x.com/SahilPanhotra">@SahilPanhotra</a> · <code>Single HTML</code> <code>Three.js</code> <code>Arcade</code></sub><br>
-<sub>Single-HTML arcade driving action game TAJ VICE rapidly generated with Gemini 4 Hydrogen, demonstrating how a lightweight high-speed model handles a complete gameplay loop.</sub><br>
-<sub><a href="https://taj-vice.sahilpanhotra.workers.dev"><b>🕹️ Play Live</b></a> · <a href="https://x.com/SahilPanhotra/status/2121909681514074328">▶ Video / Post</a></sub>
+<a href="https://wavedash.com/games/overwound"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2124815129057611854.webp" width="100%" alt="Perspective-Shifting Game"></a><br>
+<img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://wavedash.com/games/overwound">Perspective-Shifting Game</a></b><br>
+<sub><a href="https://x.com/chongdashu">@chongdashu</a> · <code>Three.js</code> <code>2.5D Hybrid</code> <code>Perspective Shift</code></sub><br>
+<sub>Hybrid 2D-sprite and 3D-environment puzzle game featuring seamless switching between 2D side-scrolling and 3D depth perspectives, similar to Paper Mario and FEZ mechanics.</sub><br>
+<sub><a href="https://wavedash.com/games/overwound"><b>🕹️ Play Live</b></a> · <a href="https://x.com/chongdashu/status/2124815129057611854">▶ Video / Post</a></sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="catalog/playable-demos.md">See all 174 playable & open-source works →</a></b></p>
+<p align="center"><b><a href="catalog/playable-demos.md">See all 211 playable & open-source works →</a></b></p>
 <div align="right"><a href="#contents">↑ Back to contents</a></div>
 
 <a id="visual-arena"></a>
@@ -273,10 +273,17 @@ Side-by-side head-to-head visual comparisons across Gemini 4 models, Claude Fabl
 </table>
 
 <details>
-<summary><b>Show 13 more featured comparisons</b></summary>
+<summary><b>Show 21 more featured comparisons</b></summary>
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/anxuanng/status/2110819776281079978"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110819776281079978.webp" width="100%" alt="Two Lighthouses in a Storm"></a><br>
+<img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/anxuanng/status/2110819776281079978">Two Lighthouses in a Storm</a></b><br>
+<sub><a href="https://x.com/anxuanng">@anxuanng</a> · <code>Blender</code> <code>Three.js</code> <code>Ocean</code></sub><br>
+<sub>Argon and Opus model a stormy lighthouse in Blender and render it in Three.js. Both versions include the path to the headland and breaking waves.</sub><br>
+<sub><a href="https://x.com/anxuanng/status/2110819776281079978">▶ Video / Post</a> · <a href="https://github.com/Harrydtt/3d-builds/tree/main/works/2026-10-15-battle-lighthouse">📦 Source</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/SPAC89/status/2123171830739632189"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/posters/case-27-1-c7804af5b07a.jpg" width="100%" alt="3D Gear Train Across Models &amp; Reasoning Levels"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <img src="assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/SPAC89/status/2123171830739632189">3D Gear Train Across Models &amp; Reasoning Levels</a></b><br>
@@ -291,6 +298,8 @@ Side-by-side head-to-head visual comparisons across Gemini 4 models, Claude Fabl
 <sub>Four-way side-by-side comparison of the classic pelican-riding-a-bicycle benchmark across Gemini 4 Neon, Hydrogen, GPT-6.2 Astra, and GPT-6.2 Sol, contrasting motion fluidity and bicycle frame geometry.</sub><br>
 <sub><a href="https://x.com/Super_Nius/status/2123162610254442796">▶ Video / Post</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/0xRhinoX/status/2115891194383200515"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2115891194383200515.webp" width="100%" alt="Rainbow Jelly Cut, Nail &amp; Torch (Carbon vs Opus 5.5)"></a><br>
 <img src="assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/0xRhinoX/status/2115891194383200515">Rainbow Jelly Cut, Nail &amp; Torch (Carbon vs Opus 5.5)</a></b><br>
@@ -298,8 +307,6 @@ Side-by-side head-to-head visual comparisons across Gemini 4 models, Claude Fabl
 <sub>Multi-verb soft-body physics stress test (&#x27;rainbow jelly you can slice, nail, and blowtorch&#x27;): Gemini 4 Carbon achieved colored caustic projections in 32 minutes ($4.30) versus Claude Opus 5.5 at 80 minutes ($14.00).</sub><br>
 <sub><a href="https://x.com/0xRhinoX/status/2115891194383200515">▶ Video / Post</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/petergyang/status/2123620968568676457"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-20/posters/case-102-1-50188e47a613.jpg" width="100%" alt="Shibuya Crossing at Night (Neon vs Claude Opus 5.5)"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/petergyang/status/2123620968568676457">Shibuya Crossing at Night (Neon vs Claude Opus 5.5)</a></b><br>
@@ -314,6 +321,8 @@ Side-by-side head-to-head visual comparisons across Gemini 4 models, Claude Fabl
 <sub>Side-by-side one-pass Alpine snow hut comparison published by DesignArena, demonstrating Gemini 4 Neon&#x27;s generational leap over original Argon in snow-covered roof detail and warm timber lighting.</sub><br>
 <sub><a href="https://x.com/DesignArena/status/2123220446074253768">▶ Video / Post</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/semichenkko/status/2116198626187706722"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2116198626187706722.webp" width="100%" alt="Voxel Castle &amp; Dragon Across 4 Follow-Up Prompts"></a><br>
 <img src="assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/semichenkko/status/2116198626187706722">Voxel Castle &amp; Dragon Across 4 Follow-Up Prompts</a></b><br>
@@ -321,8 +330,6 @@ Side-by-side head-to-head visual comparisons across Gemini 4 models, Claude Fabl
 <sub>Revealing multi-turn prompting progression showing a voxel castle-and-dragon scene across four consecutive follow-up prompts as the dragon&#x27;s fire breath evolves from nine orange blocks into dynamic particle flames.</sub><br>
 <sub><a href="https://x.com/semichenkko/status/2116198626187706722">▶ Video / Post</a> · <a href="prompts/community-prompts.md#comp-castle-dragon-iterative-prompts">📝 Creator's Prompt (Free)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/leo114119/status/2124746198141849605"><img src="https://pbs.twimg.com/amplify_video_thumb/2124745788014333952/img/MZOgsqRT85BAttLg.jpg" width="100%" alt="GLM 5.4 vs Gemini 4 Hydrogen Glass Mechanical Peacock SVG"></a><br>
 <img src="assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/leo114119/status/2124746198141849605">GLM 5.4 vs Gemini 4 Hydrogen Glass Mechanical Peacock SVG</a></b><br>
@@ -337,6 +344,8 @@ Side-by-side head-to-head visual comparisons across Gemini 4 models, Claude Fabl
 <sub>Code-generated 3D short-film showdown from a shared Shan Hai Jing Guixu storyboard across Gemini 4 Neon, Astra 6.1, and Opus 5.5, comparing blood-moon fog, cracked scale armor, and colossal horned-beast scale.</sub><br>
 <sub><a href="https://x.com/blmario669/status/2126124715924431185">▶ Video / Post</a> · <a href="prompts/community-prompts.md#comp-shanhaijing-guixu-3d-film-arena">📝 Creator's Prompt (Free)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://lab.finiyang.com/#forbidden-tower:split"><img src="assets/banner.svg" width="100%" alt="故宫角楼：Astra vs Neon 斗拱爆炸"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://lab.finiyang.com/#forbidden-tower:split">故宫角楼：Astra vs Neon 斗拱爆炸</a></b><br>
@@ -344,8 +353,6 @@ Side-by-side head-to-head visual comparisons across Gemini 4 models, Claude Fabl
 <sub>Zero-asset Forbidden City Corner Tower showdown between Astra and Gemini 4 Neon with synchronized browser orbit views, contrasting a ~2.57M-triangle museum compendium against falling snow, palace lanterns, and an exploded mortise-and-tenon dougong bracket view.</sub><br>
 <sub><a href="https://lab.finiyang.com/#forbidden-tower:split"><b>🕹️ Play Live</b></a> · <a href="https://x.com/FiniYang/status/2126224946619888016">▶ Video / Post</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/aijoey/status/2127076289823813762"><img src="assets/banner.svg" width="100%" alt="Cutaway Espresso Machine: Neon vs Opus"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/aijoey/status/2127076289823813762">Cutaway Espresso Machine: Neon vs Opus</a></b><br>
@@ -360,6 +367,8 @@ Side-by-side head-to-head visual comparisons across Gemini 4 models, Claude Fabl
 <sub>Neon, Astra, Opus 5.5, and Sonnet each one-shot a 60-second pure-code &quot;Havoc in Heaven&quot; film with self-coded visuals, music, and beat sync—no image or video models allowed.</sub><br>
 <sub><a href="https://x.com/xsj0413/status/2126898164896850228">▶ Video / Post</a> · <a href="prompts/community-prompts.md#comp-havoc-in-heaven-code-film-4-models">📝 Creator's Prompt (Free)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/teddyaisi/status/2129068450081292694"><img src="assets/banner.svg" width="100%" alt="Comparison of models building a brass clockwork orrery"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <img src="assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/teddyaisi/status/2129068450081292694">Comparison of models building a brass clockwork orrery</a></b><br>
@@ -367,8 +376,6 @@ Side-by-side head-to-head visual comparisons across Gemini 4 models, Claude Fabl
 <sub>Four-flagship showdown—Gemini 4 Neon ($11.27), Carbon ($11.84), Claude Opus 5.5 ($41.57), and GPT-6.2 Astra ($19.05)—over three visual-feedback rounds using Three.js WebGPU and TSL shaders to build a photorealistic brass clockwork orrery inside a midnight thunderstorm Victorian observatory.</sub><br>
 <sub><a href="https://x.com/teddyaisi/status/2129068450081292694">▶ Video / Post</a> · <a href="prompts/community-prompts.md#comp-victorian-brass-clockwork-orrery-webgpu-tsl">📝 Creator's Prompt (Free)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/teddyaisi/status/2129454770297688133"><img src="assets/banner.svg" width="100%" alt="Model comparison generating 3D Gaussian splatting diorama"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <img src="assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/teddyaisi/status/2129454770297688133">Model comparison generating 3D Gaussian splatting diorama</a></b><br>
@@ -376,14 +383,65 @@ Side-by-side head-to-head visual comparisons across Gemini 4 models, Claude Fabl
 <sub>Zero-mesh, zero-.ply, zero-texture comparison of Gemini 4 Neon, Carbon, Claude Opus 5.5, and GPT-6.2 Astra writing a from-scratch real-time 3D Gaussian Splatting engine (150k–360k procedural splats) with 400x400 Bayer-dithered pixel shading for a rainy-night ramen alley diorama.</sub><br>
 <sub><a href="https://x.com/teddyaisi/status/2129454770297688133">▶ Video / Post</a> · <a href="prompts/community-prompts.md#comp-rainy-ramen-alley-from-scratch-3dgs-bayer-dither">📝 Creator's Prompt (Free)</a></sub>
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a href="https://x.com/muku_sns/status/2123350518856597619"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2123350518856597619.webp" width="100%" alt="Tokyo Station in the Snow"></a><br>
+<img src="assets/badges/neon.svg" height="15" alt="Neon"> <img src="assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/muku_sns/status/2123350518856597619">Tokyo Station in the Snow</a></b><br>
+<sub><a href="https://x.com/muku_sns">@muku_sns</a> · <code>Three.js</code> <code>Single HTML</code> <code>Architecture</code></sub><br>
+<sub>Four single-file Three.js scenes show Tokyo Station in snow, with different treatments of the brick facade, snow cover and window lights.</sub><br>
+<sub><a href="https://x.com/muku_sns/status/2123350518856597619">▶ Video / Post</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/anxuanng/status/2110713337407574314"><img src="https://raw.githubusercontent.com/Harrydtt/3d-builds/main/works/2026-10-11-spider-opus-vs-argon/poster.jpg" width="100%" alt="Steam Spider Walk Cycle"></a><br>
+<img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/anxuanng/status/2110713337407574314">Steam Spider Walk Cycle</a></b><br>
+<sub><a href="https://x.com/anxuanng">@anxuanng</a> · <code>Blender</code> <code>Three.js</code> <code>Inverse Kinematics</code></sub><br>
+<sub>Two Blender builds of a steam-powered spider walk in Three.js. Argon and Opus use the same reference and animate the legs with inverse kinematics.</sub><br>
+<sub><a href="https://x.com/anxuanng/status/2110713337407574314">▶ Video / Post</a> · <a href="https://github.com/Harrydtt/3d-builds/tree/main/works/2026-10-11-spider-opus-vs-argon">📦 Source</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/WalterVoell/status/2132457453652410421"><img src="https://pbs.twimg.com/amplify_video_thumb/2132455807857967105/img/egNov7qVRKHuXAGW.jpg" width="100%" alt="WebGPU Godzilla Boss Fight: GPT-6.3 Astra vs Antigravity Gemini 4 Swarm"></a><br>
+<img src="assets/badges/neon.svg" height="15" alt="Neon"> <img src="assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/WalterVoell/status/2132457453652410421">WebGPU Godzilla Boss Fight: GPT-6.3 Astra vs Antigravity Gemini 4 Swarm</a></b><br>
+<sub><a href="https://x.com/WalterVoell">@WalterVoell</a> · <code>WebGPU</code> <code>Antigravity Swarm</code> <code>3D Game</code></sub><br>
+<sub>Zero-bugfix same-prompt comparison of a 3D WebGPU Godzilla boss fight in Maastricht, pitting GPT-6.3 Astra against an Antigravity Gemini 4 swarm (2× Neon + 6× Hydrogen) running at ~60 FPS with reflections and full HUD.</sub><br>
+<sub><a href="https://x.com/WalterVoell/status/2132457453652410421">▶ Video / Post</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Doctorarii/status/2132292481337200847"><img src="https://pbs.twimg.com/amplify_video_thumb/2132290080169402368/img/pgsbYvwgqhWE8lzL.jpg" width="100%" alt="One-Shot Blender Game Monster Sculpt, Rig &amp; Export: Astra 6.3 vs Carbon vs Fable 5.2"></a><br>
+<img src="assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/Doctorarii/status/2132292481337200847">One-Shot Blender Game Monster Sculpt, Rig &amp; Export: Astra 6.3 vs Carbon vs Fable 5.2</a></b><br>
+<sub><a href="https://x.com/Doctorarii">@Doctorarii</a> · <code>Blender</code> <code>Rigging</code> <code>Benchmark</code></sub><br>
+<sub>Three-way one-shot Blender challenge giving GPT-6.3 Astra, Gemini 4 Carbon, and Claude Fable 5.2 a single concept sheet and short verbatim prompt to sculpt, texture, rig, and animate a game-ready monster; Carbon finished in ~26 minutes with four animations.</sub><br>
+<sub><a href="https://x.com/Doctorarii/status/2132292481337200847">▶ Video / Post</a> · <a href="prompts/community-prompts.md#comp-one-shot-blender-monster-rig-astra-carbon-fable">📝 Creator's Prompt (Free)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://kostikoneuro.github.io/neon-vs-opus-gta/"><img src="assets/banner.svg" width="100%" alt="6-Stage Open-World Browser GTA Challenge: Gemini 4 Neon vs Claude Opus 5.5"></a><br>
+<img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://kostikoneuro.github.io/neon-vs-opus-gta/">6-Stage Open-World Browser GTA Challenge: Gemini 4 Neon vs Claude Opus 5.5</a></b><br>
+<sub><a href="https://github.com/KostiKoNeuro">@KostiKoNeuro</a> · <code>Three.js</code> <code>Open World</code> <code>Playable Benchmark</code></sub><br>
+<sub>Six-stage iterative 3D browser GTA showdown pitting Gemini 4 Neon against Claude Opus 5.5—from city generation, traffic/NPC life, and crime gameplay to player bug-fix passes, minimap, and an in-engine trailer—with all six stages playable online and open-source.</sub><br>
+<sub><a href="https://kostikoneuro.github.io/neon-vs-opus-gta/"><b>🕹️ Play Live</b></a> · <a href="https://github.com/KostiKoNeuro/neon-vs-opus-gta">📦 Repository</a> · <a href="https://github.com/KostiKoNeuro/neon-vs-opus-gta/tree/main/06-trailer/neon">📦 Source</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://kostikoneuro.github.io/gemini-carbon-vs-fable-5-2/"><img src="assets/banner.svg" width="100%" alt="Arcade Racer, Voxel Night-Market &amp; Intro (2:1): Gemini 4 Carbon vs Claude Fable 5.2"></a><br>
+<img src="assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://kostikoneuro.github.io/gemini-carbon-vs-fable-5-2/">Arcade Racer, Voxel Night-Market &amp; Intro (2:1): Gemini 4 Carbon vs Claude Fable 5.2</a></b><br>
+<sub><a href="https://github.com/KostiKoNeuro">@KostiKoNeuro</a> · <code>Three.js</code> <code>Voxel Diorama</code> <code>Playable Benchmark</code></sub><br>
+<sub>One-prompt zero-edit browser duel between Gemini 4 Carbon and Claude Fable 5.2 across an 80s neon arcade racer, a Shenzhen night-market voxel diorama, and a 10s channel intro (2:1 win for Carbon), all playable live with open-source prompts and code.</sub><br>
+<sub><a href="https://kostikoneuro.github.io/gemini-carbon-vs-fable-5-2/"><b>🕹️ Play Live</b></a> · <a href="https://github.com/KostiKoNeuro/gemini-carbon-vs-fable-5-2">📦 Repository</a> · <a href="https://github.com/KostiKoNeuro/gemini-carbon-vs-fable-5-2/tree/main/prompts">📦 Source</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://kostikoneuro.github.io/ai-horror-games/episode-2-five-nights/gemini-4-argon/"><img src="https://raw.githubusercontent.com/KostiKoNeuro/ai-horror-games/main/media/ep2_argon.jpg" width="100%" alt="Five Nights Survival Horror Challenge ($25 / 3h): Gemini 4 Argon vs Opus 5.5 vs Kimi K3.1"></a><br>
+<img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://kostikoneuro.github.io/ai-horror-games/episode-2-five-nights/gemini-4-argon/">Five Nights Survival Horror Challenge ($25 / 3h): Gemini 4 Argon vs Opus 5.5 vs Kimi K3.1</a></b><br>
+<sub><a href="https://github.com/KostiKoNeuro">@KostiKoNeuro</a> · <code>Survival Horror</code> <code>Web Audio</code> <code>Playable Benchmark</code></sub><br>
+<sub>Three-hour, $25-budget survival horror game showdown where Gemini 4 Argon, Claude Opus 5.5, and Kimi K3.1 Pro each built a complete offline Five Nights pizzeria game with security cameras, doors, battery drain, and three distinct animatronics.</sub><br>
+<sub><a href="https://kostikoneuro.github.io/ai-horror-games/episode-2-five-nights/gemini-4-argon/"><b>🕹️ Play Live</b></a> · <a href="https://github.com/KostiKoNeuro/ai-horror-games">📦 Repository</a> · <a href="https://github.com/KostiKoNeuro/ai-horror-games/tree/main/episode-2-five-nights/gemini-4-argon">📦 Source</a></sub>
+</td>
 </tr>
 </table>
 
 </details>
 
-<p align="center"><b><a href="catalog/comparisons.md">See all 240 model comparisons & benchmarks →</a></b></p>
+<p align="center"><b><a href="catalog/comparisons.md">See all 293 model comparisons & benchmarks →</a></b></p>
 <div align="right"><a href="#contents">↑ Back to contents</a></div>
 
 <a id="games"></a>
@@ -394,12 +452,28 @@ Zero-dependency single-HTML 3D/2D browser games, arcade shooters, racers, tower 
 <table>
 <tr>
 <td width="33%" valign="top">
+<a href="https://neon-scramble.ai.studio"><img src="https://seo-single-frontend-1300249583.cos.ap-hongkong.myqcloud.com/artifacts/d897e92d3665b69e69e0a8560d0ea1bba746d109e40dc770068750bf47bb1e77/kit/gm-neon-08.webp" width="100%" alt="Neon Scramble"></a><br>
+<img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://neon-scramble.ai.studio">Neon Scramble</a></b><br>
+<sub><a href="https://x.com/Google">@Google</a> · <code>OpenStreetMap</code> <code>3D</code> <code>Runner</code></sub><br>
+<sub>Google turns OpenStreetMap roads, railways and building footprints into a 3D runner. Guide Pegman across Shibuya&#x27;s scramble crossing.</sub><br>
+<sub><a href="https://neon-scramble.ai.studio"><b>🕹️ Play Live</b></a> · <a href="https://x.com/Google/status/2123548127080656938">▶ Video / Post</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://spite.github.io/codevember-2026/13/"><img src="https://raw.githubusercontent.com/spite/codevember-2026/main/screenshots/13.jpg" width="100%" alt="Codevember 13: Labyrinth"></a><br>
+<img src="assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://spite.github.io/codevember-2026/13/">Codevember 13: Labyrinth</a></b><br>
+<sub><a href="https://github.com/spite">@spite</a> · <code>Three.js</code> <code>WebGL2</code> <code>Maze</code></sub><br>
+<sub>Rotate a handheld marble maze carved into one of fourteen closed surfaces, including a sphere and a torus. Carbon started the build and Opus 5.5 finished it.</sub><br>
+<sub><a href="https://spite.github.io/codevember-2026/13/"><b>🕹️ Play Live</b></a> · <a href="https://github.com/spite/codevember-2026/blob/main/13/README.md">📦 Repository</a> · <a href="https://github.com/spite/codevember-2026/tree/main/13">📦 Source</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://luminabench.com/games/lumina-fighter-jets/"><img src="https://pbs.twimg.com/amplify_video_thumb/2123752394026569728/img/ZAO63gcgMrKdYGx9.jpg" width="100%" alt="Gemini 4 Neon Fighter Jets Game"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://luminabench.com/games/lumina-fighter-jets/">Gemini 4 Neon Fighter Jets Game</a></b><br>
 <sub><a href="https://x.com/LuminaBench">@LuminaBench</a> · <code>Single HTML</code> <code>Three.js</code> <code>Zero Assets</code></sub><br>
 <sub>One-shot 3D fighter jet dogfighting game built in Three.js as a single HTML file with zero external assets, generated end-to-end in about 30 minutes.</sub><br>
 <sub><a href="https://luminabench.com/games/lumina-fighter-jets/"><b>🕹️ Play Live</b></a> · <a href="https://x.com/LuminaBench/status/2123778055860523447">▶ Video / Post</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/0xBakeer/status/2126341156888092678"><img src="https://pbs.twimg.com/amplify_video_thumb/2126340616720121856/img/VcIpIy3Bz7DG9Lwv.jpg" width="100%" alt="5-Planet 3D Stewardship Game"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/0xBakeer/status/2126341156888092678">5-Planet 3D Stewardship Game</a></b><br>
@@ -414,8 +488,6 @@ Zero-dependency single-HTML 3D/2D browser games, arcade shooters, racers, tower 
 <sub>Offline-playable single-HTML 3D exploration game blending supermassive black hole gravitational visuals with mirror-like ocean reflections, powered by Three.js, WebGL2, and custom GLSL shaders.</sub><br>
 <sub><a href="https://x.com/BeyondTheBoxCN/status/2126564246880223720">▶ Video / Post</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://feeling-free.wasmer.app/"><img src="https://pbs.twimg.com/amplify_video_thumb/2126559691723730944/img/vl7lCKS2buoMds0m.jpg" width="100%" alt="Video-to-Game Demo"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://feeling-free.wasmer.app/">Video-to-Game Demo</a></b><br>
@@ -423,12 +495,14 @@ Zero-dependency single-HTML 3D/2D browser games, arcade shooters, racers, tower 
 <sub>Uses Gemini 4 Neon&#x27;s multimodal spatial understanding to reconstruct live-action or demo video footage directly into a real-time playable Three.js 3D game.</sub><br>
 <sub><a href="https://feeling-free.wasmer.app/"><b>🕹️ Play Live</b></a> · <a href="https://x.com/thebuggeddev/status/2126560362988527728">▶ Video / Post</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/chongdashu/status/2124815129057611854"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2124815129057611854.webp" width="100%" alt="Perspective-Shifting Game"></a><br>
-<img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/chongdashu/status/2124815129057611854">Perspective-Shifting Game</a></b><br>
+<a href="https://wavedash.com/games/overwound"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2124815129057611854.webp" width="100%" alt="Perspective-Shifting Game"></a><br>
+<img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://wavedash.com/games/overwound">Perspective-Shifting Game</a></b><br>
 <sub><a href="https://x.com/chongdashu">@chongdashu</a> · <code>Three.js</code> <code>2.5D Hybrid</code> <code>Perspective Shift</code></sub><br>
 <sub>Hybrid 2D-sprite and 3D-environment puzzle game featuring seamless switching between 2D side-scrolling and 3D depth perspectives, similar to Paper Mario and FEZ mechanics.</sub><br>
-<sub><a href="https://x.com/chongdashu/status/2124815129057611854">▶ Video / Post</a></sub>
+<sub><a href="https://wavedash.com/games/overwound"><b>🕹️ Play Live</b></a> · <a href="https://x.com/chongdashu/status/2124815129057611854">▶ Video / Post</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-tennis/"><img src="https://raw.githubusercontent.com/ammaarreshi/argon-games/main/docs/screenshots/argon-tennis.png" width="100%" alt="Argon Tennis"></a><br>
@@ -437,8 +511,6 @@ Zero-dependency single-HTML 3D/2D browser games, arcade shooters, racers, tower 
 <sub>High-speed 3D arcade tennis game featuring topspin, slice, and lob physics, slow-motion power serves, 1v1 online play, and QR-linked phone gyroscope or webcam gesture motion-racket controls.</sub><br>
 <sub><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-tennis/"><b>🕹️ Play Live</b></a> · <a href="https://github.com/ammaarreshi/argon-games/tree/main/argon-tennis">📦 Repository</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/grand-theft-argon/"><img src="https://raw.githubusercontent.com/ammaarreshi/argon-games/main/docs/screenshots/grand-theft-argon.png" width="100%" alt="Grand Theft Argon"></a><br>
 <img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/grand-theft-argon/">Grand Theft Argon</a></b><br>
@@ -446,6 +518,14 @@ Zero-dependency single-HTML 3D/2D browser games, arcade shooters, racers, tower 
 <sub>1986 neon cel-shaded procedural infinite-streaming 3D open-world action game where players pilot sports cars, speedboats, and helicopters through six-star police chases.</sub><br>
 <sub><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/grand-theft-argon/"><b>🕹️ Play Live</b></a> · <a href="https://x.com/ammaar/status/2110057934516342918">▶ Video / Post</a> · <a href="https://github.com/ammaarreshi/argon-games/tree/main/grand-theft-argon">📦 Source</a></sub>
 </td>
+</tr>
+</table>
+
+<details>
+<summary><b>Show +25 more featured picks</b></summary>
+
+<table>
+<tr>
 <td width="33%" valign="top">
 <a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-valley/"><img src="https://raw.githubusercontent.com/ammaarreshi/argon-games/main/docs/screenshots/argon-valley.png" width="100%" alt="Argon Valley"></a><br>
 <img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-valley/">Argon Valley</a></b><br>
@@ -460,14 +540,6 @@ Zero-dependency single-HTML 3D/2D browser games, arcade shooters, racers, tower 
 <sub>1950s retro air traffic control strategy game featuring drag-drawn smooth Catmull-Rom spline approach paths, TCAS collision alerts, crosswind weather, and cabin/radio voice announcements.</sub><br>
 <sub><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-airspace/"><b>🕹️ Play Live</b></a> · <a href="https://x.com/ammaar/status/2110057940527018259">▶ Video / Post</a> · <a href="https://github.com/ammaarreshi/argon-games/tree/main/argon-airspace">📦 Source</a></sub>
 </td>
-</tr>
-</table>
-
-<details>
-<summary><b>Show +18 more featured picks</b></summary>
-
-<table>
-<tr>
 <td width="33%" valign="top">
 <a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-towers/"><img src="https://raw.githubusercontent.com/ammaarreshi/argon-games/main/docs/screenshots/argon-towers.png" width="100%" alt="Argon Towers"></a><br>
 <img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-towers/">Argon Towers</a></b><br>
@@ -475,6 +547,8 @@ Zero-dependency single-HTML 3D/2D browser games, arcade shooters, racers, tower 
 <sub>2.5D tactical tower defense game with open-field mazing, recalculating dynamic A* pathfinding with anti-blocking path previews on every turret placement across 100 land, sea, and air waves.</sub><br>
 <sub><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-towers/"><b>🕹️ Play Live</b></a> · <a href="https://x.com/ammaar/status/2110057936579973350">▶ Video / Post</a> · <a href="https://github.com/ammaarreshi/argon-games/tree/main/argon-towers">📦 Source</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/the-corridor/"><img src="https://raw.githubusercontent.com/ammaarreshi/argon-games/main/docs/screenshots/the-corridor.png" width="100%" alt="The Corridor"></a><br>
 <img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/the-corridor/">The Corridor</a></b><br>
@@ -489,8 +563,6 @@ Zero-dependency single-HTML 3D/2D browser games, arcade shooters, racers, tower 
 <sub>Official Google Antigravity showcase: a neon synthwave 3D mini-golf game built in one shot from a single prompt using Gemini 4 Neon with multi-agent Swarm orchestration.</sub><br>
 <sub><a href="https://x.com/antigravity/status/2123176067380711725">▶ Video / Post</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/GlitterPixely/status/2123235794747891968"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/posters/case-65-1-df9397699125.jpg" width="100%" alt="Gaussian Splatting Bakery Platformer"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/GlitterPixely/status/2123235794747891968">Gaussian Splatting Bakery Platformer</a></b><br>
@@ -498,6 +570,8 @@ Zero-dependency single-HTML 3D/2D browser games, arcade shooters, racers, tower 
 <sub>Transforms a C++20 and WebGPU 3D Gaussian Splatting rendering engine with Gemini 4 Neon into a playable four-tower bakery platformer with jumping and obstacle courses.</sub><br>
 <sub><a href="https://x.com/GlitterPixely/status/2123235794747891968">▶ Video / Post</a> · <a href="prompts/community-prompts.md#neon-gaussian-splatting-platformer">📝 Creator's Prompt (Free)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/vamsibatchuk/status/2122509308797579477"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2122509308797579477.webp" width="100%" alt="Tactical FPS Browser Game"></a><br>
 <img src="assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/vamsibatchuk/status/2122509308797579477">Tactical FPS Browser Game</a></b><br>
@@ -512,8 +586,6 @@ Zero-dependency single-HTML 3D/2D browser games, arcade shooters, racers, tower 
 <sub>3D physics-driven WebGL Mahjong game built in Google AI Studio, featuring realistic clear-coat tile reflections and crisp collision interactions.</sub><br>
 <sub><a href="https://play-mahjong.ai.studio"><b>🕹️ Play Live</b></a> · <a href="https://x.com/soumyadesign/status/2110051476253102492">▶ Video / Post</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://perigee-sycamore-court-2608.netlify.app/"><img src="https://media.skillry.dev/gemini-4-argon/2110179213487534366/preview.52e53c5adb9b.webp" width="100%" alt="Imminence — Atmospheric Sci-Fi Game"></a><br>
 <img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://perigee-sycamore-court-2608.netlify.app/">Imminence — Atmospheric Sci-Fi Game</a></b><br>
@@ -521,6 +593,8 @@ Zero-dependency single-HTML 3D/2D browser games, arcade shooters, racers, tower 
 <sub>Immersive atmospheric sci-fi exploration game with a playable live demo, generated by Ethan Mollick from a vague one-sentence mood prompt about a giant unknown presence descending on the suburbs and a sense of imminence.</sub><br>
 <sub><a href="https://perigee-sycamore-court-2608.netlify.app/"><b>🕹️ Play Live</b></a> · <a href="https://x.com/emollick/status/2110179213487534366">▶ Video / Post</a> · <a href="prompts/community-prompts.md#argon-imminence-game">📝 Creator's Prompt (Free)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/MathiBarea/status/2125016726224212386"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-24/posters/case-261-1-62412c1ed0e3.jpg" width="100%" alt="Torchlit 3D Dungeon Explorer"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/MathiBarea/status/2125016726224212386">Torchlit 3D Dungeon Explorer</a></b><br>
@@ -535,8 +609,6 @@ Zero-dependency single-HTML 3D/2D browser games, arcade shooters, racers, tower 
 <sub>Single-HTML arcade driving action game TAJ VICE rapidly generated with Gemini 4 Hydrogen, demonstrating how a lightweight high-speed model handles a complete gameplay loop.</sub><br>
 <sub><a href="https://taj-vice.sahilpanhotra.workers.dev"><b>🕹️ Play Live</b></a> · <a href="https://x.com/SahilPanhotra/status/2121909681514074328">▶ Video / Post</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/dungeon-game/"><img src="https://pbs.twimg.com/amplify_video_thumb/2125000303015854081/img/WQHNiPC7xl1m9yXb.jpg" width="100%" alt="100KB Single-HTML Shader Dungeon Game"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://kevintngo.github.io/dungeon-game/">100KB Single-HTML Shader Dungeon Game</a></b><br>
@@ -544,6 +616,8 @@ Zero-dependency single-HTML 3D/2D browser games, arcade shooters, racers, tower 
 <sub>Playable 100KB single-HTML dungeon crawler built by Gemini 4 Neon from Loktar&#x27;s prompt, rendered purely with GLSL shaders and zero external textures or 3D models directly in the browser.</sub><br>
 <sub><a href="https://kevintngo.github.io/dungeon-game/"><b>🕹️ Play Live</b></a> · <a href="https://x.com/kevin_t_ngo/status/2125001629850345678">▶ Video / Post</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://frogferry.chirostudio.xyz/"><img src="https://pbs.twimg.com/amplify_video_thumb/2125937082686152704/img/6uoR-yby86Fn3eRy.jpg" width="100%" alt="Three.js WebGPU Frog Ferry Game"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://frogferry.chirostudio.xyz/">Three.js WebGPU Frog Ferry Game</a></b><br>
@@ -558,8 +632,6 @@ Zero-dependency single-HTML 3D/2D browser games, arcade shooters, racers, tower 
 <sub>One-shot &quot;silicon-to-screen&quot; computer by Gemini 4 Neon Extra High: a Rust/WASM 2,001-gate 8-bit CPU running Breakout in Three.js with seamless zoom down to transistors and live gate short-circuiting that glitches gameplay.</sub><br>
 <sub><a href="https://x.com/caffine_code/status/2124923310597349627">▶ Video / Post</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://aphelion.pplx.app"><img src="assets/banner.svg" width="100%" alt="Aphelion Station browser arena shooter"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://aphelion.pplx.app">Aphelion Station browser arena shooter</a></b><br>
@@ -567,6 +639,8 @@ Zero-dependency single-HTML 3D/2D browser games, arcade shooters, racers, tower 
 <sub>Playable Quake-like browser arena shooter from space-station halls to open decks with four energy weapons: Fable 5.2 orchestrated Perplexity agents while Gemini 4 Neon coded volumetric plasma, spiral-trail railbeams, rocket smoke, raymarched heat-warped fireballs, forked lightning, and cooling scorch marks.</sub><br>
 <sub><a href="https://aphelion.pplx.app"><b>🕹️ Play Live</b></a> · <a href="https://x.com/AravSrinivas/status/2127435993674641499">▶ Video / Post</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://aistudio.google.com/social_preview/apps/bundled/chamonix_ski_sim/"><img src="assets/banner.svg" width="100%" alt="Chamonix Ski Simulator"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://aistudio.google.com/social_preview/apps/bundled/chamonix_ski_sim/">Chamonix Ski Simulator</a></b><br>
@@ -581,8 +655,6 @@ Zero-dependency single-HTML 3D/2D browser games, arcade shooters, racers, tower 
 <sub>No-download browser 2D anime stick-figure fighter Shadow Arena built by Gemini 4 Neon, packing 8 elemental heroes, 3v3 brawls, an 8-team tournament mode, and a 15-stage story campaign.</sub><br>
 <sub><a href="https://shadow-war-1.cloud.run/"><b>🕹️ Play Live</b></a> · <a href="https://x.com/KrivOnee/status/2127508106892755325">▶ Video / Post</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/0xBakeer/status/2126408216669986995"><img src="assets/banner.svg" width="100%" alt="Eternal Cylinder Herd Escape"></a><br>
 <img src="assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/0xBakeer/status/2126408216669986995">Eternal Cylinder Herd Escape</a></b><br>
@@ -590,6 +662,8 @@ Zero-dependency single-HTML 3D/2D browser games, arcade shooters, racers, tower 
 <sub>Zero-asset single-file WebGL fusion of The Eternal Cylinder and After Us by Gemini 4 Carbon, featuring a pursuing basalt-titanium cylinder, real-time mutations, Trebhum herds, regrowing grass, full PBR, 4K shadows, custom GLSL, and Web Audio.</sub><br>
 <sub><a href="https://x.com/0xBakeer/status/2126408216669986995">▶ Video / Post</a> · <a href="https://gist.github.com/0xBakeer/e9aa643c2350d0b7d47df998efd918f2">📦 Source</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://aistudio.google.com/social_preview/apps/bundled/wizard-chess-3d"><img src="assets/banner.svg" width="100%" alt="Wizard Chess 3D"></a><br>
 <img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://aistudio.google.com/social_preview/apps/bundled/wizard-chess-3d">Wizard Chess 3D</a></b><br>
@@ -604,12 +678,53 @@ Zero-dependency single-HTML 3D/2D browser games, arcade shooters, racers, tower 
 <sub>One-prompt, zero-asset single-file 8x8 isometric city builder with inline SVG icons by Gemini 4 Neon: starts with moving cars and streets, lets players place towers, houses, parks, water, and roads, and toggles day/night headlights/windows plus clear, rain, and snow weather.</sub><br>
 <sub><a href="https://x.com/witcheer/status/2131418742315737583">▶ Video / Post</a> · <a href="prompts/community-prompts.md#neon-single-file-8x8-isometric-city-builder">📝 Creator's Prompt (Free)</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://plamen0606.itch.io/bitbound-isles"><img src="https://seo-single-frontend-1300249583.cos.ap-hongkong.myqcloud.com/artifacts/9c6f910b6a242ca9917bdaeb097496e9ba93e88057365d077f6a702624a02115/kit/neon-g020.webp" width="100%" alt="Bitbound Isles"></a><br>
+<img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://plamen0606.itch.io/bitbound-isles">Bitbound Isles</a></b><br>
+<sub><a href="https://x.com/Plamskiii">@Plamskiii</a> · <code>Pixel Art</code> <code>Arcade</code></sub><br>
+<sub>A top-down pixel adventure set on an archipelago. The update adds a twelve-level campaign, extra power-ups and an endless mode.</sub><br>
+<sub><a href="https://plamen0606.itch.io/bitbound-isles"><b>🕹️ Play Live</b></a> · <a href="https://x.com/Plamskiii/status/2126313410891809215">▶ Video / Post</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://poke-kart.pages.dev/"><img src="https://seo-single-frontend-1300249583.cos.ap-hongkong.myqcloud.com/artifacts/d897e92d3665b69e69e0a8560d0ea1bba746d109e40dc770068750bf47bb1e77/kit/gm-neon-n015.webp" width="100%" alt="PokéKart GP"></a><br>
+<img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://poke-kart.pages.dev/">PokéKart GP</a></b><br>
+<sub><a href="https://x.com/MozeTech">@MozeTech</a> · <code>Kart Racing</code> <code>3D</code> <code>Browser Game</code></sub><br>
+<sub>A fan-made browser kart racer sends its cast through circuits in two regions with a close chase camera.</sub><br>
+<sub><a href="https://poke-kart.pages.dev/"><b>🕹️ Play Live</b></a> · <a href="https://x.com/MozeTech/status/2123635630118998044">▶ Video / Post</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://backyard-rascals.vercel.app"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110367201786314935.webp" width="100%" alt="Backyard Rascals"></a><br>
+<img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://backyard-rascals.vercel.app">Backyard Rascals</a></b><br>
+<sub><a href="https://x.com/chongdashu">@chongdashu</a> · <code>Multiplayer</code> <code>3D</code> <code>Cursor</code></sub><br>
+<sub>Two teams of cartoon animals race for the flag in a backyard arena. The creator built this three-on-three multiplayer game with Argon in Cursor.</sub><br>
+<sub><a href="https://backyard-rascals.vercel.app"><b>🕹️ Play Live</b></a> · <a href="https://x.com/chongdashu/status/2110367201786314935">▶ Video / Post</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/CyberSlopFM/status/2132469310362927567"><img src="https://pbs.twimg.com/amplify_video_thumb/2132469138027397120/img/OBMEFlXAiEQ4hf2R.jpg" width="100%" alt="APEX FUJI: SAKURA GP — Browser 3D F1 Strategy Game"></a><br>
+<img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/CyberSlopFM/status/2132469310362927567">APEX FUJI: SAKURA GP — Browser 3D F1 Strategy Game</a></b><br>
+<sub><a href="https://x.com/CyberSlopFM">@CyberSlopFM</a> · <code>Three.js</code> <code>WebGL2</code> <code>GLSL</code></sub><br>
+<sub>End-to-end playable browser 3D F1 strategy game built with Gemini 4 Neon in Three.js/WebGL2 and custom GLSL, featuring a Mt. Fuji sakura circuit, dynamic wet-weather racing, and a live pit-wall HUD.</sub><br>
+<sub><a href="https://x.com/CyberSlopFM/status/2132469310362927567">▶ Video / Post</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://lightwire.chirostudio.xyz/"><img src="https://pbs.twimg.com/amplify_video_thumb/2132459187514806272/img/wJBgOae7Pdp_4zsb.jpg" width="100%" alt="Lightwire — Playable Three.js Weekend Browser Game"></a><br>
+<img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://lightwire.chirostudio.xyz/">Lightwire — Playable Three.js Weekend Browser Game</a></b><br>
+<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · <code>Three.js</code> <code>Tripo MCP</code> <code>Web Game</code></sub><br>
+<sub>Free playable 3D browser game built over a weekend with Gemini 4 Neon, Tripo 3.5 MCP, and Three.js, published with an instant browser demo.</sub><br>
+<sub><a href="https://lightwire.chirostudio.xyz/"><b>🕹️ Play Live</b></a> · <a href="https://x.com/chirovisuals/status/2132460663901413860">▶ Video / Post</a></sub>
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
 </details>
 
-<p align="center"><b><a href="catalog/games.md">See all 142 works in Games & Playable Worlds →</a></b></p>
+<p align="center"><b><a href="catalog/games.md">See all 171 works in Games & Playable Worlds →</a></b></p>
 <div align="right"><a href="#contents">↑ Back to contents</a></div>
 
 <a id="3d-scenes"></a>
@@ -690,7 +805,7 @@ Interactive natural landscapes, space exploration, historical reconstructions, a
 </table>
 
 <details>
-<summary><b>Show +13 more featured picks</b></summary>
+<summary><b>Show +15 more featured picks</b></summary>
 
 <table>
 <tr>
@@ -793,14 +908,26 @@ Interactive natural landscapes, space exploration, historical reconstructions, a
 <sub>PixiJS-featured interactive 3D ink-wash and sunlight portal experience &quot;Sunlit Ink,&quot; built with Gemini 4 Neon on PixiJS 3D and WebGPU with a live browser demo of cross-space parallax portals.</sub><br>
 <sub><a href="https://sunlit.bananadogstudios.com/?autoplay=1"><b>🕹️ Play Live</b></a> · <a href="https://x.com/PixiJS/status/2131481898140496288">▶ Video / Post</a></sub>
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a href="https://spite.github.io/codevember-2026/17/"><img src="https://raw.githubusercontent.com/spite/codevember-2026/main/screenshots/17.jpg" width="100%" alt="Codevember 17: Kelp"></a><br>
+<img src="assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://spite.github.io/codevember-2026/17/">Codevember 17: Kelp</a></b><br>
+<sub><a href="https://github.com/spite">@spite</a> · <code>Three.js</code> <code>Underwater</code> <code>Simulation</code></sub><br>
+<sub>Look up from the reef as several kinds of kelp move with the current and sunlight filters through the canopy. Hydrogen started the build and Opus 5.5 finished it.</sub><br>
+<sub><a href="https://spite.github.io/codevember-2026/17/"><b>🕹️ Play Live</b></a> · <a href="https://github.com/spite/codevember-2026/blob/main/17/README.md">📦 Repository</a> · <a href="https://github.com/spite/codevember-2026/tree/main/17">📦 Source</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/SanjayBuildsAI/status/2132431947121004578"><img src="https://pbs.twimg.com/amplify_video_thumb/2132430304149487616/img/NbuB6vxnlM9ZW_os.jpg" width="100%" alt="Polychrome 4K Parthenon Reconstruction in Blender (438 BCE)"></a><br>
+<img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/SanjayBuildsAI/status/2132431947121004578">Polychrome 4K Parthenon Reconstruction in Blender (438 BCE)</a></b><br>
+<sub><a href="https://x.com/SanjayBuildsAI">@SanjayBuildsAI</a> · <code>Blender</code> <code>4K 3D</code> <code>Historical Reconstruction</code></sub><br>
+<sub>4K historical reconstruction of the 438 BCE Parthenon built with Gemini 4 Neon and Blender, transitioning from weathered ruins to cinnabar red, Egyptian blue, gold leaf, bronze doors, and the chryselephantine Athena reflected in olive oil.</sub><br>
+<sub><a href="https://x.com/SanjayBuildsAI/status/2132431947121004578">▶ Video / Post</a></sub>
+</td>
 </tr>
 </table>
 
 </details>
 
-<p align="center"><b><a href="catalog/3d-scenes.md">See all 201 works in 3D Scenes & Interactive Experiences →</a></b></p>
+<p align="center"><b><a href="catalog/3d-scenes.md">See all 232 works in 3D Scenes & Interactive Experiences →</a></b></p>
 <div align="right"><a href="#contents">↑ Back to contents</a></div>
 
 <a id="voxels-architecture"></a>
@@ -811,12 +938,28 @@ High-density voxel dioramas (castles, pagodas, floating islands), procedural cit
 <table>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/cfenghub/status/2128004458382823567"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2128004458382823567.webp" width="100%" alt="Twilight Floating Island"></a><br>
+<img src="assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/cfenghub/status/2128004458382823567">Twilight Floating Island</a></b><br>
+<sub><a href="https://x.com/cfenghub">@cfenghub</a> · <code>Three.js</code> <code>3DGS</code> <code>Pixel Art</code></sub><br>
+<sub>A Three.js village uses about 210,000 Gaussian splats for light and shade. A pixel palette ties the windmill, houses and lighthouse together at dusk.</sub><br>
+<sub><a href="https://x.com/cfenghub/status/2128004458382823567">▶ Video / Post</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://vestigial-ruins.ai.studio"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2111932070079701238.webp" width="100%" alt="Vestigia: Five Ruins in 3D"></a><br>
+<img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://vestigial-ruins.ai.studio">Vestigia: Five Ruins in 3D</a></b><br>
+<sub><a href="https://x.com/soumyadesign">@soumyadesign</a> · <code>Three.js</code> <code>WebGL2</code> <code>GLSL</code></sub><br>
+<sub>Explore five historic ruins with six spatial annotations per monument. An SVG information layer follows the WebGL2 geometry.</sub><br>
+<sub><a href="https://vestigial-ruins.ai.studio"><b>🕹️ Play Live</b></a> · <a href="https://x.com/soumyadesign/status/2111932070079701238">▶ Video / Post</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/dummerspast39/status/2112989454239416450"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-carbon-guide-and-use-cases/posters/2112989347301519360-42c02806db71.jpg" width="100%" alt="Hogwarts Voxel Castle Build"></a><br>
 <img src="assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/dummerspast39/status/2112989454239416450">Hogwarts Voxel Castle Build</a></b><br>
 <sub><a href="https://x.com/dummerspast39">@dummerspast39</a> · <code>Three.js</code> <code>Voxel</code> <code>InstancedMesh</code></sub><br>
 <sub>Expansive voxel build of Hogwarts School of Witchcraft and Wizardry created by Gemini 4 Carbon, recreating the cliff base, main towers, Great Hall, and surrounding lake.</sub><br>
 <sub><a href="https://x.com/dummerspast39/status/2112989454239416450">▶ Video / Post</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/SamuelAlbanie/status/2123174412488716605"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/posters/case-36-1-72acb7ce83d2.jpg" width="100%" alt="King&#x27;s College Chapel 3D Cutaway"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/SamuelAlbanie/status/2123174412488716605">King&#x27;s College Chapel 3D Cutaway</a></b><br>
@@ -831,8 +974,6 @@ High-density voxel dioramas (castles, pagodas, floating islands), procedural cit
 <sub>Single-HTML steampunk 3D voxel city featuring trains running through city districts, cruising airships overhead, and multi-level urban architecture.</sub><br>
 <sub><a href="https://x.com/Adidotdev/status/2120158160074002823">▶ Video / Post</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/SPAC89/status/2112849450993336595"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-carbon-guide-and-use-cases/posters/2112848304245481472-1988e3f7ab74.jpg" width="100%" alt="Sky Railway Voxel City"></a><br>
 <img src="assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/SPAC89/status/2112849450993336595">Sky Railway Voxel City</a></b><br>
@@ -840,6 +981,8 @@ High-density voxel dioramas (castles, pagodas, floating islands), procedural cit
 <sub>Miniature voxel diorama blending cloud-high elevated railways with urban towers as trains shuttle across sky-spanning arch bridges between floating island buildings.</sub><br>
 <sub><a href="https://x.com/SPAC89/status/2112849450993336595">▶ Video / Post</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Lentils80/status/2123226306351661099"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/posters/case-51-1-e38a5f2c5e9e.jpg" width="100%" alt="Voxel Fantasy Castle (Neon xHigh)"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/Lentils80/status/2123226306351661099">Voxel Fantasy Castle (Neon xHigh)</a></b><br>
@@ -854,8 +997,6 @@ High-density voxel dioramas (castles, pagodas, floating islands), procedural cit
 <sub>3D multi-arch stone railway viaduct spanning a lush green river valley, complete with a moving steam train and multi-angle camera switching.</sub><br>
 <sub><a href="https://x.com/SamuelAlbanie/status/2123174416154759418">▶ Video / Post</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/choblin29/status/2120189430782734608"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2120189430782734608.webp" width="100%" alt="Interactive 3D Exhibition of Eiffel Tower Construction"></a><br>
 <img src="assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/choblin29/status/2120189430782734608">Interactive 3D Exhibition of Eiffel Tower Construction</a></b><br>
@@ -863,6 +1004,14 @@ High-density voxel dioramas (castles, pagodas, floating islands), procedural cit
 <sub>Interactive 3D digital exhibition reconstructing the phased iron-structure construction of the Eiffel Tower from 1887 to 1889.</sub><br>
 <sub><a href="https://x.com/choblin29/status/2120189430782734608">▶ Video / Post</a></sub>
 </td>
+</tr>
+</table>
+
+<details>
+<summary><b>Show +9 more featured picks</b></summary>
+
+<table>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/LeslieNooteboom/status/2120204269173563872"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2120204269173563872.webp" width="100%" alt="Cinematic Walkthrough of Coventry Cathedral"></a><br>
 <img src="assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/LeslieNooteboom/status/2120204269173563872">Cinematic Walkthrough of Coventry Cathedral</a></b><br>
@@ -877,14 +1026,6 @@ High-density voxel dioramas (castles, pagodas, floating islands), procedural cit
 <sub>In-browser Minecraft survival mode recreation supporting infinite random-seed multi-biome terrain, a crafting system, and day-night cycles, accompanied by the full prompt.</sub><br>
 <sub><a href="https://x.com/JeudryPena28376/status/2110190016097866107">▶ Video / Post</a> · <a href="prompts/community-prompts.md#minecraft-browser-survival">📝 Creator's Prompt (Free)</a></sub>
 </td>
-</tr>
-</table>
-
-<details>
-<summary><b>Show +5 more featured picks</b></summary>
-
-<table>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/yohakujpn/status/2121146464466604147"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gemini-4-hydrogen-use-cases/hydrogen-20261117/media/2121146464466604147-1-poster-34aeeb54a6af.jpg" width="100%" alt="Cities: Skylines-Style 3D City Builder"></a><br>
 <img src="assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/yohakujpn/status/2121146464466604147">Cities: Skylines-Style 3D City Builder</a></b><br>
@@ -892,6 +1033,8 @@ High-density voxel dioramas (castles, pagodas, floating islands), procedural cit
 <sub>Interactive 3D road-planning and zoned city-building tool inspired by Cities: Skylines, rapidly prototyped with Gemini 4 Hydrogen.</sub><br>
 <sub><a href="https://x.com/yohakujpn/status/2121146464466604147">▶ Video / Post</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/npaka123/status/2110115515331129364"><img src="https://media.skillry.dev/gemini-4-argon/2110115515331129364/preview.531fa2b7461b.webp" width="100%" alt="Procedural Japanese Shrine via Blender 5.x Python"></a><br>
 <img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/npaka123/status/2110115515331129364">Procedural Japanese Shrine via Blender 5.x Python</a></b><br>
@@ -906,8 +1049,6 @@ High-density voxel dioramas (castles, pagodas, floating islands), procedural cit
 <sub>Cross-model relay build where Gemini 4 Hydrogen procedurally sculpted St. Paul&#x27;s Cathedral&#x27;s dome and colonnades in a 6,742-line single HTML file before Neon added custom GLSL aurora skies and tree shaders.</sub><br>
 <sub><a href="https://x.com/doe_naps/status/2124548607064064494">▶ Video / Post</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/sonuv_dev/status/2127245344522322125"><img src="assets/banner.svg" width="100%" alt="Self-building voxel metropolis"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/sonuv_dev/status/2127245344522322125">Self-building voxel metropolis</a></b><br>
@@ -915,6 +1056,8 @@ High-density voxel dioramas (castles, pagodas, floating islands), procedural cit
 <sub>Single-file Three.js r128 self-building voxel city with zero external models or textures: bare twin islands sprout arch bridges, cranes, towers, traffic, pedestrians, and boats from day into dusk, with the full prompt shared in a reply.</sub><br>
 <sub><a href="https://x.com/sonuv_dev/status/2127245344522322125">▶ Video / Post</a> · <a href="prompts/community-prompts.md#neon-self-building-voxel-metropolis">📝 Creator's Prompt (Free)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/IamEmily2050/status/2128527073589473636"><img src="assets/banner.svg" width="100%" alt="Saltcrown Voxel City"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/IamEmily2050/status/2128527073589473636">Saltcrown Voxel City</a></b><br>
@@ -922,13 +1065,26 @@ High-density voxel dioramas (castles, pagodas, floating islands), procedural cit
 <sub>Pure-code 1.8 km-square salt-flat fantasy voxel capital &quot;Saltcrown&quot; built in Antigravity with Gemini 4 Neon High: 12.53M voxels across 3,513 streamed chunks, salt-pillar causeways, towering palaces, and 2,860 torch/window lights rendered in 4K.</sub><br>
 <sub><a href="https://x.com/IamEmily2050/status/2128527073589473636">▶ Video / Post</a></sub>
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a href="https://labs.drashya.in/ashaval-neon/"><img src="https://seo-single-frontend-1300249583.cos.ap-hongkong.myqcloud.com/artifacts/6c2ae26f052aebe4186329cb6a392e7d4fcb2eb6c81a91e481b8970cc405ff62/kit/neon-g027.webp" width="100%" alt="Ashaval in Vermilion and Gold"></a><br>
+<img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://labs.drashya.in/ashaval-neon/">Ashaval in Vermilion and Gold</a></b><br>
+<sub><a href="https://x.com/drashyakuruwa">@drashyakuruwa</a> · <code>Interactive Architecture</code> <code>3D</code></sub><br>
+<sub>Walk through an Ahmedabad cityscape rebuilt from a painting. The vermilion and gold palette is one of three switchable moods.</sub><br>
+<sub><a href="https://labs.drashya.in/ashaval-neon/"><b>🕹️ Play Live</b></a> · <a href="https://x.com/drashyakuruwa/status/2123785995661529315">▶ Video / Post</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/cfenghub/status/2117463779315462501"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2117463779315462501.webp" width="100%" alt="Life on a Floating Voxel Island"></a><br>
+<img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/cfenghub/status/2117463779315462501">Life on a Floating Voxel Island</a></b><br>
+<sub><a href="https://x.com/cfenghub">@cfenghub</a> · <code>Three.js</code> <code>Voxel</code> <code>Simulation</code></sub><br>
+<sub>Villagers seek shelter, eat and watch passing balloons as weather and daylight change on a floating voxel island built in one HTML file.</sub><br>
+<sub><a href="https://x.com/cfenghub/status/2117463779315462501">▶ Video / Post</a></sub>
+</td>
 </tr>
 </table>
 
 </details>
 
-<p align="center"><b><a href="catalog/voxels-architecture.md">See all 43 works in Voxel Worlds & Procedural Architecture →</a></b></p>
+<p align="center"><b><a href="catalog/voxels-architecture.md">See all 62 works in Voxel Worlds & Procedural Architecture →</a></b></p>
 <div align="right"><a href="#contents">↑ Back to contents</a></div>
 
 <a id="mechanical-cutaways"></a>
@@ -938,6 +1094,13 @@ Precision horology, aero/automotive engines, ancient mechanisms, and robotics vi
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://glass-works.ai/cameras"><img src="https://glass-works.ai/assets/cameras/503cx-v2.webp" width="100%" alt="GlassWorks Film Cameras"></a><br>
+<img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://glass-works.ai/cameras">GlassWorks Film Cameras</a></b><br>
+<sub><a href="https://x.com/trondw">@trondw</a> · <code>Three.js</code> <code>Optics</code> <code>Procedural Modeling</code></sub><br>
+<sub>Explore nine film cameras and their lenses at millimeter scale. The source shows how procedural bodies, apertures and shutters fit together.</sub><br>
+<sub><a href="https://glass-works.ai/cameras"><b>🕹️ Play Live</b></a> · <a href="https://x.com/trondw/status/2126375249201783194">▶ Video / Post</a> · <a href="https://github.com/TrondW/glassworks-cameras">📦 Source</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/noclipepe/status/2115556254101692515"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2115556254101692515.webp" width="100%" alt="Robotic Eye Blinking, Focusing &amp; Exploding into Parts"></a><br>
 <img src="assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/noclipepe/status/2115556254101692515">Robotic Eye Blinking, Focusing &amp; Exploding into Parts</a></b><br>
@@ -952,6 +1115,8 @@ Precision horology, aero/automotive engines, ancient mechanisms, and robotics vi
 <sub>Real-time WebGL2 grand complication tourbillon mechanical wristwatch showcasing sapphire crystal refraction, brushed metal chamfers, and intricate multi-layer escapement gear trains.</sub><br>
 <sub><a href="https://x.com/noahvisualsx/status/2120319133254557926">▶ Video / Post</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/lemomo_ai/status/2110187446906613901"><img src="https://media.skillry.dev/gemini-4-argon/2110187446906613901/preview.dcc7fc44f1fa.webp" width="100%" alt="Interactive Exploded Automatic Mechanical Watch"></a><br>
 <img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/lemomo_ai/status/2110187446906613901">Interactive Exploded Automatic Mechanical Watch</a></b><br>
@@ -959,8 +1124,6 @@ Precision horology, aero/automotive engines, ancient mechanisms, and robotics vi
 <sub>Interactive 3D automatic mechanical watch in a single index.html file with layer-by-layer exploded disassembly, accompanied by a detailed 1,000-character Chinese engineering-constraint prompt.</sub><br>
 <sub><a href="https://x.com/lemomo_ai/status/2110187446906613901">▶ Video / Post</a> · <a href="prompts/community-prompts.md#exploded-mechanical-watch">📝 Creator's Prompt (Free)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/SamuelAlbanie/status/2123174403038982379"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/posters/case-33-1-e80ac8cce5ad.jpg" width="100%" alt="Babbage&#x27;s Difference Engine No. 2"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/SamuelAlbanie/status/2123174403038982379">Babbage&#x27;s Difference Engine No. 2</a></b><br>
@@ -975,6 +1138,8 @@ Precision horology, aero/automotive engines, ancient mechanisms, and robotics vi
 <sub>Interactive 3D reconstruction of the ancient Greek Antikythera Mechanism, allowing switching between the corroded seabed artifact state, reconstructed internal bronze gears, and astronomical calendar dials.</sub><br>
 <sub><a href="https://x.com/SamuelAlbanie/status/2123174406419828813">▶ Video / Post</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://thtbee.github.io/waggles/kestrel-k1/"><img src="https://media.skillry.dev/gemini-4-argon/2110390964028330106/preview.608fd92657c6.webp" width="100%" alt="Kestrel K1 Futuristic Humanoid Robot"></a><br>
 <img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://thtbee.github.io/waggles/kestrel-k1/">Kestrel K1 Futuristic Humanoid Robot</a></b><br>
@@ -982,8 +1147,6 @@ Precision horology, aero/automotive engines, ancient mechanisms, and robotics vi
 <sub>Futuristic bipedal humanoid robot viewer built iteratively with Three.js and Blender, featuring full-body armor exploded views and multiple preset poses alongside a live demo and source code.</sub><br>
 <sub><a href="https://thtbee.github.io/waggles/kestrel-k1/"><b>🕹️ Play Live</b></a> · <a href="https://x.com/thtbee_/status/2110390964028330106">▶ Video / Post</a> · <a href="https://github.com/thtbee/waggles">📦 Source</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/SamuelAlbanie/status/2123174409284260270"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/posters/case-35-1-acc3f3a6f94a.jpg" width="100%" alt="3D Aerodynamic Visual Wind Tunnel"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/SamuelAlbanie/status/2123174409284260270">3D Aerodynamic Visual Wind Tunnel</a></b><br>
@@ -998,6 +1161,14 @@ Precision horology, aero/automotive engines, ancient mechanisms, and robotics vi
 <sub>Interactive 3D helicopter engineering viewer supporting layered inspection of the rotor swashplate, turboshaft engine bay, and fuselage structure.</sub><br>
 <sub><a href="https://x.com/RoundtableSpace/status/2115794531136258115">▶ Video / Post</a></sub>
 </td>
+</tr>
+</table>
+
+<details>
+<summary><b>Show +14 more featured picks</b></summary>
+
+<table>
+<tr>
 <td width="33%" valign="top">
 <a href="https://seraphimserapis.github.io/Argon-18-Nitrogen-Pro-Demo/"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110041849767383472.webp" width="100%" alt="Argon 18 Nitrogen Pro Road Bike Demo"></a><br>
 <img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://seraphimserapis.github.io/Argon-18-Nitrogen-Pro-Demo/">Argon 18 Nitrogen Pro Road Bike Demo</a></b><br>
@@ -1005,14 +1176,6 @@ Precision horology, aero/automotive engines, ancient mechanisms, and robotics vi
 <sub>Interactive 3D product showcase for the Argon 18 Nitrogen Pro carbon aero road bike, offering live free-orbit inspection of frame geometry and drivetrain components.</sub><br>
 <sub><a href="https://seraphimserapis.github.io/Argon-18-Nitrogen-Pro-Demo/"><b>🕹️ Play Live</b></a> · <a href="https://x.com/SeraAndroid/status/2110041849767383472">▶ Video / Post</a> · <a href="https://github.com/SeraphimSerapis/Argon-18-Nitrogen-Pro-Demo">📦 Source</a></sub>
 </td>
-</tr>
-</table>
-
-<details>
-<summary><b>Show +9 more featured picks</b></summary>
-
-<table>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/thebuggeddev/status/2123170821250400282"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2123170821250400282.webp" width="100%" alt="Robotic Quadruped Animated from Single Image"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/thebuggeddev/status/2123170821250400282">Robotic Quadruped Animated from Single Image</a></b><br>
@@ -1027,6 +1190,8 @@ Precision horology, aero/automotive engines, ancient mechanisms, and robotics vi
 <sub>Manipulable 3D bio-nanomechanical model of the mitochondrial ATP synthase molecular motor built with Gemini 4 Hydrogen, clearly illustrating proton-gradient-driven rotor synthesis.</sub><br>
 <sub><a href="https://sidramiconi.com/atp-synthase/"><b>🕹️ Play Live</b></a> · <a href="https://x.com/SidraMiconi/status/2121745863827697687">▶ Video / Post</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/thebuggeddev/status/2126004214560383328"><img src="https://pbs.twimg.com/amplify_video_thumb/2126003187874512896/img/S58idkTVvQHP2nlz.jpg" width="100%" alt="Mechanical Octopus with 135-Bone IK &amp; Cosserat Physics"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/thebuggeddev/status/2126004214560383328">Mechanical Octopus with 135-Bone IK &amp; Cosserat Physics</a></b><br>
@@ -1034,8 +1199,6 @@ Precision horology, aero/automotive engines, ancient mechanisms, and robotics vi
 <sub>Biomimetic mechanical octopus built by Gemini 4 Neon in Three.js WebGPU with a 135-bone procedural rig, terrain-adaptive inverse kinematics, Cosserat elastic-rod swimming physics, and a 9-stage tentacle grasping system.</sub><br>
 <sub><a href="https://x.com/thebuggeddev/status/2126004214560383328">▶ Video / Post</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/thebuggeddev/status/2127396006254006300"><img src="assets/banner.svg" width="100%" alt="Interactive Zeitmaschine mechanical sim"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/thebuggeddev/status/2127396006254006300">Interactive Zeitmaschine mechanical sim</a></b><br>
@@ -1050,6 +1213,8 @@ Precision horology, aero/automotive engines, ancient mechanisms, and robotics vi
 <sub>Same-brief Three.js horological macro benchmark across Carbon, Argon, and Hydrogen, rendering an interior watch view with a rotating rose-gold tourbillon cage and a breathing blued-steel hairspring.</sub><br>
 <sub><a href="https://x.com/teddyaisi/status/2121786734124175574">▶ Video / Post</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kimmonismus/status/2120940734090276969"><img src="assets/banner.svg" width="100%" alt="VANTA CORE 可拆解装置"></a><br>
 <img src="assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/kimmonismus/status/2120940734090276969">VANTA CORE 可拆解装置</a></b><br>
@@ -1057,8 +1222,6 @@ Precision horology, aero/automotive engines, ancient mechanisms, and robotics vi
 <sub>Interactive exploded cutaway of the fictional VANTA CORE device built with Gemini 4 Hydrogen, pairing Three.js materials and a shader-driven core with a slider separating six assembly groups for layer-by-layer inspection.</sub><br>
 <sub><a href="https://x.com/kimmonismus/status/2120940734090276969">▶ Video / Post</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AI_Insta07/status/2121167304037642446"><img src="assets/banner.svg" width="100%" alt="Exploded Butterfly"></a><br>
 <img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/AI_Insta07/status/2121167304037642446">Exploded Butterfly</a></b><br>
@@ -1073,6 +1236,8 @@ Precision horology, aero/automotive engines, ancient mechanisms, and robotics vi
 <sub>Layer-by-layer 720-frame exploded teardown of a 1,232-part Porsche 911 GT3 4.0L flat-six engine built in Blender 5.3 by Gemini 4 Neon along true assembly axes, honoring exact 102x81.5 mm bore/stroke, 138 mm titanium conrods, duplex timing chains, and six individual throttle bodies.</sub><br>
 <sub><a href="https://x.com/Motion_Viz/status/2127393962034119006">▶ Video / Post</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/alohaproxy/status/2122609183837049037"><img src="assets/banner.svg" width="100%" alt="Sci-Fi Mech Assembling and Launching in Three.js"></a><br>
 <img src="assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/alohaproxy/status/2122609183837049037">Sci-Fi Mech Assembling and Launching in Three.js</a></b><br>
@@ -1080,12 +1245,43 @@ Precision horology, aero/automotive engines, ancient mechanisms, and robotics vi
 <sub>Cinematic Three.js sci-fi mech assembly and launch animation one-shotted by Gemini 4 Hydrogen in under 5 minutes: armor modules fly in and lock together, the chest reactor charges up, and plasma thrusters blast off with a ground shockwave.</sub><br>
 <sub><a href="https://x.com/alohaproxy/status/2122609183837049037">▶ Video / Post</a> · <a href="prompts/community-prompts.md#hydrogen-sci-fi-mech-piece-by-piece-assembly-launch">📝 Creator's Prompt (Free)</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/_AndrewBiernat/status/2123586091173413201"><img src="https://seo-single-frontend-1300249583.cos.ap-hongkong.myqcloud.com/artifacts/6c2ae26f052aebe4186329cb6a392e7d4fcb2eb6c81a91e481b8970cc405ff62/kit/neon-g024.webp" width="100%" alt="A 1968 Spectrometer Revisited"></a><br>
+<img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/_AndrewBiernat/status/2123586091173413201">A 1968 Spectrometer Revisited</a></b><br>
+<sub><a href="https://x.com/_AndrewBiernat">@_AndrewBiernat</a> · <code>3D</code> <code>Blueprints</code> <code>Science Visualization</code></sub><br>
+<sub>Family blueprints from 1968 become an interactive model of a spectrometer the creator&#x27;s relative machined for NASA.</sub><br>
+<sub><a href="https://x.com/_AndrewBiernat/status/2123586091173413201">▶ Video / Post</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/FiniYang/status/2122303514907214287"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2122303514907214287.webp" width="100%" alt="Steam Locomotive in 68 Parts"></a><br>
+<img src="assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/FiniYang/status/2122303514907214287">Steam Locomotive in 68 Parts</a></b><br>
+<sub><a href="https://x.com/FiniYang">@FiniYang</a> · <code>Three.js</code> <code>Exploded View</code> <code>Kinematics</code></sub><br>
+<sub>A procedural steam locomotive separates into 68 parts along their assembly axes, revealing the valve gear, rods and boiler tubes.</sub><br>
+<sub><a href="https://x.com/FiniYang/status/2122303514907214287">▶ Video / Post</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://sam1983aing.github.io/senna-800kg/"><img src="https://raw.githubusercontent.com/Sam1983Aing/senna-800kg/main/media/senna-hero.jpg" width="100%" alt="Senna 800KG"></a><br>
+<img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://sam1983aing.github.io/senna-800kg/">Senna 800KG</a></b><br>
+<sub><a href="https://github.com/Sam1983Aing">@Sam1983Aing</a> · <code>Three.js</code> <code>Scroll Animation</code> <code>Automotive</code></sub><br>
+<sub>Scroll through a wind-tunnel study of a McLaren Senna, trace airflow, look through the body and change the paint. The author documents the initial Argon design pass.</sub><br>
+<sub><a href="https://sam1983aing.github.io/senna-800kg/"><b>🕹️ Play Live</b></a> · <a href="https://github.com/Sam1983Aing/senna-800kg">📦 Repository</a> · <a href="https://github.com/Sam1983Aing/senna-800kg/tree/main/src">📦 Source</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/TheCodeOfJoel/status/2132471922067665281"><img src="https://pbs.twimg.com/amplify_video_thumb/2132380773382823936/img/p-qmTjZSE9Qhvsym.jpg" width="100%" alt="Bambu Station L One-Shot 3D Hardware Model &amp; Blender Animation"></a><br>
+<img src="assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/TheCodeOfJoel/status/2132471922067665281">Bambu Station L One-Shot 3D Hardware Model &amp; Blender Animation</a></b><br>
+<sub><a href="https://x.com/TheCodeOfJoel">@TheCodeOfJoel</a> · <code>Blender</code> <code>Antigravity</code> <code>3D Modeling</code></sub><br>
+<sub>One-shot industrial hardware reconstruction where Gemini 4 Carbon in Antigravity researched photo references, modeled a Bambu Station L unit, and animated it in Blender in roughly 15 minutes.</sub><br>
+<sub><a href="https://x.com/TheCodeOfJoel/status/2132471922067665281">▶ Video / Post</a></sub>
+</td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
 </details>
 
-<p align="center"><b><a href="catalog/mechanical-cutaways.md">See all 55 works in Mechanical Engineering, Robotics & Cutaways →</a></b></p>
+<p align="center"><b><a href="catalog/mechanical-cutaways.md">See all 79 works in Mechanical Engineering, Robotics & Cutaways →</a></b></p>
 <div align="right"><a href="#contents">↑ Back to contents</a></div>
 
 <a id="shaders-particles"></a>
@@ -1095,6 +1291,13 @@ Pure GLSL fragment shaders, raymarched black holes and fractals, 100k+ glowing p
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://codevember-2026-day-14.andrewvoirol.com/"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2122000359602196495.webp" width="100%" alt="Tension: A Rubber Band Ball"></a><br>
+<img src="assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://codevember-2026-day-14.andrewvoirol.com/">Tension: A Rubber Band Ball</a></b><br>
+<sub><a href="https://x.com/AI_Andrew">@AI_Andrew</a> · <code>WebGPU</code> <code>Three.js</code> <code>Soft Body</code></sub><br>
+<sub>Pull at a tangle of colored rubber bands in Andrew Voirol&#x27;s WebGPU study of tension and release for Codevember day fourteen.</sub><br>
+<sub><a href="https://codevember-2026-day-14.andrewvoirol.com/"><b>🕹️ Play Live</b></a> · <a href="https://x.com/AI_Andrew/status/2122000359602196495">▶ Video / Post</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/sonuv_dev/status/2126548176022958516"><img src="https://pbs.twimg.com/media/HYMESf9a8AE2au9.jpg" width="100%" alt="Pure GLSL Fractal Experience"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/sonuv_dev/status/2126548176022958516">Pure GLSL Fractal Experience</a></b><br>
@@ -1109,6 +1312,8 @@ Pure GLSL fragment shaders, raymarched black holes and fractals, 100k+ glowing p
 <sub>Real-time Three.js GPU visual demo generated by Gemini 4 Neon in which 18,000 glowing particles smoothly interpolate and morph across complex 3D geometric topologies.</sub><br>
 <sub><a href="https://x.com/srikanthvaluri/status/2126568347878002939">▶ Video / Post</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/White1637402/status/2115819588382568478"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2115819588382568478.webp" width="100%" alt="Real-Time Kerr Black Hole Raymarching in WebGL2"></a><br>
 <img src="assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/White1637402/status/2115819588382568478">Real-Time Kerr Black Hole Raymarching in WebGL2</a></b><br>
@@ -1116,8 +1321,6 @@ Pure GLSL fragment shaders, raymarched black holes and fractals, 100k+ glowing p
 <sub>Real-time WebGL2 raymarching simulation of a rotating Kerr black hole modeling its asymmetric photon ring, relativistic Doppler brightening across the accretion disk, and spacetime frame-dragging.</sub><br>
 <sub><a href="https://x.com/White1637402/status/2115819588382568478">▶ Video / Post</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/essjaykay755/status/2110294802189463868"><img src="https://media.skillry.dev/gemini-4-argon/2110294802189463868/preview.1489da92741a.webp" width="100%" alt="Cinematic Gargantua Black Hole Shader"></a><br>
 <img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/essjaykay755/status/2110294802189463868">Cinematic Gargantua Black Hole Shader</a></b><br>
@@ -1132,6 +1335,8 @@ Pure GLSL fragment shaders, raymarched black holes and fractals, 100k+ glowing p
 <sub>Miniature cliff-and-beach landscape sealed inside a clear epoxy resin block, featuring realistic refraction and a custom GLSL soft-body water shader that wobbles like jelly on mouse interaction; includes the Chinese prompt.</sub><br>
 <sub><a href="https://x.com/Adidotdev/status/2110079828531794317">▶ Video / Post</a> · <a href="prompts/community-prompts.md#resin-miniature-island">📝 Creator's Prompt (Free)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/dummerspast39/status/2116470583097438519"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2116470583097438519.webp" width="100%" alt="Single-Shader Coca-Cola Bottle"></a><br>
 <img src="assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/dummerspast39/status/2116470583097438519">Single-Shader Coca-Cola Bottle</a></b><br>
@@ -1139,8 +1344,6 @@ Pure GLSL fragment shaders, raymarched black holes and fractals, 100k+ glowing p
 <sub>Renders an iconic contour glass Coca-Cola bottle, internal carbonation bubbles, and surface condensation droplet refraction purely through mathematical SDF shaders with zero external 3D models.</sub><br>
 <sub><a href="https://x.com/dummerspast39/status/2116470583097438519">▶ Video / Post</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/majidmanzarpour/status/2123654802626220217"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-109-1-06e38f5f5820.jpg" width="100%" alt="Procedural Kaiju Creature in Three.js TSL"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/majidmanzarpour/status/2123654802626220217">Procedural Kaiju Creature in Three.js TSL</a></b><br>
@@ -1155,6 +1358,14 @@ Pure GLSL fragment shaders, raymarched black holes and fractals, 100k+ glowing p
 <sub>Single-file translucent rainbow gummy bear desktop toy featuring subsurface scattering (SSS), grab-and-squeeze deformation, and bouncy jelly collisions, accompanied by a detailed 2,100-word prompt.</sub><br>
 <sub><a href="https://x.com/shpotes/status/2110222482632286672">▶ Video / Post</a> · <a href="prompts/community-prompts.md#gummy-bears-physics">📝 Creator's Prompt (Free)</a></sub>
 </td>
+</tr>
+</table>
+
+<details>
+<summary><b>Show +10 more featured picks</b></summary>
+
+<table>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/fofrAI/status/2110045963951956250"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110045963951956250.webp" width="100%" alt="Fourier Epicycles — Mona Lisa Slow Reveal"></a><br>
 <img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/fofrAI/status/2110045963951956250">Fourier Epicycles — Mona Lisa Slow Reveal</a></b><br>
@@ -1162,14 +1373,6 @@ Pure GLSL fragment shaders, raymarched black holes and fractals, 100k+ glowing p
 <sub>Mathematical Canvas 2D visualization cascading hundreds of rotating Fourier epicycles to draw the Mona Lisa in a single continuous stroke, shared with a reusable placeholder template prompt.</sub><br>
 <sub><a href="https://x.com/fofrAI/status/2110045963951956250">▶ Video / Post</a> · <a href="prompts/community-prompts.md#fourier-epicycles-template">📝 Creator's Prompt (Free)</a></sub>
 </td>
-</tr>
-</table>
-
-<details>
-<summary><b>Show +7 more featured picks</b></summary>
-
-<table>
-<tr>
 <td width="33%" valign="top">
 <a href="https://sam1983aing.github.io/ticket-tear/"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2113098378942828632.webp" width="100%" alt="Tearable Concert Ticket with Holographic Foil"></a><br>
 <img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://sam1983aing.github.io/ticket-tear/">Tearable Concert Ticket with Holographic Foil</a></b><br>
@@ -1184,6 +1387,8 @@ Pure GLSL fragment shaders, raymarched black holes and fractals, 100k+ glowing p
 <sub>Twenty AAA-grade spell VFX coded purely in Three.js with Gemini 4 Neon—including magic-circle energy rings, shockwave blasts, and elemental particle streams—with a companion Three.js game-skills pack later open-sourced by the creator.</sub><br>
 <sub><a href="https://x.com/majidmanzarpour/status/2126145225965863286">▶ Video / Post</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://wrong-nebula.github.io/radiant"><img src="https://pbs.twimg.com/media/HYDNKyDbMAAepWa.jpg" width="100%" alt="Radiant-GI: Real-Time 3-Bounce Global Illumination for Three.js"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://wrong-nebula.github.io/radiant">Radiant-GI: Real-Time 3-Bounce Global Illumination for Three.js</a></b><br>
@@ -1191,8 +1396,6 @@ Pure GLSL fragment shaders, raymarched black holes and fractals, 100k+ glowing p
 <sub>Radiant-GI, a zero-prebake real-time 3-bounce GPU patch path-tracing global illumination engine for Three.js powered by Gemini 4 Neon, complete with a live online demo and full open-source repository.</sub><br>
 <sub><a href="https://wrong-nebula.github.io/radiant"><b>🕹️ Play Live</b></a> · <a href="https://x.com/WrongNebula/status/2125937329248551253">▶ Video / Post</a> · <a href="https://github.com/wrong-nebula/radiant">📦 Source</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/sonuv_dev/status/2125135912082571730"><img src="https://pbs.twimg.com/amplify_video_thumb/2125135078946922496/img/YkRU53jFkhb02bIK.jpg" width="100%" alt="Interactive Mediterranean Pool with Real-Time Caustics"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/sonuv_dev/status/2125135912082571730">Interactive Mediterranean Pool with Real-Time Caustics</a></b><br>
@@ -1207,6 +1410,8 @@ Pure GLSL fragment shaders, raymarched black holes and fractals, 100k+ glowing p
 <sub>Zero-dependency single-file 2D Canvas interactive ASCII portrait featuring six live visual modes, a spring-physics cursor, chromatic-aberration shockwaves, katakana decode rain, stencil-paper grain, procedural Web Audio, and the creator&#x27;s full prompt shared in a reply.</sub><br>
 <sub><a href="https://x.com/sonuv_dev/status/2126656628292505653">▶ Video / Post</a> · <a href="prompts/community-prompts.md#neon-ember-ascii-interactive-portrait">📝 Creator's Prompt (Free)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Vexo200/status/2126747785533780311"><img src="assets/banner.svg" width="100%" alt="20 procedural Three.js game spells"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/Vexo200/status/2126747785533780311">20 procedural Three.js game spells</a></b><br>
@@ -1214,14 +1419,28 @@ Pure GLSL fragment shaders, raymarched black holes and fractals, 100k+ glowing p
 <sub>Twenty pure-code Three.js spells by Gemini 4 Neon—black holes, firewalls, chain cages, ice spikes, giant hands—built from procedural meshes and GLSL with minimal particles, a Tripo character, a public skill prompt, and the threejs-game-skills repo.</sub><br>
 <sub><a href="https://x.com/Vexo200/status/2126747785533780311">▶ Video / Post</a> · <a href="https://github.com/majidmanzarpour/threejs-game-skills">🛠️ Shared Skill Repo</a> · <a href="prompts/community-prompts.md#neon-20-procedural-threejs-game-spells">📝 Creator's Prompt (Free)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/hakimieiqbal/status/2128461103122325979"><img src="assets/banner.svg" width="100%" alt="600 Procedural Combat VFX"></a><br>
 <img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/hakimieiqbal/status/2128461103122325979">600 Procedural Combat VFX</a></b><br>
 <sub><a href="https://x.com/hakimieiqbal">@hakimieiqbal</a> · <code>GLSL</code> <code>Shader</code></sub><br>
 <sub>Library of 600+ pure-code real-time combat VFX built with Gemini 4 Neon—covering blade slashes, lightning/fire/ice magic, boss AoE telegraphs, and ground-fissure particles—with an interactive slow-motion replay workbench and zero pre-rendered video.</sub><br>
 <sub><a href="https://x.com/hakimieiqbal/status/2128461103122325979">▶ Video / Post</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/meby_central/status/2123034440763146262"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2123034440763146262.webp" width="100%" alt="Depth of Field under Motion"></a><br>
+<img src="assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/meby_central/status/2123034440763146262">Depth of Field under Motion</a></b><br>
+<sub><a href="https://x.com/meby_central">@meby_central</a> · <code>WebGPU</code> <code>Three.js</code> <code>TSL</code></sub><br>
+<sub>A Three.js path tracer adjusts its denoiser to the circle of confusion to stabilize out-of-focus edges as the camera moves.</sub><br>
+<sub><a href="https://x.com/meby_central/status/2123034440763146262">▶ Video / Post</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/ottershrine/status/2131845293037523261"><img src="https://pbs.twimg.com/amplify_video_thumb/2131843004608716800/img/BdouKdFrNhxjiSnc.jpg" width="100%" alt="Meshless Relit 2D Room From Four Aligned PBR Maps"></a><br>
+<img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/ottershrine/status/2131845293037523261">Meshless Relit 2D Room From Four Aligned PBR Maps</a></b><br>
+<sub><a href="https://x.com/ottershrine">@ottershrine</a> · <code>GLSL</code> <code>PBR Relighting</code> <code>2.5D Shader</code></sub><br>
+<sub>Zero-3D-mesh real-time relighting shader pipeline built by Gemini 4 Neon, combining a single 2D room illustration with four aligned albedo, depth, normal, and roughness maps for interactive flashlight and depth-scan lighting.</sub><br>
+<sub><a href="https://x.com/ottershrine/status/2131845293037523261">▶ Video / Post</a></sub>
 </td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
@@ -1230,7 +1449,7 @@ Pure GLSL fragment shaders, raymarched black holes and fractals, 100k+ glowing p
 
 </details>
 
-<p align="center"><b><a href="catalog/shaders-particles.md">See all 57 works in Shaders, Particles & Generative Art →</a></b></p>
+<p align="center"><b><a href="catalog/shaders-particles.md">See all 77 works in Shaders, Particles & Generative Art →</a></b></p>
 <div align="right"><a href="#contents">↑ Back to contents</a></div>
 
 <a id="svg-motion-film"></a>
@@ -1240,6 +1459,13 @@ Interactive vector illustrations, seamless kinematic SVG loops, kinetic typograp
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/itsfazley/status/2130232918354358637"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2130232918354358637.webp" width="100%" alt="Midnight Viaduct in ASCII"></a><br>
+<img src="assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/itsfazley/status/2130232918354358637">Midnight Viaduct in ASCII</a></b><br>
+<sub><a href="https://x.com/itsfazley">@itsfazley</a> · <code>Canvas</code> <code>ASCII</code> <code>Single HTML</code></sub><br>
+<sub>A steam train crosses a stone viaduct at night. A single canvas draws its headlight, moving rods and reflections in ASCII.</sub><br>
+<sub><a href="https://x.com/itsfazley/status/2130232918354358637">▶ Video / Post</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/IamEmily2050/status/2120605361615073681"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2120605361615073681.webp" width="100%" alt="Nocturne in D Minor — 3-Min 60fps Violin Concert Film"></a><br>
 <img src="assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/IamEmily2050/status/2120605361615073681">Nocturne in D Minor — 3-Min 60fps Violin Concert Film</a></b><br>
@@ -1254,6 +1480,8 @@ Interactive vector illustrations, seamless kinematic SVG loops, kinetic typograp
 <sub>Pure vanilla JavaScript Canvas 2D visualization animating John Keats&#x27;s poem &#x27;To Autumn&#x27; with poetic particles and hand-painted brushstrokes, shared by @vamsibatchuk crediting creator @GeokenAI.</sub><br>
 <sub><a href="https://x.com/vamsibatchuk/status/2123170948568535488">▶ Video / Post</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://ai.studio/apps/222fea70-e8f5-4ab6-8fbc-4977978a415d"><img src="https://media.skillry.dev/gemini-4-argon/2110049836204687857/preview.dbcb7a4b27f7.webp" width="100%" alt="Disney 3D Animation Principles 8s Seamless Loop"></a><br>
 <img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://ai.studio/apps/222fea70-e8f5-4ab6-8fbc-4977978a415d">Disney 3D Animation Principles 8s Seamless Loop</a></b><br>
@@ -1261,8 +1489,6 @@ Interactive vector illustrations, seamless kinematic SVG loops, kinetic typograp
 <sub>Single-HTML 8-second seamless 3D loop demonstrating Disney&#x27;s 12 principles of animation—including squash and stretch, anticipation, and follow-through/overlapping action—with a live preview and complete 4,200-word storyboard prompt.</sub><br>
 <sub><a href="https://ai.studio/apps/222fea70-e8f5-4ab6-8fbc-4977978a415d"><b>🕹️ Play Live</b></a> · <a href="https://x.com/fanxing321/status/2110049836204687857">▶ Video / Post</a> · <a href="prompts/community-prompts.md#3d-animation-principles-loop">📝 Creator's Prompt (Free)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/xiaolinnihao/status/2110139482091741428"><img src="https://media.skillry.dev/gemini-4-argon/2110139482091741428/preview.57e7ab1ec188.webp" width="100%" alt="Deep-Sea Octopus Reel-to-Reel Tape DJ"></a><br>
 <img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/xiaolinnihao/status/2110139482091741428">Deep-Sea Octopus Reel-to-Reel Tape DJ</a></b><br>
@@ -1277,6 +1503,8 @@ Interactive vector illustrations, seamless kinematic SVG loops, kinetic typograp
 <sub>Pure-code continuous multi-order-of-magnitude zoom animation diving from a study desk into a MacBook&#x27;s internal M4 chip transistors, atomic nuclei, and down to the quark scale, available to watch online.</sub><br>
 <sub><a href="https://ai.studio/apps/9c035576-7c25-4f44-8d2d-99d99a306f20"><b>🕹️ Play Live</b></a> · <a href="https://x.com/fanxing321/status/2110054004650852659">▶ Video / Post</a> · <a href="prompts/community-prompts.md#room-to-quark-zoom">📝 Creator's Prompt (Free)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/dummerspast39/status/2112999200472596959"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2112999200472596959.webp" width="100%" alt="Photorealistic Cola Can Vector SVG"></a><br>
 <img src="assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/dummerspast39/status/2112999200472596959">Photorealistic Cola Can Vector SVG</a></b><br>
@@ -1284,8 +1512,6 @@ Interactive vector illustrations, seamless kinematic SVG loops, kinetic typograp
 <sub>Photorealistic metallic cola can drawn purely with inline SVG vector gradients and specular highlight paths, highlighting Gemini 4 Carbon&#x27;s precision with complex Bezier curves and shading transitions.</sub><br>
 <sub><a href="https://x.com/dummerspast39/status/2112999200472596959">▶ Video / Post</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/marcthecreatorr/status/2112894985267761333"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-carbon-guide-and-use-cases/posters/2112894899636862976-279e5a90cd0e.jpg" width="100%" alt="Interactive PS5 DualSense Controller SVG"></a><br>
 <img src="assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/marcthecreatorr/status/2112894985267761333">Interactive PS5 DualSense Controller SVG</a></b><br>
@@ -1300,6 +1526,14 @@ Interactive vector illustrations, seamless kinematic SVG loops, kinetic typograp
 <sub>Scroll-driven interactive Three.js web carousel that folds a flat sheet of paper in real time into 3D origami forms including a boat, butterfly, and whale.</sub><br>
 <sub><a href="https://x.com/thebuggeddev/status/2124916161083314420">▶ Video / Post</a></sub>
 </td>
+</tr>
+</table>
+
+<details>
+<summary><b>Show +3 more featured picks</b></summary>
+
+<table>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/leo114119/status/2115823149849714738"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2115823149849714738.webp" width="100%" alt="15-Second Pure SVG Motion Design Showreel"></a><br>
 <img src="assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/leo114119/status/2115823149849714738">15-Second Pure SVG Motion Design Showreel</a></b><br>
@@ -1307,14 +1541,6 @@ Interactive vector illustrations, seamless kinematic SVG loops, kinetic typograp
 <sub>15-second motion design showreel generated in 100% pure SVG with high-density geometric transitions and kinetic typography, accompanied by the concise prompt crafted to push expressive limits.</sub><br>
 <sub><a href="https://x.com/leo114119/status/2115823149849714738">▶ Video / Post</a> · <a href="prompts/community-prompts.md#showreel-15s-motion-design">📝 Creator's Prompt (Free)</a></sub>
 </td>
-</tr>
-</table>
-
-<details>
-<summary><b>Show +1 more featured picks</b></summary>
-
-<table>
-<tr>
 <td width="33%" valign="top">
 <a href="https://share.gemini.google/imypiaPVQtWm"><img src="https://media.skillry.dev/gemini-4-argon/2110223926974640423/preview.788974015e1a.webp" width="100%" alt="Pelican Driving a Convertible Sports Car SVG"></a><br>
 <img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://share.gemini.google/imypiaPVQtWm">Pelican Driving a Convertible Sports Car SVG</a></b><br>
@@ -1322,12 +1548,19 @@ Interactive vector illustrations, seamless kinematic SVG loops, kinetic typograp
 <sub>Playful upgrade to the pelican benchmark: a single-file inline SVG looping 2D animation of a sunglasses-wearing pelican speeding in a convertible sports car, complete with a live Gemini Share link.</sub><br>
 <sub><a href="https://share.gemini.google/imypiaPVQtWm"><b>🕹️ Play Live</b></a> · <a href="https://x.com/suandao_island/status/2110223926974640423">▶ Video / Post</a> · <a href="prompts/community-prompts.md#argon-pelican-sports-car-svg">📝 Creator's Prompt (Free)</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://www.rege-dev.xyz/lab/word-fold"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2112082421063819273.webp" width="100%" alt="Word Fold"></a><br>
+<img src="assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://www.rege-dev.xyz/lab/word-fold">Word Fold</a></b><br>
+<sub><a href="https://x.com/rege_dev">@rege_dev</a> · <code>Kinetic Typography</code> <code>Motion Design</code></sub><br>
+<sub>Fold, turn and unfold letterforms in a kinetic typography study. The lab page also offers the animation file and a companion skill.</sub><br>
+<sub><a href="https://www.rege-dev.xyz/lab/word-fold"><b>🕹️ Play Live</b></a> · <a href="https://x.com/rege_dev/status/2112082421063819273">▶ Video / Post</a></sub>
+</td>
 </tr>
 </table>
 
 </details>
 
-<p align="center"><b><a href="catalog/svg-motion-film.md">See all 117 works in SVG, Motion Graphics & Code Films →</a></b></p>
+<p align="center"><b><a href="catalog/svg-motion-film.md">See all 156 works in SVG, Motion Graphics & Code Films →</a></b></p>
 <div align="right"><a href="#contents">↑ Back to contents</a></div>
 
 <a id="apps-tools-agents"></a>
@@ -1408,7 +1641,7 @@ Web music synthesizers, circuit and CPU emulators, interactive 3D STEM labs, bro
 </table>
 
 <details>
-<summary><b>Show +3 more featured picks</b></summary>
+<summary><b>Show +4 more featured picks</b></summary>
 
 <table>
 <tr>
@@ -1434,11 +1667,22 @@ Web music synthesizers, circuit and CPU emulators, interactive 3D STEM labs, bro
 <sub><a href="https://x.com/ivanleomk/status/2127318769064378869">▶ Video / Post</a></sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/mwjoffe/status/2123498654770331694"><img src="https://seo-single-frontend-1300249583.cos.ap-hongkong.myqcloud.com/artifacts/6c2ae26f052aebe4186329cb6a392e7d4fcb2eb6c81a91e481b8970cc405ff62/kit/neon-g035.webp" width="100%" alt="Live Seam Carving"></a><br>
+<img src="assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/mwjoffe/status/2123498654770331694">Live Seam Carving</a></b><br>
+<sub><a href="https://x.com/mwjoffe">@mwjoffe</a> · <code>Image Processing</code> <code>Seam Carving</code></sub><br>
+<sub>As the photo narrows, this tool highlights and removes low-impact seams of pixels so viewers can follow content-aware resizing step by step.</sub><br>
+<sub><a href="https://x.com/mwjoffe/status/2123498654770331694">▶ Video / Post</a></sub>
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 </details>
 
-<p align="center"><b><a href="catalog/apps-tools-agents.md">See all 118 works in Interactive Apps, Simulators & Agent Workflows →</a></b></p>
+<p align="center"><b><a href="catalog/apps-tools-agents.md">See all 143 works in Interactive Apps, Simulators & Agent Workflows →</a></b></p>
 <div align="right"><a href="#contents">↑ Back to contents</a></div>
 
 <a id="guides-ecosystem"></a>
@@ -1447,10 +1691,10 @@ Web music synthesizers, circuit and CPU emulators, interactive 3D STEM labs, bro
 <table><tr>
 <td width="50%" valign="top">
 <b>🧭 Core Playbooks &amp; Verbatim Prompts</b><br><br>
-• <a href="https://ecrivaine.github.io/awesome-gemini-4/index.html"><b>🌐 Interactive Web Gallery (index.html)</b></a> — Zero-dependency bilingual explorer (English default + 1-click 简体中文 toggle; works offline via double-click or on GitHub Pages) across all 973 works with hover video previews, faceted search, and 1-click prompt copy.<br>
+• <a href="https://ecrivaine.github.io/awesome-gemini-4/index.html"><b>🌐 Interactive Web Gallery (index.html)</b></a> — Zero-dependency bilingual explorer (English default + 1-click 简体中文 toggle; works offline via double-click or on GitHub Pages) across all 1213 works with hover video previews, faceted search, and 1-click prompt copy.<br>
 • <a href="docs/model-guide.md"><b>Gemini 4 Model Selection Guide</b></a> — Benchmarks, speed/cost trade-offs, Dec 15 Argon→Carbon routing, and task decision matrix across Neon, Carbon, Hydrogen, and Argon.<br>
 • <a href="docs/prompt-playbook.md"><b>Creative Coding Prompt Playbook (7 Templates)</b></a> — Proven single-HTML 3D game, mechanical cutaway, pure GLSL, voxel diorama, and deterministic 60fps film blueprints.<br>
-• <a href="prompts/community-prompts.md"><b>Verbatim Community Prompts (224 case refs · 221 distinct prompts)</b></a> — Authentic public prompts shared by creators with source provenance.<br>
+• <a href="prompts/community-prompts.md"><b>Verbatim Community Prompts (227 case refs · 223 distinct prompts)</b></a> — Authentic public prompts shared by creators with source provenance.<br>
 • <a href="docs/ecosystem.md"><b>Gemini 4 Ecosystem Directory</b></a> — Community archives, official release posts, and live benchmark arenas.
 </td>
 <td width="50%" valign="top">

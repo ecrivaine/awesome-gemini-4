@@ -1,18 +1,32 @@
 <a id="top"></a>
 # 🤖 按模型检索全景索引 (Cases Indexed by Gemini 4 Model)
 
-> 按主生成模型（`Neon` / `Carbon` / `Hydrogen` / `Argon`）分组整理全部 **973** 个案例（跨模型同题对比中的参与模型可通过 [🌐 交互式网页画廊](https://ecrivaine.github.io/awesome-gemini-4/index.html) 按参与模型筛选）。
+> 按主生成模型（`Neon` / `Carbon` / `Hydrogen` / `Argon`）分组整理全部 **1213** 个案例（跨模型同题对比中的参与模型可通过 [🌐 交互式网页画廊](https://ecrivaine.github.io/awesome-gemini-4/index.html) 按参与模型筛选）。
 
 [← English Home (README.md)](../README.md) · [🇨🇳 中文主页 (README.zh-CN.md)](../README.zh-CN.md) · [🌐 打开交互式检索画廊](https://ecrivaine.github.io/awesome-gemini-4/index.html) · [🧭 模型选型指南](../docs/model-guide.md) · [🕹️ 在线可玩画廊](playable-demos.md)
 
-[Gemini 4 Neon (435)](#gemini-4-neon) · [Gemini 4 Carbon (312)](#gemini-4-carbon) · [Gemini 4 Hydrogen (106)](#gemini-4-hydrogen) · [Gemini 4 Argon (120)](#gemini-4-argon)
+[Gemini 4 Neon (547)](#gemini-4-neon) · [Gemini 4 Carbon (331)](#gemini-4-carbon) · [Gemini 4 Hydrogen (161)](#gemini-4-hydrogen) · [Gemini 4 Argon (174)](#gemini-4-argon)
 
 ## Gemini 4 Neon
 
-> **发布日期**：`2026-11-18` ｜ **核心定位**：高性价比主力全能旗舰：兼顾极快生成速度、充裕额度与顶级单文件 3D 游戏 / GLSL / Swarm 工程质量。（主模型案例 435 个 · 含参与对比共 449 个）
+> **发布日期**：`2026-11-18` ｜ **核心定位**：高性价比主力全能旗舰：兼顾极快生成速度、充裕额度与顶级单文件 3D 游戏 / GLSL / Swarm 工程质量。（主模型案例 547 个 · 含参与对比共 566 个）
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://neon-scramble.ai.studio"><img src="https://seo-single-frontend-1300249583.cos.ap-hongkong.myqcloud.com/artifacts/d897e92d3665b69e69e0a8560d0ea1bba746d109e40dc770068750bf47bb1e77/kit/gm-neon-08.webp" width="100%" alt="Neon Scramble"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://neon-scramble.ai.studio">Neon Scramble</a></b><br>
+<sub><a href="https://x.com/Google">@Google</a> · <code>OpenStreetMap</code> <code>3D</code> <code>Runner</code></sub><br>
+<sub>Google 将涩谷的街道、铁路和建筑轮廓从 OpenStreetMap 导入跑酷地图，玩家操控街景小人穿过十字路口。</sub><br>
+<sub><a href="https://neon-scramble.ai.studio"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/Google/status/2123548127080656938">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://glass-works.ai/cameras"><img src="https://glass-works.ai/assets/cameras/503cx-v2.webp" width="100%" alt="GlassWorks Film Cameras"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://glass-works.ai/cameras">GlassWorks Film Cameras</a></b><br>
+<sub><a href="https://x.com/trondw">@trondw</a> · <code>Three.js</code> <code>Optics</code> <code>Procedural Modeling</code></sub><br>
+<sub>九款胶片相机和配套镜头按毫米尺度程序化建模。可检查机身、光圈与快门的联动，作者同时公开了源码。</sub><br>
+<sub><a href="https://glass-works.ai/cameras"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/trondw/status/2126375249201783194">▶ 原帖视频</a> · <a href="https://github.com/TrondW/glassworks-cameras">📦 源码</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://luminabench.com/games/lumina-fighter-jets/"><img src="https://pbs.twimg.com/amplify_video_thumb/2123752394026569728/img/ZAO63gcgMrKdYGx9.jpg" width="100%" alt="Gemini 4 Neon Fighter Jets Game"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://luminabench.com/games/lumina-fighter-jets/">Gemini 4 Neon Fighter Jets Game</a></b><br>
@@ -20,6 +34,8 @@
 <sub>单 HTML 文件、零外部资源、Three.js 一击完成的 3D 喷气式战斗机空战游戏，全程约 30 分钟生成。</sub><br>
 <sub><a href="https://luminabench.com/games/lumina-fighter-jets/"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/LuminaBench/status/2123778055860523447">▶ 原帖视频</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/0xBakeer/status/2126341156888092678"><img src="https://pbs.twimg.com/amplify_video_thumb/2126340616720121856/img/VcIpIy3Bz7DG9Lwv.jpg" width="100%" alt="5-Planet 3D Stewardship Game"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/0xBakeer/status/2126341156888092678">5-Planet 3D Stewardship Game</a></b><br>
@@ -34,8 +50,6 @@
 <sub>融合巨型黑洞引力视觉与镜面海洋反射的 3D 探索游戏，采用 Three.js + WebGL2 + 自定义 GLSL，单 HTML 离线可玩。</sub><br>
 <sub><a href="https://x.com/BeyondTheBoxCN/status/2126564246880223720">▶ 原帖视频</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://feeling-free.wasmer.app/"><img src="https://pbs.twimg.com/amplify_video_thumb/2126559691723730944/img/vl7lCKS2buoMds0m.jpg" width="100%" alt="Video-to-Game Demo"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://feeling-free.wasmer.app/">Video-to-Game Demo</a></b><br>
@@ -43,30 +57,17 @@
 <sub>利用 Gemini 4 Neon 的多模态空间理解能力，直接将一段实拍/演示视频还原为可实时操作的 Three.js 3D 游戏。</sub><br>
 <sub><a href="https://feeling-free.wasmer.app/"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/thebuggeddev/status/2126560362988527728">▶ 原帖视频</a></sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/chongdashu/status/2124815129057611854"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2124815129057611854.webp" width="100%" alt="Perspective-Shifting Game"></a><br>
-<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/chongdashu/status/2124815129057611854">Perspective-Shifting Game</a></b><br>
-<sub><a href="https://x.com/chongdashu">@chongdashu</a> · <code>Three.js</code> <code>2.5D Hybrid</code> <code>Perspective Shift</code></sub><br>
-<sub>支持侧视（2D 横版）与正视（3D 纵深）无缝切换解谜的 2D Sprite + 3D 环境混合创意游戏（类似《纸片马里奥》/《FEZ》机制）。</sub><br>
-<sub><a href="https://x.com/chongdashu/status/2124815129057611854">▶ 原帖视频</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/antigravity/status/2123176067380711725"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/posters/case-60-1-aabeaf2b1557.jpg" width="100%" alt="Synthwave 3D Mini-Golf"></a><br>
-<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/antigravity/status/2123176067380711725">Synthwave 3D Mini-Golf</a></b><br>
-<sub><a href="https://x.com/antigravity">@antigravity</a> · <code>Three.js</code> <code>Antigravity Swarm</code> <code>Physics</code></sub><br>
-<sub>Google Antigravity 官方展示案例：使用 Gemini 4 Neon 配合 Swarm 多智能体从单条提示词一次性构建的合成器浪潮（Synthwave）霓虹 3D 迷你高尔夫游戏。</sub><br>
-<sub><a href="https://x.com/antigravity/status/2123176067380711725">▶ 原帖视频</a></sub>
-</td>
 </tr>
 </table>
 
-### 🎮 游戏与可玩世界 (59)
+### 🎮 游戏与可玩世界 (74)
 
+- [Neon Scramble](<https://x.com/Google/status/2123548127080656938>) - Google 将涩谷的街道、铁路和建筑轮廓从 OpenStreetMap 导入跑酷地图，玩家操控街景小人穿过十字路口。 （@Google · [🕹️ 试玩](<https://neon-scramble.ai.studio>)）
 - [Gemini 4 Neon Fighter Jets Game](<https://x.com/LuminaBench/status/2123778055860523447>) - 单 HTML 文件、零外部资源、Three.js 一击完成的 3D 喷气式战斗机空战游戏，全程约 30 分钟生成。 （@LuminaBench · [🕹️ 试玩](<https://luminabench.com/games/lumina-fighter-jets/>)）
 - [5-Planet 3D Stewardship Game](<https://x.com/0xBakeer/status/2126341156888092678>) - 单 HTML、零外部图片/音频、100% 程序化 Three.js + PBR Shader + Web Audio 构建的五行星生态经营管理游戏。 （@0xBakeer）
 - [Tide Atlas](<https://x.com/BeyondTheBoxCN/status/2126564246880223720>) - 融合巨型黑洞引力视觉与镜面海洋反射的 3D 探索游戏，采用 Three.js + WebGL2 + 自定义 GLSL，单 HTML 离线可玩。 （@BeyondTheBoxCN）
 - [Video-to-Game Demo](<https://x.com/thebuggeddev/status/2126560362988527728>) - 利用 Gemini 4 Neon 的多模态空间理解能力，直接将一段实拍/演示视频还原为可实时操作的 Three.js 3D 游戏。 （@thebuggeddev · [🕹️ 试玩](<https://feeling-free.wasmer.app/>)）
-- [Perspective-Shifting Game](<https://x.com/chongdashu/status/2124815129057611854>) - 支持侧视（2D 横版）与正视（3D 纵深）无缝切换解谜的 2D Sprite + 3D 环境混合创意游戏（类似《纸片马里奥》/《FEZ》机制）。 （@chongdashu）
+- [Perspective-Shifting Game](<https://x.com/chongdashu/status/2124815129057611854>) - 支持侧视（2D 横版）与正视（3D 纵深）无缝切换解谜的 2D Sprite + 3D 环境混合创意游戏（类似《纸片马里奥》/《FEZ》机制）。 （@chongdashu · [🕹️ 试玩](<https://wavedash.com/games/overwound>)）
 - [Synthwave 3D Mini-Golf](<https://x.com/antigravity/status/2123176067380711725>) - Google Antigravity 官方展示案例：使用 Gemini 4 Neon 配合 Swarm 多智能体从单条提示词一次性构建的合成器浪潮（Synthwave）霓虹 3D 迷你高尔夫游戏。 （@antigravity）
 - [Gaussian Splatting Bakery Platformer](<https://x.com/GlitterPixely/status/2123235794747891968>) - 用 Gemini 4 Neon 将 C++20 与 WebGPU 3D 高斯泼溅（3D Gaussian Splatting）渲染引擎改造为可跳跃闯关的四塔烘焙坊平台动作游戏。 （@GlitterPixely · [✨ Prompt](<../prompts/community-prompts.md#neon-gaussian-splatting-platformer>)）
 - [Torchlit 3D Dungeon Explorer](<https://x.com/MathiBarea/status/2125016726224212386>) - 支持 AI 自动探索与玩家随时手动接管切换的 Three.js 火把地牢冒险原型，含动态点光源照明与宝箱掉落机制。 （@MathiBarea）
@@ -121,8 +122,22 @@
 - [Santa's Helpers in Trouble](<https://x.com/alexastrum/status/2130882186005921958>) - 在 Antigravity 中由 Gemini 4 Neon 先单次生成 2D 街机玩法原型，再结合深度图与法线贴图升级为浏览器 Three.js 可玩立体版本的圣诞节庆街机游戏《Santa's Helpers in Trouble》。 （@alexastrum）
 - [TerraEarth: WebXR Planetary & Universe Flight Game](<https://github.com/madrinth0/TerraEarth>) - 完全由 Gemini 4 Neon 编写并开源的浏览器 WebXR 跨尺度飞行探索游戏《TerraEarth》，支持在桌面与 VR 头显中从城市街区一路无缝飞向行星轨道与星系宇宙。 （@madrinth0 · [🕹️ 试玩](<https://terraearth-seven.vercel.app>)）
 - [Interactive 3D robotics engineering simulation game](<https://x.com/0xCarnagee/status/2129662227028525319>) - 由 Gemini 4 Neon 构建的交互式三维机器人工程装配与物理测试仿真游戏，支持在网页实验场内操控关节电机并验证越障抓取任务。 （@0xCarnagee）
+- [Dino Across Two Windows](<https://x.com/LOOKMOM/status/2127839456808071490>) - 小恐龙在两个浏览器窗口间逃跑。十个字符世界各有首领，Canvas 2D 和 WebGL2 共同绘制场景。 （@LOOKMOM）
+- [Eagle Nest Arcade](<https://x.com/UnityEagle/status/2127115464396374091>) - 把一只电子宠物鹰做成复古街机主角。玩家可以自己操控或交给 AI，并把一局游戏录成 MP4。 （@UnityEagle）
+- [Bitbound Isles](<https://x.com/Plamskiii/status/2126313410891809215>) - 俯视角像素冒险游戏。作者公布的更新版包含十二个关卡、新的强化道具和无尽模式。 （@Plamskiii · [🕹️ 试玩](<https://plamen0606.itch.io/bitbound-isles>)）
+- [A Voxel Survival Playground](<https://x.com/filicroval/status/2125655673241567465>) - 浏览器里的方块生存世界同时模拟昼夜、反光水面和生物活动，玩家可以采集资源并合成物品。 （@filicroval）
+- [Codevember 22: Echo](<https://github.com/spite/codevember-2026/blob/main/22/README.md>) - 迷宫起初隐没在黑暗里。玩家发出呼喊，声音碰到墙面的位置化成光点，短暂照出道路。 Neon 负责初版，Opus 5.5 完成后续制作。 （@spite · [🕹️ 试玩](<https://spite.github.io/codevember-2026/22/>) · [📦 源码](<https://github.com/spite/codevember-2026/tree/main/22>)）
+- [Floor Is Lava on a Shader Grid](<https://x.com/anicho/status/2124266803472003213>) - 作者把二维着色器实验改成小游戏，六边形网格里的熔岩不断改变可以落脚的位置。 （@anicho）
+- [PokéKart GP](<https://x.com/MozeTech/status/2123635630118998044>) - 作者发布的同人浏览器赛车，角色驾驶卡丁车穿过两个地区的赛道，镜头从后方紧跟车辆。 （@MozeTech · [🕹️ 试玩](<https://poke-kart.pages.dev/>)）
+- [APEX FUJI: SAKURA GP — Browser 3D F1 Strategy Game](<https://x.com/CyberSlopFM/status/2132469310362927567>) - 使用 Gemini 4 Neon 端到端构建的浏览器 3D F1 赛车策略游戏《APEX FUJI: SAKURA GP》，基于 Three.js/WebGL2 与自定义 GLSL 实现富士山樱花赛道、动态雨战与维修区实时策略 HUD。 （@CyberSlopFM）
+- [Lightwire — Playable Three.js Weekend Browser Game](<https://x.com/chirovisuals/status/2132460663901413860>) - 创作者使用 Gemini 4 Neon 搭配 Tripo 3.5 MCP 与 Three.js 在周末开发完成的免费在线可玩三维浏览器游戏《Lightwire》。 （@chirovisuals · [🕹️ 试玩](<https://lightwire.chirostudio.xyz/>)）
+- [Playable 1 MB Commodore 64 EasyFlash Adventure in VICE](<https://x.com/AlephOneAI/status/2132124825179267093>) - 使用 Gemini 4 Neon 配合 Nano Banana 开发的 1 MB 容量 Commodore 64 EasyFlash 卡带图形冒险游戏，突破 C64 多色位图与硬件精灵限制并在 VICE 模拟器中实机运行。 （@AlephOneAI）
+- [Gemini 4 Neon Solo 5-Test Playable Suite (43/50)](<https://github.com/KostiKoNeuro/gemini-4-neon-solo>) - Gemini 4 Neon（Extra 档）五项单提示词零人工修改浏览器挑战合集（总评 43/50）：涵盖满分 SVG 物理喜剧短片、鲁布·戈德堡机械闹钟、桌面交互狐狸宠物、迷你高尔夫与仓鼠迷宫，支持英俄双语在线试玩。 （@KostiKoNeuro · [🕹️ 试玩](<https://kostikoneuro.github.io/gemini-4-neon-solo/?lang=en>)）
+- [Mont Blanc 3D Web Ski Simulator](<https://x.com/sarahmarti82917/status/2126005722055938388>) - 基于真实勃朗峰高山地形构建的浏览器三维滑雪模拟游戏，支持第三人称雪道速降、雪雾粒子与坡度物理反馈。 （@sarahmarti82917）
+- [Blackout Protocol Twin-Stick Browser Clone](<https://x.com/OLeisgen/status/2125605916120691018>) - 使用 Gemini 4 Neon 复刻的《Blackout Protocol》风格俯视角战术双摇杆射击网页游戏，具备手电筒锥形视野阴影与弹道火光特效。 （@OLeisgen）
+- [Mobile 3D Arctic Survival Game](<https://x.com/jony_palino/status/2127840024557195565>) - 适配移动端触控操作的 3D 极地冰雪生存游戏演示，包含暴风雪能见度、篝火取暖资源采集与低多边形极地环境。 （@jony_palino）
 
-### 🌍 3D 场景与交互体验 (102)
+### 🌍 3D 场景与交互体验 (121)
 
 - [Sky Islands + Cable Car](<https://x.com/BitSharC/status/2125539554262397400>) - 单文件 Three.js 场景，包含悬空群岛、实时悬索物理缆车、自定义 GLSL 水体/瀑布/天空着色器与程序化 Web Audio 环境音效。 （@BitSharC）
 - [Dragon Ball Z Snake Road](<https://x.com/gaming_simone/status/2126574233056932072>) - 使用 Gemini 4 Neon 制作的《龙珠 Z》经典场景「蛇之道」Three.js 可漫游 3D 版本，还原金色云海与蜿蜒巨龙栈道。 （@gaming_simone）
@@ -226,8 +241,27 @@
 - [Three-dimensional neon wireframe jazz band animation](<https://x.com/HarshithLucky3/status/2129596107525419058>) - 由 Gemini 4 Neon 纯代码生成的三维发光霓虹线框爵士乐队演奏动画，萨克斯手、低音提琴手与鼓手在暗色舞台泛光中随爵士律动协调演奏。 （@HarshithLucky3）
 - [A 3D digital paper visual story in Three.js](<https://x.com/techartist_/status/2130185383938003066>) - 使用 Gemini 4 Neon 在 Three.js 中打造的立体剪纸艺术（Digital Papercraft）视觉叙事场景，以多层卡纸折痕投影与柔和边缘光营造精致绘本微缩舞台。 （@techartist_）
 - [Paper pop-up book story in Three.js](<https://x.com/Phavorable/status/2130324868646531469>) - 基于 Gemini 4 Neon 与 Three.js 制作的翻页立体纸雕书（Pop-up Book）童话场景，伴随书页翻开动作让城堡、树木与纸偶沿折纸铰链立体弹起。 （@Phavorable）
+- [From Photos to an Animated Bulldog](<https://x.com/ziwenxu_/status/2130060247033401853>) - Tripo 根据多角度照片生成犬只模型，Neon 负责骨骼绑定与动作，让小狗在原地呼吸、转头。 （@ziwenxu_）
+- [Holiday House Counter](<https://x.com/wikiwayne/status/2128481883768193067>) - 住宅和院子布满充气装饰，画面上的计数器随着灯光逐渐亮起而变化。 （@wikiwayne）
+- [Rainy City Bodycam](<https://x.com/alexmichael/status/2128324447891259401>) - 一组 Neon 智能体用 HTML 和 JavaScript 搭建随身摄像机视角的夜街。路面反射招牌和车灯。 （@alexmichael）
+- [A Pub Built by Three Models](<https://x.com/MoisesAJunior/status/2127101248578916822>) - 作者用 Astra 规划酒吧空间，借助 Opus 检视材质，再与 Neon 一起完成 Blender 室内场景。 （@MoisesAJunior）
+- [Codevember 29: Portal](<https://github.com/spite/codevember-2026/blob/main/29/README.md>) - 镜头连续穿过一连串世界。每扇传送门在前方描出轮廓，跨过门槛前就能看见下一处景观。 Neon 负责初版，Opus 5.5 完成后续制作。 （@spite · [🕹️ 试玩](<https://spite.github.io/codevember-2026/29/>) · [📦 源码](<https://github.com/spite/codevember-2026/tree/main/29>)）
+- [Recording Studio Backdrop](<https://x.com/ai_for_success/status/2126669030744559862>) - 用 Blender 搭出录音棚的墙面、吸音板和工作区，再把渲染好的室内空间用作成片背景。 （@ai_for_success）
+- [Zebra Ride on the Plains](<https://x.com/AI_Screening/status/2126656831733092511>) - Three.js 场景中，一名骑手随斑马奔跑而起伏，镜头从侧面跟随它穿过草原。 （@AI_Screening）
+- [Yearning for Adventure](<https://x.com/xikhar/status/2126400569577525646>) - Three.js 描绘层层叠起的奇幻城镇，远处的塔楼、热气球和前景屋顶形成空间纵深。 （@xikhar）
+- [BMW M5 Studio Model](<https://x.com/k2sbhai/status/2126344066908778810>) - 作者用一条提示词生成 Three.js 车模，在暗色展台上检查蓝色车身、轮毂和表面反光。 （@k2sbhai）
+- [Thanksgiving Coffee Tray](<https://x.com/ivanleomk/status/2125979078222389367>) - 桌上的咖啡、点心和小盆栽构成一个小型节日静物场景，作者用 Neon 和 Three.js 在浏览器里制作。 （@ivanleomk）
+- [Rain over the Skydeck](<https://x.com/drashyakuruwa/status/2125270092812533820>) - 从高楼室内走到观景台，旋转镜头俯瞰雨中的城市。场景由 Three.js 生成，没有外部图片素材。 （@drashyakuruwa）
+- [A Car Through a Concrete Wall](<https://x.com/camperaigg/status/2123384156629651678>) - 一辆红色汽车撞破混凝土墙。车身面板、螺栓和飞散的碎块都由 Three.js 生成。 （@camperaigg）
+- [A Hedgehog Asleep on an Apple](<https://x.com/doe_naps/status/2123185466417746256>) - 根据参考图反复调整造型，让小刺猬蜷在切开的苹果上，比较软刺、果肉和果皮的不同质感。 （@doe_naps）
+- [Tokyo Rain](<https://x.com/PokeBenchTV/status/2123183419442205140>) - 雨夜的街道只剩灯牌和积水的反光。作者用一次提示完成这段东京街景。 （@PokeBenchTV）
+- [Container Ship at Sea](<https://x.com/AfnadX/status/2123120305648619534>) - 在 Gemini Canvas 的 HTML 场景里从船尾俯看集装箱船，甲板上成排的货柜与海面形成对照。 （@AfnadX）
+- [Polychrome 4K Parthenon Reconstruction in Blender (438 BCE)](<https://x.com/SanjayBuildsAI/status/2132431947121004578>) - 使用 Gemini 4 Neon 与 Blender 将帕特农神庙从风化白石废墟复原为公元前 438 年彩绘盛景的 4K 三维漫游：完整呈现朱砂红、埃及蓝、金箔浮雕、开启的青铜大门以及映在橄榄油池中的金象牙雅典娜神像。 （@SanjayBuildsAI）
+- [Giant Mecha Aerial Combat Cinematic in Code](<https://x.com/bozzxyz/status/2125792726692266222>) - 由 Gemini 4 Neon 生成的巨型机甲高空高速追逐与光束交火三维电影级运镜片段。 （@bozzxyz）
+- [Arcane-Style Canal Undercity Built in Blender](<https://x.com/Motion_Viz/status/2126321395160568002>) - 通过 Gemini 4 Neon 驱动 Blender 构建的《双城之战》风格蒸汽朋克运河地下城街景，呈现青绿雾气、多层铁桥与暖光橱窗对比。 （@Motion_Viz）
+- [Rigged & Animated 3D Bird Reconstructed From Images](<https://x.com/ziwenxu_/status/2127602189551947909>) - 由静态鸟类参考图像出发，借助 Gemini 4 Neon 自动完成三维网格骨骼绑定与拍翅飞行循环动画。 （@ziwenxu_）
 
-### 🧱 体素世界与程序化建筑 (16)
+### 🧱 体素世界与程序化建筑 (20)
 
 - [King's College Chapel 3D Cutaway](<https://x.com/SamuelAlbanie/status/2123174412488716605>) - 剑桥国王学院礼拜堂（King's College Chapel）交互式 3D 建筑模型，支持在哥特式外立面与内部扇形拱顶剖视图之间一键切换。 （@SamuelAlbanie）
 - [Voxel Fantasy Castle (Neon xHigh)](<https://x.com/Lentils80/status/2123226306351661099>) - 开启 Gemini 4 Neon xHigh 高推理档生成的幻想风格体素城堡群，城墙垛口、护城河桥与高低塔楼层次极其丰富。 （@Lentils80）
@@ -245,9 +279,14 @@
 - [Floating voxel New York City in Three.js](<https://x.com/AnikaCodes/status/2128169262338756687>) - 基于 Gemini 4 Neon 与 Three.js 构建的云端悬浮体素纽约曼哈顿微缩岛屿，包含帝国大厦、中央公园绿地与高密度摩天楼群立体剖面。 （@AnikaCodes）
 - [Azuchi Castle and castle town in Three.js](<https://x.com/takamasa045/status/2128341357534351816>) - 由日本创作者使用 Gemini 4 Neon 与 Three.js 重现的战国名城「安土城」多层天守阁与琵琶湖畔城下町街区三维历史建筑群。 （@takamasa045）
 - [Semiconductor cleanroom Blender render using Python pipeline](<https://x.com/OLeisgen/status/2128891391119855699>) - 由 Gemini 4 Neon 编写模块化 Python 脚本自动驱动 Blender 构建并渲染的晶圆厂半导体超净间（Cleanroom）三维工业场景，包含天车晶圆传送轨道（OHT）、黄光区光刻机台与高反射防静电地板。 （@OLeisgen）
+- [A Rainy Cyberpunk Alley](<https://x.com/Motion_Viz/status/2125867403376525541>) - 六个智能体分工，用 Blender Python 按参考图建立二十件物体，再把它们排进反射霓虹灯的雨夜小巷。 （@Motion_Viz）
+- [Building a Waterfront Street](<https://x.com/Christos_antono/status/2123898932376006899>) - 房屋、长途车、船和公交站都从参考图开始。作者记录智能体如何在 Blender 中把分散的物件组合成一条街。 （@Christos_antono）
+- [Ashaval in Vermilion and Gold](<https://x.com/drashyakuruwa/status/2123785995661529315>) - 从一幅描绘艾哈迈达巴德的画作重建可步行街区，保留朱红与金色基调，并能切换另外两种氛围。 （@drashyakuruwa · [🕹️ 试玩](<https://labs.drashya.in/ashaval-neon/>)）
+- [Procedural 3D School Campus Reconstruction](<https://x.com/drashyakuruwa/status/2125673503047451107>) - 使用 Gemini 4 Neon 以纯代码程序化重建的完整三维学校校园建筑群，涵盖教学楼立面、连廊、球场与绿植景观。 （@drashyakuruwa）
 
-### ⚙️ 机械工程、机器人与爆炸剖视图 (24)
+### ⚙️ 机械工程、机器人与爆炸剖视图 (33)
 
+- [GlassWorks Film Cameras](<https://x.com/trondw/status/2126375249201783194>) - 九款胶片相机和配套镜头按毫米尺度程序化建模。可检查机身、光圈与快门的联动，作者同时公开了源码。 （@trondw · [🕹️ 试玩](<https://glass-works.ai/cameras>) · [📦 源码](<https://github.com/TrondW/glassworks-cameras>)）
 - [Babbage's Difference Engine No. 2](<https://x.com/SamuelAlbanie/status/2123174403038982379>) - 巴贝奇 2 号差分机（Difference Engine No. 2）交互式 3D 机械仿真，同步展示多列黄铜十进制齿轮柱啮合与计算数值读数面板。 （@SamuelAlbanie）
 - [Antikythera Mechanism 3D Reconstruction](<https://x.com/SamuelAlbanie/status/2123174406419828813>) - 古希腊安提基特拉机械（Antikythera Mechanism）3D 交互复原，支持在海底出土残骸态、内部重建青铜齿轮组与天文历法表盘之间切换。 （@SamuelAlbanie）
 - [3D Aerodynamic Visual Wind Tunnel](<https://x.com/SamuelAlbanie/status/2123174409284260270>) - 交互式 3D 空气动力学风洞实验室，实时可视化彩色烟流线绕过不同几何截面与机翼迎角时的层流与湍流分离。 （@SamuelAlbanie）
@@ -272,8 +311,16 @@
 - [Interactive 3D simulation of Leonardo da Vinci atelier](<https://x.com/Kisalay_/status/2128210089647489494>) - 使用 Gemini 4 Neon 打造的达芬奇文艺复兴米兰工坊交互式三维机械仿真，集成木制齿轮传动机构、扑翼机骨架手稿与古典烛光工坊氛围。 （@Kisalay_）
 - [Robot arm motion and wear simulation](<https://x.com/0xWast3/status/2128448976362053775>) - 工业六轴机械臂三维轨迹运动学与关节轴承长期摩擦磨损热力可视化仿真，由 Gemini 4 Neon 构建实时状态监控面板与包络线轨迹。 （@0xWast3）
 - [Interactive 3D V6 engine cutaway in browser](<https://x.com/merccante/status/2130368791938838997>) - 使用 Gemini 4 Neon 零 Blender 依赖直接在浏览器中生成的交互式三维 V6 发动机总成剖视图，支持任意旋转审视六缸 V 型夹角活塞连杆、曲轴配重与顶置凸轮轴结构。 （@merccante）
+- [Four-Stroke Engine Viewer](<https://x.com/AI_Screening/status/2126263261515632967>) - 在 Three.js 交互模型中观察活塞往复运动和曲轴旋转如何配合完成四冲程循环。 （@AI_Screening）
+- [Arcade Chain Reaction](<https://x.com/GoogleDeepMind/status/2125694207197110560>) - Google DeepMind 展示了一台设在八十年代街机厅里的连锁机关。弹球撞上缓冲器，接连点亮玻璃灯管。 （@GoogleDeepMind）
+- [Galaxy Z TriFold Unboxing](<https://x.com/srikanthvaluri/status/2125253560921358463>) - 在单个 HTML 文件中抬起盒盖、揭开保护膜并展开手机的两道铰链，连拆封的声音也由代码生成。 （@srikanthvaluri）
+- [Codevember 24: Nest](<https://github.com/spite/codevember-2026/blob/main/24/README.md>) - 套娃沿接缝旋开，露出壁厚、内侧木纹和下一层娃娃。每次打开都能看到新的几何纹样。 Neon 负责初版，Opus 5.5 完成后续制作。 （@spite · [🕹️ 试玩](<https://spite.github.io/codevember-2026/24/>) · [📦 源码](<https://github.com/spite/codevember-2026/tree/main/24>)）
+- [A 1968 Spectrometer Revisited](<https://x.com/_AndrewBiernat/status/2123586091173413201>) - 作者将家人保存的 1968 年仪器图纸交给 Neon，把当年为 NASA 制造的光谱仪做成可交互的立体模型。 （@_AndrewBiernat）
+- [DualShock 4 from SVG to WebGL](<https://x.com/srikanthvaluri/status/2123386204314124437>) - 从手柄矢量图和 CSS 动画开始，逐步改成带自定义着色器的原生 WebGL 三维展示。 （@srikanthvaluri）
+- [Quadruped Robot Dog With Railgun Recoil Dynamics](<https://x.com/catmanyau/status/2123463914524393956>) - 基于 Three.js 渲染的四足机器狗搭载电磁轨道炮三维动力学模拟，展现步态支撑、炮塔瞄准与发射后坐力姿态恢复。 （@catmanyau）
+- [Procedural 3D Salvage Rifle & Scrap Pistol Models](<https://x.com/digitalxbunker/status/2126415514259816830>) - 使用 Gemini 4 Neon 构建精细枪管散热护木、机匣铆钉与握把磨损材质的废土风 3D 废料步枪与废铁手枪硬表面模型。 （@digitalxbunker）
 
-### ✨ Shader 着色器、粒子与生成艺术 (27)
+### ✨ Shader 着色器、粒子与生成艺术 (36)
 
 - [Pure GLSL Fractal Experience](<https://x.com/sonuv_dev/status/2126548176022958516>) - 单 HTML + 单个原生 GLSL 片元着色器（Fragment Shader），实时渲染无限分形穿梭、液态鎏金 Mandelbulb 与全息铬合金 Gyroids。 （@sonuv_dev · [✨ Prompt](<../prompts/community-prompts.md#neon-pure-glsl-fractal-experience>)）
 - [18,000 Glowing Particle Morphing Shapes](<https://x.com/srikanthvaluri/status/2126568347878002939>) - 由 Gemini 4 Neon 生成的 18,000 个发光粒子在多种复杂 3D 几何拓扑形状之间丝滑插值变形的实时视觉演示。 （@srikanthvaluri）
@@ -302,8 +349,17 @@
 - [Real-time WebGL fluid dynamics simulation playground](<https://x.com/samsheffer/status/2125639642330357994>) - 基于 WebGL 纳维-斯托克斯（Navier-Stokes）方程实时求解的绚丽彩色烟雾流体动力学交互实验场，支持多指/鼠标划动注入涡量与粘滞度调节。 （@samsheffer）
 - [A scene built from pure ASCII characters](<https://x.com/0x0SojalSec/status/2126428306589589650>) - 完全由高密度动态 ASCII 字符矩阵实时映射明暗梯度与边缘法线构建的复古终端风三维动态视觉场景。 （@0x0SojalSec）
 - [Animated Matrix pixel art scene generated from code](<https://x.com/majidmanzarpour/status/2129300901936746853>) - 使用 Gemini 4 Neon（xHigh）纯代码生成的《黑客帝国》绿色字符雨与像素风特工走廊动态场景，零外部图片素材实现多景深字符闪烁与像素光影。 （@majidmanzarpour）
+- [Codevember 30: Dissolve](<https://github.com/spite/codevember-2026/blob/main/30/README.md>) - 悬空雕塑从内部烧蚀，细灰随气流落到地面，逐渐堆出有自然坡度的灰堆。 Neon 负责初版，Opus 5.5 完成后续制作。 （@spite · [🕹️ 试玩](<https://spite.github.io/codevember-2026/30/>) · [📦 源码](<https://github.com/spite/codevember-2026/tree/main/30>)）
+- [Codevember 28: Hive](<https://github.com/spite/codevember-2026/blob/main/28/README.md>) - 透明容器中逐渐长出蜂巢。三维反应扩散先划出两组交错的通道，再沿交界面形成蜂房。 Neon 负责初版，Opus 5.5 完成后续制作。 （@spite · [🕹️ 试玩](<https://spite.github.io/codevember-2026/28/>) · [📦 源码](<https://github.com/spite/codevember-2026/tree/main/28>)）
+- [Codevember 27: Burrow](<https://github.com/spite/codevember-2026/blob/main/27/README.md>) - 聚光灯下，金属流入枝杈状空腔并逐渐冷却。磨砂树脂让内部通道若隐若现。 Neon 负责初版，Opus 5.5 完成后续制作。 （@spite · [🕹️ 试玩](<https://spite.github.io/codevember-2026/27/>) · [📦 源码](<https://github.com/spite/codevember-2026/tree/main/27>)）
+- [Codevember 23: Magma](<https://github.com/spite/codevember-2026/blob/main/23/README.md>) - 暗色火山口中，一块凝固的岩壳缓慢转动，岩浆透过裂隙发亮，热浪与烟尘从表面升起。 Neon 负责初版，Opus 5.5 完成后续制作。 （@spite · [🕹️ 试玩](<https://spite.github.io/codevember-2026/23/>) · [📦 源码](<https://github.com/spite/codevember-2026/tree/main/23>)）
+- [Black Hole with a Mathematical Score](<https://x.com/PokeBenchTV/status/2123666452863472042>) - Neon 编写图形引擎模拟光线在黑洞附近的弯曲，再用数学函数为同一段画面合成音乐。 （@PokeBenchTV）
+- [Pendulum Wave in Color](<https://x.com/goodhunt/status/2123201573673386135>) - 一列彩色光点摆动时交替聚拢与散开，从侧面看形成不断移动的波。 （@goodhunt）
+- [Meshless Relit 2D Room From Four Aligned PBR Maps](<https://x.com/ottershrine/status/2131845293037523261>) - 零三维网格的预渲染背景实时打光方案：利用 Nano Banana 3 生成严格对齐的颜色、深度、法线与粗糙度四张贴图，由 Gemini 4 Neon 编写自定义着色器管线，实现全分辨率手电筒动态光影与深度扫描特效。 （@ottershrine）
+- [Real-Time WebGL Fluid & Particle Simulation](<https://x.com/studio_yebisu/status/2125660645639286894>) - 在浏览器中实时解算速度场与涡度平流的 WebGL 流体及发光粒子交互模拟。 （@studio_yebisu）
+- [Copper-Plated Metallic Reflection Shader Study](<https://x.com/AI_Andrew/status/2126365578214420723>) - 带有拉丝紫铜镀层质感与高光各向异性反射的实时三维抽象几何着色器场景。 （@AI_Andrew）
 
-### 🎬 SVG 矢量、动态图形与代码短片 (32)
+### 🎬 SVG 矢量、动态图形与代码短片 (61)
 
 - [Keats's 'To Autumn' Animated in Vanilla JS](<https://x.com/vamsibatchuk/status/2123170948568535488>) - 纯原生 JavaScript 编写的济慈名诗《秋颂》（*To Autumn*）诗意粒子与手绘笔触动态视觉化作品（由 @vamsibatchuk 发帖分享并致谢创作者 @GeokenAI）。 （@GeokenAI）
 - [Scroll-Driven 3D Origami Folding Carousel](<https://x.com/thebuggeddev/status/2124916161083314420>) - 随页面滚动驱动平坦纸张实时折叠变形为纸船、蝴蝶与鲸鱼等立体折纸造型的交互式创意轮播网页。 （@thebuggeddev）
@@ -337,8 +393,37 @@
 - [A dot expanding into a visual universe](<https://x.com/ediz_mercan/status/2125602472022393242>) - 使用 Gemini 4 Neon 配合 HyperFrames 纯代码生成的 20 秒 60fps 电影级动态图形短片，无需任何外部剪辑或视频模型即可将一颗微点层层演化为宏大视觉宇宙。 （@ediz_mercan · [✨ Prompt](<../prompts/community-prompts.md#neon-single-dot-expanding-into-visual-universe-hyperframes>)）
 - [A J-horror MiniDV short in Three.js](<https://x.com/teddyaisi/status/2126184852148138338>) - 利用 Gemini 4 Neon 与 Three.js 实时渲染的日式伪纪录片恐怖短片，精准模拟千禧年 MiniDV 磁带扫描线噪点、自动对焦呼吸感与幽暗走廊手电光束。 （@teddyaisi）
 - [Pelican riding bicycle made of prompt text](<https://x.com/chetaslua/status/2128800489404051899>) - 极具巧思的纯排版动态图形：由 Gemini 4 Neon 用构成提示词本身的英文字符排布拼成一只正在蹬踏自行车的动态字符鹈鹕。 （@chetaslua）
+- [OneTake UI Film](<https://x.com/paojiaofty/status/2130106239808077867>) - 把应用界面重建为 HTML，让镜头连续穿过不同页面，串成一镜到底的产品短片。 （@paojiaofty）
+- [Sharing Earbuds](<https://x.com/momotomo1/status/2129923738271715383>) - 日语原创歌曲《イヤホンはんぶんこ》的配乐、插画与剪辑分别制作，Neon 为这支三分钟音乐短片绘制背景 CG。 （@momotomo1）
+- [An Eye Made of Words](<https://x.com/chetaslua/status/2129901556812435675>) - 密密麻麻的字词沿曲面排列，汇成眼睛的轮廓和虹膜。整个镜头由代码驱动。 （@chetaslua）
+- [Lollercopter in the Terminal](<https://x.com/wolframs91/status/2129887119552463131>) - 彩色字符在终端里拼成一架直升机，靠逐行刷新的文字表现旋翼运动。 （@wolframs91）
+- [Two Fictional Brand Idents](<https://x.com/happy_place247/status/2128429149349921117>) - 同一作者为两个虚构品牌制作动态标识，对照文字入场、图形变化和配色如何传递不同个性。 （@happy_place247）
+- [Sixteen Motion Studies](<https://x.com/aChow_hz/status/2127775283122262350>) - 把十六段动效放进同一块分屏画布，展示作者用 Antigravity 与 Neon 组织本地动画制作的过程。 （@aChow_hz）
+- [Orbit Motion Study](<https://x.com/marktechson/status/2127555324974690492>) - 用 Canvas、CSS 和 JavaScript 编排圆环与轨道的运动，展示几何形状如何围绕固定中心变化。 （@marktechson）
+- [A Blender Holiday Greeting](<https://x.com/smithstephen/status/2127219655576334551>) - 从住宅外景开始的节日动画，由 Neon 和 Fable 5.2 共同参与制作，结合 Blender 渲染与 FFmpeg 剪辑。 （@smithstephen）
+- [Upcoming Events in Motion](<https://x.com/capythanh/status/2127072003312271627>) - 用 Remotion 制作活动日历的新界面演示，Neon 同时生成转场和音效。 （@capythanh）
+- [Four Ways to Animate an Aurora Launch](<https://x.com/7998l201/status/2126863121629188381>) - 同一段雪山极光与升空镜头用四套引擎编排，画面从数学曲线切换到二维图形与立体场景。 （@7998l201）
+- [Motion Canvas Tutorial in Motion](<https://x.com/7998l201/status/2126683019323031722>) - 把一篇介绍代码视频制作方法的中文文章编成宽屏动画，使用 TypeScript 控制二维文字与图形。 （@7998l201）
+- [One Theme in Four Renderers](<https://x.com/7998l201/status/2126577175243403591>) - 同一主题分别做成 Three.js 粒子星系、Python 频谱、Motion Canvas 矢量动画和 Blender 光追画面，四格同步播放。 （@7998l201）
+- [Barnaby’s Christmas Hearth](<https://x.com/Ali_F_Dev/status/2126501833455907223>) - 作者用 Neon 编写圣诞卡通短片，在积雪的村庄里试验 Antigravity 插件的传统赛璐璐动画模式。 （@Ali_F_Dev）
+- [Fading in the Morning Light](<https://x.com/tshikimi/status/2126481245731438965>) - 一支围绕梦中故友的歌词短片。作者与 Neon 共同导演，动态文字和图形由 Opus 5.5 制作。 （@tshikimi）
+- [The Runaway Progress Bar](<https://x.com/SahilPanhotra/status/2125962636122784238>) - 进度条长出六条腿跑掉，路由器接手了故事。一个 HTML 文件同时生成桌面动画和合成音效。 （@SahilPanhotra）
+- [An Ancient Visitor Looks at Today](<https://x.com/SKaleworks/status/2125703839424917514>) - 自制动画引擎用轮廓和文字讨论一个问题：古人看到现代发明时，会更惊讶于装置本身还是它的原理？ （@SKaleworks）
+- [Blocking a Volleyball Rally](<https://x.com/omidaziz/status/2125665118273077607>) - 先让 Neon 用代码安排排球来回、人物动作与机位，再交给 Seedance 生成成片。上下分屏保留原始三维预演。 （@omidaziz）
+- [The Invisible Artist](<https://x.com/HarshithLucky3/status/2125580654100316333>) - 九十秒 Blender 短片把镜头放进一间空工作室，靠桌上的工具、屏幕和窗外光线暗示创作者的存在。 （@HarshithLucky3）
+- [Matching a Train Shot in Blender](<https://x.com/Motion_Viz/status/2125301927143723319>) - 把成片和 Blender 视口并排展示，比较同一车厢镜头中的透视、构图和运动。 （@Motion_Viz）
+- [A History Short in Two Languages](<https://x.com/shanyanggm/status/2124510501447311401>) - 同一套动画流程分别生成英语和粤语历史短片，配音与卡通人物、地图和字幕一起推进叙事。 （@shanyanggm）
+- [Origami in Motion](<https://x.com/CodeByNZ/status/2124048415718007093>) - 一张白纸在暗色背景上收拢、翻折，折痕投下细小的阴影，让观众看清纸面朝向的变化。 （@CodeByNZ）
+- [Solstice](<https://x.com/xpcharan/status/2123819510813868235>) - 作者让 Neon 自选主题、写动画代码并制作音乐。短片用极简的圆与线表现光线和时间的变化。 （@xpcharan）
+- [Monstera Takes a Walk](<https://x.com/fofrAI/status/2123421426606866449>) - 作者把龟背竹拟成小角色，让它用叶片迈步、跳跃和挥手，观察植物形态如何变成肢体动作。 （@fofrAI）
+- [Neon at 120 BPM](<https://x.com/Givancai/status/2123189264074633706>) - React 和 SVG 负责动态画面，Python 合成每分钟 120 拍的音乐与碰撞音效，最后由 Remotion 对齐节拍。 （@Givancai）
+- [The Cycling Red Fox](<https://x.com/srikanthvaluri/status/2123181843835207955>) - 红狐狸骑车穿过起伏的山丘。矢量动画将车轮、踩踏动作和向后移动的景物组合在一起。 （@srikanthvaluri）
+- [Siamese Cat by the Window](<https://x.com/Inmerson/status/2123181538544374002>) - 月色从窗外照进室内，暹罗猫坐在盆栽与烛光之间。整个场景用 SVG 绘制。 （@Inmerson）
+- [Vice City in Vector Light](<https://x.com/Inmerson/status/2123180572784640063>) - 紫红色天空、棕榈树和汽车尾灯构成一幅纵深街景，作者在 AI Studio 中用 SVG 完成。 （@Inmerson）
+- [Sails at Sunset](<https://x.com/srikanthvaluri/status/2123168004175462796>) - SVG 画出落日下的多桅帆船，船身和太阳的倒影被波纹分成一段段色带。 （@srikanthvaluri）
+- [Atmospheric Horror Short Film Rendered in Three.js](<https://x.com/teddyaisi/status/2128496526779728055>) - 完全在 Three.js 中用代码编排昏暗走廊频闪灯光、镜头呼吸感与压迫氛围音效的日式恐怖短片。 （@teddyaisi）
 
-### 🧰 交互应用、教学实验与智能体工作流 (47)
+### 🧰 交互应用、教学实验与智能体工作流 (57)
 
 - [Logic-Gate to Circuit Board & Retro Terminal Simulator](<https://x.com/SamuelAlbanie/status/2123174394889687151>) - 单条提示词无修直出的多层硬件电子仿真器：可从底层逻辑门电平信号一路向上检视到 PCB 电路板走线与复古荧光终端显示。 （@SamuelAlbanie）
 - [Blender Lab Bench Built via Antigravity Swarm](<https://x.com/Google/status/2123172290250621166>) - Google 官方工作流演示：由 Gemini 4 Neon 驱动 Antigravity Swarm 多智能体分工调用 Blender，协同构建以 Gemini 4 元素周期表为主题的写实 3D 实验室工作台。 （@Google）
@@ -387,8 +472,18 @@
 - [Pixel agents dashboard built with Gemini 4 Neon](<https://x.com/de1lymoon/status/2129988646073692343>) - 使用 Gemini 4 Neon 构建的复古像素风多智能体虚拟办公室监控仪表盘（Pixel Agents Dashboard），将各后台编码/测试代理的实时运行状态可视化为工位小人协作动画。 （@de1lymoon）
 - [Brain MRI slice animation mapping an artery loop](<https://x.com/Legendaryy/status/2129195557256073463>) - 利用 Gemini 4 Neon 构建的脑部核磁共振（MRI）断层切片逐层扫描与大脑动脉环（Circle of Willis）三维血管路径高亮可视化医学演示。 （@Legendaryy）
 - [Visualizing Google repositories in a 3D node terminal](<https://x.com/0xWifter/status/2130345472166416824>) - 由 Gemini 4 Neon 打造的三维节点力导向图终端可视化系统，将大型开源代码仓库群的模块依赖、提交活跃度与跨库拓扑映射为可旋转缩放的赛博星图。 （@0xWifter）
+- [Stride Playback Dashboard](<https://x.com/drivascos/status/2126728049085518173>) - 作者把几段跑步录像送入 Neon，用三维人体图和侧栏读数回看自己的步态。 （@drivascos）
+- [Inside an Animal Cell](<https://x.com/SersiYT/status/2126688803741954474>) - 镜头穿过细胞膜靠近细胞核，标注逐一指出画面里的细胞器，形成一段立体科普演示。 （@SersiYT）
+- [Gemini Press Interactive Bookshelf](<https://x.com/thebuggeddev/status/2125607712864264256>) - Neon 通过浏览器智能体观察 Stripe Press，再把书脊、封面和出版信息做成可浏览的数字书架。 （@thebuggeddev · [🕹️ 试玩](<https://gemini-press.wasmer.app/>)）
+- [Clip Studio with Live Waveforms](<https://x.com/paisalrvldo/status/2125525370414014609>) - 一个把视频片段、音频波形、实时图表和自动剪辑放进同一工作区的仪表盘原型。 （@paisalrvldo）
+- [Character Art to a Moving Rig](<https://x.com/ai_for_success/status/2124872708366401609>) - 从角色原画出发，演示如何在 Antigravity 中串联三维生成、骨骼绑定、动画和表情制作。 （@ai_for_success）
+- [A Cube Painted by Agents](<https://x.com/crtvTeknologist/status/2123934369744326775>) - 作者搭好三维画布，给多个 Neon 智能体分派不同绘制任务，把普通立方体装饰成奇幻道具。 （@crtvTeknologist）
+- [Live Seam Carving](<https://x.com/mwjoffe/status/2123498654770331694>) - 缩窄照片时，工具会标出视觉影响较小的像素路径并逐条移除，让人看见内容感知缩放的每一步。 （@mwjoffe）
+- [Pinball Control Kit](<https://x.com/crtvTeknologist/status/2123420978709488058>) - 把弹球机上的弹簧、按钮和指示灯做成一套界面控件，操作时配合机械音效。 （@crtvTeknologist）
+- [Chronicle — 3D Isometric History Podcast Timeline (3200 BCE–Present)](<https://x.com/jharohit/status/2132305694816956621>) - 使用 Gemini 4 Neon 与 Hermes 构建的 3D 等距视角世界历史播客时间线《Chronicle》，将公元前 3200 年至今 1,300 余期历史播客按时代脉络可视化映射，支持按世纪滑动检索与连续串播。 （@jharohit）
+- [NBA Broadcast Player & Court-Camera Tracker (Neon + Opus 5.5)](<https://x.com/jeffgrimes9/status/2131875217228304780>) - 多智能体协同构建的 NBA 转播画面实时球员追踪标注应用：由 Gemini 4 Neon 基于球场边线建立云台摄像机几何解算模型，配合 Claude Opus 5.5 识别球衣号码并逐帧运行 YOLOX 与 RTMPose 姿态估计。 （@jeffgrimes9）
 
-### ⚖️ 跨模型同题对比与评测基准 (128)
+### ⚖️ 跨模型同题对比与评测基准 (145)
 
 - [3D Gear Train Across Models & Reasoning Levels](<https://x.com/SPAC89/status/2123171830739632189>) - 横向对比 Gemini 4 Neon、Carbon 与 GPT-6.2 Astra / Sol 在不同推理强度档位下的 3D 多级齿轮系啮合精度。 （@SPAC89）
 - [Pelican Cycling Across Neon, Hydrogen, Astra & Sol](<https://x.com/Super_Nius/status/2123162610254442796>) - 经典「鹈鹕骑自行车」测试在 Gemini 4 Neon、Hydrogen 与 GPT-6.2 Astra / Sol 四款模型上的同屏动作流畅度与车架结构对比。 （@Super_Nius）
@@ -518,15 +613,39 @@
 - [Ramen shop generation comparison across four models](<https://x.com/BilalGreyrat/status/2129764254542876899>) - 仅用四词极简指令（Generate a ramen shop）横向对比 Gemini 4 Neon、Gemini 4 Carbon、Claude Opus 5.5 与 GPT-6.2 Astra 自发设计的日式拉面店暖帘吧台、汤锅蒸汽与夜景灯光细节。 （@BilalGreyrat · [✨ Prompt](<../prompts/community-prompts.md#comp-ramen-shop-3d-diorama-four-models-comparison>)）
 - [F1 car in the rain generation comparison](<https://x.com/0xmurasame/status/2128667055553499513>) - 多款前沿模型同题构建「暴雨赛道疾驰的一级方程式（F1）赛车」三维场景横向对比，聚焦轮胎水雾尾流、碳纤维车身空气动力学套件与湿滑赛道尾灯反射。 （@0xmurasame）
 - [Anime swordswoman modeling comparison Opus 5.5 versus Gemini Neon](<https://x.com/Lumitri_x/status/2129979501178126580>) - Gemini 4 Neon 与 Claude Opus 5.5 同题程序化三维角色建模对比：构建手持长刀的二次元动漫女剑士角色，对比发型刘海分束、服饰褶皱与剑刃比例。 （@Lumitri_x）
+- [Two Post-Apocalyptic Blender Drives](<https://x.com/maxt3chno/status/2129581565843824872>) - 两个模型从同一份场景说明出发，通过 Blender 命令行生成末世公路的行车镜头，对照光线与道路细节。 （@maxt3chno）
+- [Blender Environments with M4 and Neon](<https://x.com/SaniAiTech/status/2128874161414226239>) - 上下画面展示 MiniMax M4 和 Neon 的 Blender 场景，重点观察背景层次、表面纹理和光线。 （@SaniAiTech）
+- [Amusement Park after Dark](<https://x.com/laopai1990/status/2128525194151211261>) - 四个模型各用一轮提示创建灯光游乐园，同屏展示夜间的设施、运动和照明布局。 （@laopai1990）
+- [One Gauntlet at Two Neon Effort Levels](<https://x.com/maxt3chno/status/2127361564760211490>) - 在 Blender 中固定机械手套的提示词，只改变 Neon 的推理档位，观察轮廓、关节与装甲细节。 （@maxt3chno）
+- [Kabuto and Mask Reference Test](<https://x.com/0xOrionVega/status/2127136624328769595>) - 给 Neon 和 Opus 相同的头盔与面具参考图，比较 Blender 模型如何处理盔顶装饰和脸部轮廓。 （@0xOrionVega）
+- [A 1900 Pocket Watch in Blender](<https://x.com/0xRhinoX/status/2126764014004793356>) - 同一张世纪之交金怀表参考图，分别交给 Neon 和 Opus。对照表冠、吊环和表盘的建模结果。 （@0xRhinoX）
+- [Vintage Diving Helmet Reference Test](<https://x.com/0xRhinoX/status/2126374228475723924>) - Neon 与 Opus 都根据同一张老式潜水头盔照片建模，用窗口、接缝和圆顶的形状检验还原程度。 （@0xRhinoX）
+- [Alpen Carve: One Button, Four Ski Games](<https://x.com/qspro_ai/status/2126036406372082082>) - 四个模型各写一款单键滑雪游戏，原帖列出各自的制作耗时。试玩链接直接打开 Neon 版本。 （@qspro_ai · [🕹️ 试玩](<https://quicksilverpro.io/blog/claude-gpt-gemini-deepseek-ski-game/play/neon.htm>)）
+- [Windmill Island in Blender](<https://x.com/MrTacticalX/status/2125278509849571596>) - 同一座风车浮岛的两种建模方式。Neon 与 Opus 均从空场景开始，比较岛体轮廓、植被和风车。 （@MrTacticalX）
+- [Tokyo Station in the Snow](<https://x.com/muku_sns/status/2123350518856597619>) - 四个模型各交付一份单文件 Three.js 东京站雪景，比较车站立面、积雪和夜间窗灯。 （@muku_sns）
+- [Triple-Axis Tourbillon Trial](<https://x.com/FiniYang/status/2123261287253864558>) - 将 Neon、Carbon 和 Astra 生成的同款三轴陀飞轮腕表放在一起，对照表壳、机芯细节与转动效果。 （@FiniYang）
+- [A Working Wristwatch in Pieces](<https://x.com/remoteugur/status/2123416610794848660>) - 作者要求两个模型制作既能走时又能分解的机械腕表，左右对照零件展开和表盘运动。 （@remoteugur）
+- [WebGPU Godzilla Boss Fight: GPT-6.3 Astra vs Antigravity Gemini 4 Swarm](<https://x.com/WalterVoell/status/2132457453652410421>) - 同一提示词、零手动修 Bug 对比 GPT-6.3 Astra 与 Antigravity Gemini 4 多智能体集群（2×Neon + 6×Hydrogen）生成的马斯特里赫特城市 WebGPU 哥斯拉 Boss 战，具备约 60 FPS 实时反射与完整战术 HUD。 （@WalterVoell）
+- [Custom WebGL Voxel Engine From Scratch: GPT-6.3 Astra vs Gemini 4 Neon](<https://x.com/21stSellout/status/2132161068646748288>) - 让 GPT-6.3 Astra 与 Gemini 4 Neon 各自从零手写底层 WebGL 体素渲染引擎，并在同屏视频中并排对比两套体素世界的光照、地形分块与帧率表现。 （@21stSellout）
+- [Pure-Code Blender 5.2.1 EEVEE Turntable: GPT-6.3 Astra vs Gemini 4 Neon](<https://x.com/One2xDatalab/status/2132381031319875652>) - 同一纯代码 Showreel 提示词、零外部 3D 资产，在 Blender 5.2.1 EEVEE 中生成 6 秒 360 度建筑转台动画对比 GPT-6.3 Astra 与 Gemini 4 Neon 的老虎窗、阳台几何细节与环境布景表现。 （@One2xDatalab）
+- [Monochrome Blender Article-to-Film Pipeline: GPT-6.3 Astra vs Gemini 4 Neon](<https://x.com/0xBroomberg/status/2132331921657229332>) - 在 Antigravity 上用同一提示词将长文交给 GPT-6.3 Astra 与 Gemini 4 Neon（High），端到端完成关键帧分镜、Blender 三维动画渲染与视觉自检，并排对比两支黑白短片成片。 （@0xBroomberg）
+- [6-Stage Open-World Browser GTA Challenge: Gemini 4 Neon vs Claude Opus 5.5](<https://github.com/KostiKoNeuro/neon-vs-opus-gta>) - 六阶段连续迭代开放世界网页版 GTA 同题对决（从零建 3D 城市、行人车流、犯罪追缉玩法、按玩家吐槽修 Bug、小地图本地化到游戏内实机预告片），每阶段仅一条提示词无人工提示，全部六个阶段均支持浏览器直接试玩并开源提示词与代码。 （@KostiKoNeuro · [🕹️ 试玩](<https://kostikoneuro.github.io/neon-vs-opus-gta/>) · [📦 源码](<https://github.com/KostiKoNeuro/neon-vs-opus-gta/tree/main/06-trailer/neon>)）
 
 <div align="right"><a href="#top">↑ 返回顶部</a></div>
 
 ## Gemini 4 Carbon
 
-> **发布日期**：`2026-10-28` ｜ **核心定位**：深度推理与长程复杂结构旗舰：擅长精密机械爆炸图、高密度体素景观、建筑剖面与跨工具确定性管线。（主模型案例 312 个 · 含参与对比共 333 个）
+> **发布日期**：`2026-10-28` ｜ **核心定位**：深度推理与长程复杂结构旗舰：擅长精密机械爆炸图、高密度体素景观、建筑剖面与跨工具确定性管线。（主模型案例 331 个 · 含参与对比共 355 个）
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://spite.github.io/codevember-2026/13/"><img src="https://raw.githubusercontent.com/spite/codevember-2026/main/screenshots/13.jpg" width="100%" alt="Codevember 13: Labyrinth"></a><br>
+<img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://spite.github.io/codevember-2026/13/">Codevember 13: Labyrinth</a></b><br>
+<sub><a href="https://github.com/spite">@spite</a> · <code>Three.js</code> <code>WebGL2</code> <code>Maze</code></sub><br>
+<sub>把滚珠迷宫刻到球体、圆环等十四种封闭曲面上，转动模型寻找通路。 Carbon 负责初版，Opus 5.5 完成后续制作。</sub><br>
+<sub><a href="https://spite.github.io/codevember-2026/13/"><b>🕹️ 立即试玩</b></a> · <a href="https://github.com/spite/codevember-2026/blob/main/13/README.md">📦 项目仓库</a> · <a href="https://github.com/spite/codevember-2026/tree/main/13">📦 源码</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/vamsibatchuk/status/2122509308797579477"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2122509308797579477.webp" width="100%" alt="Tactical FPS Browser Game"></a><br>
 <img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/vamsibatchuk/status/2122509308797579477">Tactical FPS Browser Game</a></b><br>
@@ -541,6 +660,8 @@
 <sub>使用 Gemini 4 Carbon 纯代码构建的《鬼灭之刃》无限城多层错位木构建筑群与暖色灯笼纵深运镜场景。</sub><br>
 <sub><a href="https://x.com/DrstaOne/status/2114279721911652451">▶ 原帖视频</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/mwjoffe/status/2120217910425866255"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2120217910425866255.webp" width="100%" alt="Interactive Space with Playable 1780 Piano"></a><br>
 <img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/mwjoffe/status/2120217910425866255">Interactive Space with Playable 1780 Piano</a></b><br>
@@ -548,8 +669,6 @@
 <sub>兼具室内古典光影氛围与真实键位发声交互的 1780 年古董钢琴 3D 体验空间。</sub><br>
 <sub><a href="https://x.com/mwjoffe/status/2120217910425866255">▶ 原帖视频</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/simonw/status/2120258951594037732"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2120258951594037732.webp" width="100%" alt="Giant Mech Stomping Through NYC (OpenStreetMap)"></a><br>
 <img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/simonw/status/2120258951594037732">Giant Mech Stomping Through NYC (OpenStreetMap)</a></b><br>
@@ -564,18 +683,12 @@
 <sub>纯代码在 Godot 4.7 里生成京都枯山水苔庭：SDF 画线自动变拱形石桥、衰减弹簧石头弹跳落地、120Hz GLSL 浅水波模拟与 20 层苔藓实时生长，零外部 3D 模型。</sub><br>
 <sub><a href="https://x.com/KanaWorks_AI/status/2125773511738511621">▶ 原帖视频</a> · <a href="../prompts/community-prompts.md#kyoto-moss-garden-godot">📝 原版 Prompt (免费)</a></sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/pankajkumar_dev/status/2116533017934241886"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2116533017934241886.webp" width="100%" alt="Lantern River Night 3D Scene"></a><br>
-<img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/pankajkumar_dev/status/2116533017934241886">Lantern River Night 3D Scene</a></b><br>
-<sub><a href="https://x.com/pankajkumar_dev">@pankajkumar_dev</a> · <code>Three.js</code> <code>Bloom</code> <code>Water Reflection</code></sub><br>
-<sub>漫天孔明灯与水面波光倒影交织的电影级夜景河道 3D 场景，展现 Carbon-H 在天空渐变色温与体积辉光上的高审美表现。</sub><br>
-<sub><a href="https://x.com/pankajkumar_dev/status/2116533017934241886">▶ 原帖视频</a></sub>
-</td>
 </tr>
 </table>
 
-### 🎮 游戏与可玩世界 (39)
+### 🎮 游戏与可玩世界 (41)
 
+- [Codevember 13: Labyrinth](<https://github.com/spite/codevember-2026/blob/main/13/README.md>) - 把滚珠迷宫刻到球体、圆环等十四种封闭曲面上，转动模型寻找通路。 Carbon 负责初版，Opus 5.5 完成后续制作。 （@spite · [🕹️ 试玩](<https://spite.github.io/codevember-2026/13/>) · [📦 源码](<https://github.com/spite/codevember-2026/tree/main/13>)）
 - [Tactical FPS Browser Game](<https://x.com/vamsibatchuk/status/2122509308797579477>) - 由 Gemini 4 Carbon 纯代码编写的网页端第一人称战术射击游戏，包含武器持握视角、射击后坐力、掩体关卡与战术 HUD。 （@vamsibatchuk）
 - [Super Mario-style platformer](<https://x.com/LuminaBench/status/2112848294581813473>) - 约 30 分钟一次成型的马里奥风格横版闯关网页游戏（含地面与地下区域），附在线试玩、源码仓库与原版提示词。 （@LuminaBench · [🕹️ 试玩](<https://lumina-bench.vercel.app/mario-platformer>) · [📦 源码](<https://github.com/LuminaBench/super-mario-style-platformer>) · [✨ Prompt](<../prompts/community-prompts.md#carbon-super-mario-style-platformer>)）
 - [Three-dimensional racing game](<https://x.com/Mr_Salio/status/2116798612361375995>) - 三维赛车游戏：查看被作者归于较新 Carbon 检查点的赛车演示。 （@Mr_Salio · [🕹️ 试玩](<https://3d-racing-game.vercel.app>)）
@@ -615,8 +728,9 @@
 - [One-Shot 3D Pinball](<https://x.com/selcamx/status/2127562400023146821>) - 同一条 Three.js 单次提示让 Carbon 和 Hydrogen 做带自动挡板的 3D 弹球：Carbon 搭出完整 multiball 机台，并在第 75 帧打出 5 倍连击。 （@selcamx · [✨ Prompt](<../prompts/community-prompts.md#carbon-one-shot-3d-pinball>)）
 - [A 3D trading game set in nineteenth century Singapore](<https://x.com/aerowindwalker/status/2126623308284301797>) - 以十九世纪新加坡自由港为背景的 Three.js 三维航海贸易策略网页游戏，支持港口货物低买高卖、船队航线调度与殖民地码头立体景观浏览。 （@aerowindwalker）
 - [Procedural 3D table tennis game in Three.js](<https://x.com/DanjiTosaka/status/2129259310886580311>) - 由 Gemini 4 Carbon 在单个 HTML 文件中纯代码生成的 Three.js 三维乒乓球对战网页游戏，具备球拍挥击弧线旋球物理、球台弹跳落点阴影与比分计分牌。 （@DanjiTosaka）
+- [After the Tide](<https://github.com/MichaelCao1/after-the-tide>) - 凌晨四点的潮汐观测站里，玩家用录音回放引开水下异物。Astra 负责策划，Carbon 负责游戏设计和编程，仓库提供中英双语离线版。 （@MichaelCao1 · [📦 源码](<https://github.com/MichaelCao1/after-the-tide/tree/main/src>)）
 
-### 🌍 3D 场景与交互体验 (69)
+### 🌍 3D 场景与交互体验 (70)
 
 - [Demon Slayer Infinite Castle 3D](<https://x.com/DrstaOne/status/2114279721911652451>) - 使用 Gemini 4 Carbon 纯代码构建的《鬼灭之刃》无限城多层错位木构建筑群与暖色灯笼纵深运镜场景。 （@DrstaOne）
 - [Interactive Space with Playable 1780 Piano](<https://x.com/mwjoffe/status/2120217910425866255>) - 兼具室内古典光影氛围与真实键位发声交互的 1780 年古董钢琴 3D 体验空间。 （@mwjoffe）
@@ -687,6 +801,7 @@
 - [Submerged washing machine in an underwater world](<https://x.com/sn3hhaa/status/2127538697340166223>) - 由 Gemini 4 Carbon 构建的超现实水底世界沉没滚筒洗衣机无缝循环三维动画，结合水下体积光束、悬浮气泡与柔和水草摇曳效果。 （@sn3hhaa）
 - [A 3D skateboarding street scene in Three.js](<https://x.com/evanpunk2077/status/2128047518546059765>) - 使用 Gemini 4 Carbon 与 Three.js 构建的城市街头三维滑板动作场景，包含台阶扶手道具、街头涂鸦立面与连贯的豚跳滑行动态运镜。 （@evanpunk2077）
 - [Feeling free rebuilt in real-time Three.js](<https://x.com/JohnnyWang8802/status/2126678516049834367>) - 利用 Gemini 4 Carbon 在 Three.js 中实时重构《Feeling Free》开阔自然风光视觉场景，具备柔和大气散射、草地风场波动与电影级镜头推进。 （@JohnnyWang8802）
+- [Codevember 26: Anamorph](<https://github.com/spite/codevember-2026/blob/main/26/README.md>) - 从指定角度看，分散的木块拼成不可能三角。转动视角便能看清各段之间真实的距离。 Carbon 负责初版，Opus 5.5 完成后续制作。 （@spite · [🕹️ 试玩](<https://spite.github.io/codevember-2026/26/>) · [📦 源码](<https://github.com/spite/codevember-2026/tree/main/26>)）
 
 ### 🧱 体素世界与程序化建筑 (15)
 
@@ -706,7 +821,7 @@
 - [Voxel Hang-Gliding Game](<https://x.com/sshayahmet/status/2126109269963776237>) - Carbon 的 Orchestrator 模式做了一款体素滑翔翼游戏，并按两轮反馈修掉阶梯状坡面、平光和发飘的落地。 （@sshayahmet）
 - [Parametric steel warehouse configurator in Rhino 8](<https://x.com/Rodrigo_Medina/status/2127275826815074472>) - 由 Gemini 4 Carbon 生成的 Rhino 8 参数化钢结构工业仓库配置器，支持实时调节跨度、柱距、屋面坡度与檩条桁架节点并即时重建三维构件。 （@Rodrigo_Medina）
 
-### ⚙️ 机械工程、机器人与爆炸剖视图 (16)
+### ⚙️ 机械工程、机器人与爆炸剖视图 (17)
 
 - [Robotic Eye Blinking, Focusing & Exploding into Parts](<https://x.com/noclipepe/status/2115556254101692515>) - Gemini 4 Carbon 标志性机械代表作：单条提示词约 30 分钟生成，仿生机械眼完成自然眨眼、光圈变焦后，沿轴线平滑爆炸拆解为数十个精密内部零件。 （@noclipepe）
 - [3D Grand Complication Tourbillon Watch](<https://x.com/noahvisualsx/status/2120319133254557926>) - 基于 WebGL2 实时渲染的大复杂功能陀飞轮机械腕表，展现蓝宝石表镜折射、金属倒角拉丝与多层擒纵轮系精密联动。 （@noahvisualsx）
@@ -724,8 +839,9 @@
 - [A 3D helicopter generated by Gemini 4 Carbon](<https://x.com/LuminaBench/status/2113960038423572794>) - Gemini 4 Carbon 生成的 3D 直升机。 （@LuminaBench）
 - [Rose-Gold Tourbillon Macro](<https://x.com/teddyaisi/status/2121786734124175574>) - 同一份 Three.js 简报交给 Carbon、Argon 和 Hydrogen：表内微距、旋转的玫瑰金陀飞轮框架，以及一张会胀缩的蓝钢游丝。 （@teddyaisi）
 - [A flying roadster concept launching off a ramp](<https://x.com/0xCortexl/status/2126459223605166182>) - 由 Gemini 4 Carbon 生成的飞行跑车斜坡加速升空与涵道推力悬停概念演示，展示车体气动姿态转换与推进气流可视化。 （@0xCortexl）
+- [Bambu Station L One-Shot 3D Hardware Model & Blender Animation](<https://x.com/TheCodeOfJoel/status/2132471922067665281>) - 在 Antigravity 中驱动 Gemini 4 Carbon 仅凭参考照片在约 15 分钟内一次性完成 Bambu Station L 硬件工业建模与 Blender 机械开合动画渲染。 （@TheCodeOfJoel）
 
-### ✨ Shader 着色器、粒子与生成艺术 (12)
+### ✨ Shader 着色器、粒子与生成艺术 (13)
 
 - [Real-Time Kerr Black Hole Raymarching in WebGL2](<https://x.com/White1637402/status/2115819588382568478>) - 使用 WebGL2 实时光线步进（Raymarching）模拟旋转克尔黑洞（Kerr Metric）的非对称光子环、吸积盘相对论多普勒增亮与时空拖拽效应。 （@White1637402）
 - [Single-Shader Coca-Cola Bottle](<https://x.com/dummerspast39/status/2116470583097438519>) - 不依赖外部 3D 模型，完全通过 SDF 着色器数学建模渲染经典弧形玻璃可乐瓶身、内部碳酸气泡与冷凝水珠折射。 （@dummerspast39）
@@ -739,6 +855,7 @@
 - [Audio reactive generative visual pipeline coded by Gemini](<https://x.com/JohnnyWang8802/status/2125275187268796832>) - Gemini 基于音频与画面生成的代码视觉特效。 （@JohnnyWang8802）
 - [Two black hole event horizons in Three.js](<https://x.com/thtbee_/status/2113301369826464147>) - Three.js复刻的两个黑洞视界（Gemini 4 Carbon 生成）。 （@thtbee_）
 - [Three.js 32-Layer Shell Moss](<https://x.com/KanaWorks_AI/status/2126986788841701500>) - Carbon 配 Three.js 做苔藓特写：一片叶子都不建模，只把岩石表面逐层外推，叠出 32 层断面壳，毛边因此蓬松。 （@KanaWorks_AI）
+- [Codevember 15: Mirage](<https://github.com/spite/codevember-2026/blob/main/15/README.md>) - 一张卡片在复古光带中随音乐翻转。改变观看角度，卡内的全息图景和箔面反光也随之变化。 Carbon 负责初版，Opus 5.5 完成后续制作。 （@spite · [🕹️ 试玩](<https://spite.github.io/codevember-2026/15/>) · [📦 源码](<https://github.com/spite/codevember-2026/tree/main/15>)）
 
 ### 🎬 SVG 矢量、动态图形与代码短片 (63)
 
@@ -753,7 +870,7 @@
 - [Rain scene with a music loop](<https://x.com/chetaslua/status/2115935747798950069>) - 单次生成约 4,000 行代码的 SVG 雨夜窗景与 JavaScript 助眠循环音乐合成器，提供在线试玩与开源仓库。 （@chetaslua · [🕹️ 试玩](<https://chetaslua.github.io/rain-music-loop/>) · [📦 源码](<https://github.com/chetaslua/rain-music-loop>)）
 - [Fixing GTA 6 fridge bottle animation with AI](<https://x.com/p0lybender/status/2122680051753751000>) - 用 AI 修复GTA 6从冰箱拿啤酒的动画穿模（Gemini 4 Carbon 生成）。 （@p0lybender）
 - [An animation generated from a reference image](<https://x.com/devteamdrew/status/2120200837305884813>) - 单张参考图转纯代码生成的动画。 （@devteamdrew）
-- [Solo piano concert film rendered in Three.js](<https://x.com/IamEmily2050/status/2120716006884786498>) - Three.js实时渲染独奏钢琴音乐会影片（Gemini 4 Carbon 生成）。 （@IamEmily2050）
+- [Solo piano concert film rendered in Three.js](<https://x.com/IamEmily2050/status/2120716006884786498>) - Three.js实时渲染独奏钢琴音乐会影片（Gemini 4 Carbon 生成）。 （@IamEmily2050 · [✨ Prompt](<../prompts/community-prompts.md#carbon-solo-piano-concert-film-rendered-in-three-js>)）
 - [Animated SVG movie of Le Pélican de Paris](<https://x.com/Inmerson/status/2114276034527056089>) - 巴黎鹈鹕SVG动画短片，由 Gemini 4 Carbon 纯代码生成。 （@Inmerson）
 - [GTA vibe animation generated from a photo](<https://x.com/Inmerson/status/2114330273710031224>) - 由单张照片生成的GTA风格动画（Gemini 4 Carbon 生成）。 （@Inmerson）
 - [SVG animation of a bicycle riding a cow](<https://x.com/TimJayas/status/2115512016811307487>) - 牛骑自行车的SVG动画，由 Gemini 4 Carbon 纯代码生成。 （@TimJayas）
@@ -761,7 +878,7 @@
 - [Animated multi-stage roller chain mechanism](<https://x.com/runable_hq/status/2115903264550265122>) - 多级滚子链动画机构演示，由 Gemini 4 Carbon 纯代码生成。 （@runable_hq）
 - [Smooth animation coded by Gemini 4](<https://x.com/AnikaCodes/status/2116055328005685507>) - Gemini 4 编写的流畅动画。 （@AnikaCodes）
 - [JavaScript and SVG animation by Gemini 4 Carbon](<https://x.com/0x0SojalSec/status/2116271427418804256>) - Gemini 4 Carbon 生成的 JS 与 SVG 动画。 （@0x0SojalSec）
-- [A dynamic motion design showreel in SVG](<https://x.com/leo114119/status/2117142662100754825>) - SVG动态设计展示短片，由 Gemini 4 Carbon 纯代码生成。 （@leo114119）
+- [A dynamic motion design showreel in SVG](<https://x.com/leo114119/status/2117142662100754825>) - SVG动态设计展示短片，由 Gemini 4 Carbon 纯代码生成。 （@leo114119 · [✨ Prompt](<../prompts/community-prompts.md#carbon-a-dynamic-motion-design-showreel-in-svg>)）
 - [Code-generated video by Gemini 4 Carbon](<https://x.com/pipeline_os/status/2117624981521592790>) - Gemini 4 Carbon 纯代码生成的视频。 （@pipeline_os）
 - [Test video generated with Gemini Omni 1.2 Flash](<https://x.com/notjazii/status/2118397189022171422>) - Gemini Omni 1.2 Flash生成的测试视频。 （@notjazii）
 - [Multitasking with AI video editing and gaming](<https://x.com/flick__23/status/2118439866203783587>) - 同时进行AI视频剪辑与游戏多任务处理（Gemini 4 Carbon 生成）。 （@flick__23）
@@ -822,7 +939,7 @@
 - [Multi-agent autonomous development workflow in Antigravity](<https://x.com/ai_hakase_/status/2128068409006965127>) - 展示在 Google Antigravity 中协同调度 Gemini 4 Carbon、Neon 与 Hydrogen 三款模型分工完成架构规划、并行编码与自动化验证的自主开发工作流。 （@ai_hakase_）
 - [Four Chinese website interface designs](<https://x.com/lionman888888/status/2129917313663057970>) - 使用 Gemini 4 Carbon / Neon 连续打造并上线可交互预览的 4 套高审美纯中文单页品牌官网（冷黑户外机能、东方山水手卷民宿、高奢护肤与潮玩盲盒），通过 80% 克制留白与中文字重粗细反差彻底摆脱常规圆角模板感。 （@lionman888888 · [🕹️ 试玩](<https://lionmanlabs.top/ui/shanye/>) · [✨ Prompt](<../prompts/community-prompts.md#carbon-four-minimalist-chinese-typography-brand-uis>)）
 
-### ⚖️ 跨模型同题对比与评测基准 (85)
+### ⚖️ 跨模型同题对比与评测基准 (99)
 
 - [Baroque Clock Tower Comparison (Carbon vs Neon vs Hydrogen)](<https://x.com/srikanthvaluri/status/2126385471421026546>) - Gemini 4 家族内部同题大考：Carbon / Neon / Hydrogen 在同一 Prompt 下构建华丽巴洛克 3D 钟楼的几何精细度、材质光影与耗时对比。 （@srikanthvaluri）
 - [9 Capybaras Hot Spring Onsen (Carbon vs Claude Opus 5.5)](<https://x.com/ottollm/status/2116577106238873765>) - 社区经典定量剧本盲测（「温泉里 9 只水豚 + 6 件可用道具 + 气泡升空收尾，一击无修改」）：Carbon 自然分布 9 只水豚各司其职并完整搭建日式温泉池，对比 Opus 5.5。 （@ottollm）
@@ -909,14 +1026,51 @@
 - [Three.js stream shader comparison](<https://x.com/birmeya/status/2131373500174655999>) - 同题纯代码构建 Three.js 山涧溪流河床与水面折射着色器三方对比（Gemini 4 Carbon 单次成本约 $0.85 vs Claude Fable 5.2 vs GPT Astra）。 （@birmeya）
 - [19th-century Polyphon disc music box](<https://x.com/teddyaisi/status/2131213316387381666>) - 同题程序化 Three.js WebGPU 构建 19 世纪直立式 Polyphon 金属圆盘八音盒三模型横向对比（Gemini 4 Carbon High vs Neon xHigh vs Hydrogen xHigh），细致对比冲孔金属音盘旋转、音梳拨奏机构与胡桃木雕花箱体。 （@teddyaisi）
 - [Comparison of models building a 3D dollhouse](<https://x.com/marcthecreatorr/status/2128465701849424260>) - 多模型同题在 Three.js 中构建双层三维剖面玩具屋（3D Dollhouse）对比，展示客厅、卧室、楼梯家具陈设与温暖室内点光源布局。 （@marcthecreatorr）
+- [One Blender Brief across Four Gemini Models](<https://x.com/maxt3chno/status/2126062479017165147>) - 把同一项三维任务交给四款 Gemini 4 模型，不提供参考图或现成素材。四格画面同时列出各次渲染的时间。 （@maxt3chno）
+- [Three Interpretations of a Monument](<https://x.com/srikanthvaluri/status/2125567189256466919>) - 同一座纪念建筑，Carbon 增加铺地、路灯和行人，Hydrogen 突出坡屋顶，Neon 着重柱廊与穹顶。 （@srikanthvaluri）
+- [Blender Scenes and Game Prototypes Compared](<https://x.com/Stefan_3D_AI/status/2123451478237200817>) - 一组跨任务演示把 Carbon、Astra 与 Fable 的场景建模、角色骨架、动画与小游戏放在一起。 （@Stefan_3D_AI）
+- [Mossy Pond and Moving Water](<https://x.com/Yumslef/status/2122796047206371737>) - Carbon、Astra 和 Fable 同题生成可交互池塘。三段画面让人比较岩石苔藓、水波和实时着色。 （@Yumslef）
+- [Racing with Carbon and Fable](<https://x.com/insomnia_vip/status/2121897847020806350>) - 并排播放两个三维赛车原型，观察追车视角、赛道识别和车辆转向的差别。 （@insomnia_vip）
+- [The End of Time in Three.js](<https://x.com/AiHubMix/status/2121129353128161297>) - 以《时间尽头》为题，Carbon、Argon 和 Fable 各写一个交互网页，靠构图、光照和粒子表现抽象概念。 （@AiHubMix）
+- [4 Elements WebGL Playground](<https://github.com/TheOrcDev/4elements>) - 同一套火、水、土、风主题分别生成独立的 WebGL 场景。可以在 Carbon 的四个户外环境和 Argon 的元素装置之间切换。 （@TheOrcDev · [🕹️ 试玩](<https://www.4elements.dev/>) · [📦 源码](<https://github.com/TheOrcDev/4elements/tree/main/apps>)）
+- [Rolling-Physics Pelican SVG (440 px/s): Gemini 4 Carbon vs GPT-6.3 Astra](<https://x.com/LeeonLog/status/2131733284078186532>) - 同题生成鹈鹕骑自行车动态 SVG 对比：Gemini 4 Carbon 精确将路面滚动线速度对齐车轮周长角速度（2π×70 = 440 px/s 无滑移滚动物理），GPT-6.3 Astra 审阅代码识别出该物理细节后给出了改进回应版动画。 （@LeeonLog）
+- [One-Shot Blender Game Monster Sculpt, Rig & Export: Astra 6.3 vs Carbon vs Fable 5.2](<https://x.com/Doctorarii/status/2132292481337200847>) - 仅凭一张怪物设定图与单句原版提示词，对比 GPT-6.3 Astra、Gemini 4 Carbon 与 Claude Fable 5.2 在 Blender 中一次性雕刻、贴图、骨骼绑定并导出游戏可用怪物资产；Carbon 耗时约 26 分钟并交付 4 段动作动画（附公开原版提示词）。 （@Doctorarii · [✨ Prompt](<../prompts/community-prompts.md#comp-one-shot-blender-monster-rig-astra-carbon-fable>)）
+- [Arcade Racer, Voxel Night-Market & Intro (2:1): Gemini 4 Carbon vs Claude Fable 5.2](<https://github.com/KostiKoNeuro/gemini-carbon-vs-fable-5-2>) - Gemini 4 Carbon 与 Claude Fable 5.2 单次提示词零修改三项盲测（80 年代霓虹街机赛车、深圳夜市 3D 体素微缩漫游、10 秒频道片头），Carbon 以 2:1 获胜（拿下赛车与体素夜市），全套作品均可在浏览器直接试玩并开源。 （@KostiKoNeuro · [🕹️ 试玩](<https://kostikoneuro.github.io/gemini-carbon-vs-fable-5-2/>) · [📦 源码](<https://github.com/KostiKoNeuro/gemini-carbon-vs-fable-5-2/tree/main/prompts>)）
+- [Water Droplet Refraction & Surface Tension Model Comparison](<https://x.com/QubitO1/status/2115509328472113629>) - 以Gemini 4 Carbon 为核心横向对比多款前沿模型在实时水滴折射、焦散高光与表面张力形变着色上的物理还原度。 （@QubitO1）
+- [3D White House Architectural Comparison in Three.js](<https://x.com/exploraX_/status/2115841153635418347>) - 在 Three.js 中同题生成美国白宫柱廊立面、圆顶门厅与草坪灯光的跨模型三维建筑精度对比（含 Gemini 4 Carbon）。 （@exploraX_）
+- [Chrome Dino Runner Multi-Model Generation Benchmark](<https://x.com/noclipepe/status/2115953941808550313>) - 对比 Gemini 4 Carbon 与 Claude、GPT 同题复刻并升级 Chrome 离线小恐龙跳跃跑酷游戏的物理手感、障碍生成与视觉细节。 （@noclipepe）
+- [PS5 DualSense Controller Vector SVG Comparison](<https://x.com/marcthecreatorr/status/2116148349791346698>) - 对比 Gemini 4 Carbon 等多款模型用纯 SVG 矢量路径绘制 PS5 DualSense 手柄双色流线握把、对称摇杆与按键光影的精准度。 （@marcthecreatorr）
 
 <div align="right"><a href="#top">↑ 返回顶部</a></div>
 
 ## Gemini 4 Hydrogen
 
-> **发布日期**：`2026-11-12` ｜ **核心定位**：高速低延迟普惠先锋：适合分钟级快速原型验证、交互式 3D 科普教学应用与大规模多智能体并发生成。（主模型案例 106 个 · 含参与对比共 126 个）
+> **发布日期**：`2026-11-12` ｜ **核心定位**：高速低延迟普惠先锋：适合分钟级快速原型验证、交互式 3D 科普教学应用与大规模多智能体并发生成。（主模型案例 161 个 · 含参与对比共 185 个）
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/cfenghub/status/2128004458382823567"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2128004458382823567.webp" width="100%" alt="Twilight Floating Island"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/cfenghub/status/2128004458382823567">Twilight Floating Island</a></b><br>
+<sub><a href="https://x.com/cfenghub">@cfenghub</a> · <code>Three.js</code> <code>3DGS</code> <code>Pixel Art</code></sub><br>
+<sub>Three.js 搭出风车、房屋和灯塔，约 21 万个高斯点塑造光影。像素调色板让暮色中的浮岛有了复古质感。</sub><br>
+<sub><a href="https://x.com/cfenghub/status/2128004458382823567">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/itsfazley/status/2130232918354358637"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2130232918354358637.webp" width="100%" alt="Midnight Viaduct in ASCII"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/itsfazley/status/2130232918354358637">Midnight Viaduct in ASCII</a></b><br>
+<sub><a href="https://x.com/itsfazley">@itsfazley</a> · <code>Canvas</code> <code>ASCII</code> <code>Single HTML</code></sub><br>
+<sub>深夜的蒸汽机车驶过石拱桥。单个 Canvas 用字符画出车灯光束、转动的连杆和水面倒影。</sub><br>
+<sub><a href="https://x.com/itsfazley/status/2130232918354358637">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://codevember-2026-day-14.andrewvoirol.com/"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2122000359602196495.webp" width="100%" alt="Tension: A Rubber Band Ball"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://codevember-2026-day-14.andrewvoirol.com/">Tension: A Rubber Band Ball</a></b><br>
+<sub><a href="https://x.com/AI_Andrew">@AI_Andrew</a> · <code>WebGPU</code> <code>Three.js</code> <code>Soft Body</code></sub><br>
+<sub>拖动一团互相缠绕的彩色橡皮筋，观察绷紧和松开时的形变。作品来自 Andrew Voirol 的 Codevember 第十四天。</sub><br>
+<sub><a href="https://codevember-2026-day-14.andrewvoirol.com/"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/AI_Andrew/status/2122000359602196495">▶ 原帖视频</a></sub>
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://taj-vice.sahilpanhotra.workers.dev"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gemini-4-hydrogen-use-cases/hydrogen-20261117/media/2121909681514074328-1-poster-50008d63d16b.jpg" width="100%" alt="TAJ VICE in a Single HTML File"></a><br>
@@ -940,32 +1094,9 @@
 <sub><a href="https://sidramiconi.com/atp-synthase/"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/SidraMiconi/status/2121745863827697687">▶ 原帖视频</a></sub>
 </td>
 </tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/techartist_/status/2120957446202253803"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gemini-3.6-flash-guide-and-use-cases/hydrogen-20261113/media/U026-poster.jpg" width="100%" alt="Romeo and Juliet Interactive 3D Paper Theatre"></a><br>
-<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/techartist_/status/2120957446202253803">Romeo and Juliet Interactive 3D Paper Theatre</a></b><br>
-<sub><a href="https://x.com/techartist_">@techartist_</a> · <code>Three.js</code> <code>Paper Craft Shader</code> <code>EdTech</code></sub><br>
-<sub>用 Gemini 4 Hydrogen 将莎士比亚《罗密欧与朱丽叶》转化为多层立体剪纸剧场（3D Paper Theatre）交互式文学学习体验。</sub><br>
-<sub><a href="https://x.com/techartist_/status/2120957446202253803">▶ 原帖视频</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="http://cell-biology.ai.studio"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gemini-4-hydrogen-use-cases/hydrogen-20261117/media/2121354542344466565-1-poster-6a06a050f91c.jpg" width="100%" alt="WebGL2 Interactive Human Cell Encyclopedia"></a><br>
-<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="http://cell-biology.ai.studio">WebGL2 Interactive Human Cell Encyclopedia</a></b><br>
-<sub><a href="https://x.com/soumyadesign">@soumyadesign</a> · <code>WebGL2</code> <code>Biology 3D</code> <code>Interactive Learning</code></sub><br>
-<sub>基于 WebGL2 构建的半透明人体细胞三维交互百科全书，可点击探索细胞核、线粒体、高尔基体与内质网结构及功能解析。</sub><br>
-<sub><a href="http://cell-biology.ai.studio"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/soumyadesign/status/2121354542344466565">▶ 原帖视频</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/shengzheyao/status/2120944141559550409"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2120944141559550409.webp" width="100%" alt="Multi-Agent CLI Swarm Building 16 Canvas Mini-Apps"></a><br>
-<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/shengzheyao/status/2120944141559550409">Multi-Agent CLI Swarm Building 16 Canvas Mini-Apps</a></b><br>
-<sub><a href="https://x.com/shengzheyao">@shengzheyao</a> · <code>Multi-Agent Swarm</code> <code>HTML5 Canvas</code> <code>Parallel Build</code></sub><br>
-<sub>利用 Gemini 4 Hydrogen 的高吞吐低延迟优势，编排终端多智能体集群一次性并行规划、实现并验收 16 个独立交互式 Canvas 应用。</sub><br>
-<sub><a href="https://x.com/shengzheyao/status/2120944141559550409">▶ 原帖视频</a></sub>
-</td>
-</tr>
 </table>
 
-### 🎮 游戏与可玩世界 (14)
+### 🎮 游戏与可玩世界 (21)
 
 - [TAJ VICE in a Single HTML File](<https://x.com/SahilPanhotra/status/2121909681514074328>) - 使用 Gemini 4 Hydrogen 快速生成的单 HTML 街机驾驶动作游戏《TAJ VICE》，展示轻量高速模型在完整游戏闭环上的表现。 （@SahilPanhotra · [🕹️ 试玩](<https://taj-vice.sahilpanhotra.workers.dev>)）
 - [A Proton-Fusion Learning Game](<https://x.com/SidraMiconi/status/2120948703095820743>) - 质子聚变学习游戏：为科学过程制作交互式讲解原型，然后核查其中的科学内容。 （@SidraMiconi）
@@ -981,8 +1112,15 @@
 - [Neon air hockey game created in Godot](<https://x.com/IliaGrigorevDev/status/2122794998265782445>) - 结合 Gemini 4 Hydrogen 在 Godot 引擎中快速构建的赛博霓虹发光桌面气垫球（Air Hockey）街机对战游戏，具备清脆撞击反弹物理与辉光粒子拖尾。 （@IliaGrigorevDev）
 - [Playable runner game from fake mobile ads](<https://x.com/c_nemri/status/2122966212804051383>) - 用 Gemini 4 Hydrogen 把经典「乘数门人群倍增射击」虚假买量手游广告真正做成了可在浏览器爽快游玩的 3D 跑酷网页小游戏。 （@c_nemri）
 - [Browser-based multiplayer MOBA game](<https://x.com/shreyanzjain/status/2121291623346962495>) - 使用 Gemini 4 Hydrogen 构建的浏览器端多人在线战术竞技（MOBA）三路兵线与技能施放原型游戏。 （@shreyanzjain）
+- [Voxel Craft Team Build](<https://x.com/IshanJX/status/2128155193166721325>) - Hydrogen、Haiku 5.5 与 Hy4 Flash 协作，在 Three.js 中搭建可以探索和建造的方块世界。 （@IshanJX）
+- [Pani Puri Stand](<https://x.com/Goura_vk/status/2123053572372009253>) - 以印度街头小吃为主题的摊位小游戏，玩家在操作台上选择材料，画面同时显示顾客与订单。 （@Goura_vk）
+- [Neon Space Waves](<https://x.com/joseph_mugen/status/2121648872036409544>) - 单个 HTML 文件里运行的太空街机游戏，分波出现的敌人、强化道具与首领战共同控制节奏。 （@joseph_mugen）
+- [Apex Lap](<https://x.com/a_kucherenko/status/2121605706205769828>) - 作者记录三轮开发一款三维赛车游戏的过程，从赛道与车辆起步，加入对手，再让自动评审检查代码。 （@a_kucherenko）
+- [Snake on a Globe](<https://x.com/FatalExit/status/2121325715341897769>) - 把经典贪吃蛇的平面棋盘弯到小行星表面，玩家沿着曲面移动。作者使用 Defold 为 Minit Games 制作。 （@FatalExit）
+- [Pelican Express](<https://x.com/laopai1990/status/2121293853139620111>) - 《鹈鹕快线》用双骨骼逆向运动学让蹼足踩住脚踏板，吞鱼时喉囊会随弹簧阻尼晃动。 （@laopai1990）
+- [Gemini 4 Hydrogen Solo 5-Test Playable Suite](<https://github.com/KostiKoNeuro/gemini-4-hydrogen>) - 针对与 Neon 同题的五项单提示词浏览器生成测试（SVG 动画、戈德堡机械装置、桌面电子宠物、迷你高尔夫与仓鼠游戏），完整托管 Gemini 4 Hydrogen 生成的可直接在线游玩网页成品。 （@KostiKoNeuro · [🕹️ 试玩](<https://kostikoneuro.github.io/gemini-4-hydrogen/?lang=en>)）
 
-### 🌍 3D 场景与交互体验 (11)
+### 🌍 3D 场景与交互体验 (21)
 
 - [可飞行的雨夜未来都市](<https://x.com/kimmonismus/status/2120940617169826037>) - Gemini 4 Hydrogen High 早期实测：一次追问后生成可飞行的 Three.js 雨夜未来都市，程序化高塔、降雨和空中车流都在同一场景里。 （@kimmonismus）
 - [Hydrogen xhigh 水上飞机](<https://x.com/LuminaBench/status/2120939312564842663>) - Gemini 4 Hydrogen xhigh 生成的三维水上飞机，作者称之为 Gemini 4 系列里最喜欢的一次投放：又快又省，观感能和 Argon 放在一起看。 （@LuminaBench）
@@ -995,16 +1133,34 @@
 - [Interactive miniature scene of a floating post office](<https://x.com/jony_palino/status/2121259604076036239>) - 使用 Gemini 4 Hydrogen 构建的治愈系云端浮空邮局微缩立体景箱（Miniature Diorama），包含螺旋桨投递飞艇、信箱栈桥与柔和卡通云朵光影。 （@jony_palino）
 - [Sky refueling station with retro flying car](<https://x.com/doe_naps/status/2121279837512106168>) - 由 Gemini 4 Hydrogen 构建的复古未来主义高空悬浮加油站与经典流线型飞行汽车泊靠三维场景，充满霓虹灯牌与云海黄昏氛围。 （@doe_naps）
 - [A tornado simulator hitting a miniature town](<https://x.com/cfenghub/status/2121902216261013532>) - 由 Gemini 4 Hydrogen 编写的龙卷风涡旋袭击微缩城镇三维物理灾害模拟器，展现漏斗云尘埃粒子高速盘旋及碎片卷飞的戏剧性动态。 （@cfenghub）
+- [Abandoned Gas Station in the Rain](<https://x.com/itsfazley/status/2127802404812759510>) - 单文件 Three.js 场景里，老汽车停在忽明忽暗的灯牌下。积水映出霓虹，Web Audio 合成雷雨声。 （@itsfazley）
+- [An Island from Terrain to Open Water](<https://x.com/KrivOnee/status/2127757629581836402>) - 从程序化地形搭到动态海面，再通过大气和光照把岛上的建筑与远处海平面连起来。 （@KrivOnee）
+- [Codevember 17: Kelp](<https://github.com/spite/codevember-2026/blob/main/17/README.md>) - 从礁石间向上看，多种海带随水流摆动。阳光穿过水面的叶冠，在水下形成光束。 Hydrogen 负责初版，Opus 5.5 完成后续制作。 （@spite · [🕹️ 试玩](<https://spite.github.io/codevember-2026/17/>) · [📦 源码](<https://github.com/spite/codevember-2026/tree/main/17>)）
+- [Candy Planet](<https://x.com/dragono64v/status/2122019069411172393>) - Three.js 把糖果、树木与环形轨道放在一座粉彩微缩星球上，镜头绕着小岛移动。 （@dragono64v）
+- [Pirate Ship in Grayscale](<https://x.com/parves075/status/2121172856889618528>) - 用灰阶处理帆、桅杆和船体，让轮廓从有色的天空和海面中显现出来。 （@parves075）
+- [Underwater City in Gemini Canvas](<https://x.com/ayyh_18/status/2121128385690693821>) - 在玻璃穹顶与珊瑚之间自由移动，既能从外面看鱼群与水母，也能进入海底城市的建筑内部。 （@ayyh_18）
+- [Pottery Shatter Study](<https://x.com/camperaigg/status/2120999326038044771>) - 用 Three.js 模拟陶罐破裂的瞬间。碎片落到木地板上，灯光和阴影帮助辨认每块碎片的轨迹。 （@camperaigg）
+- [Sovereign off Capri](<https://x.com/Chris_Wozniczek/status/2120981734040674518>) - 单文件 WebGL 动画表现游艇在卡普里岛岸边停泊和巡航，船体与海面的反光随镜头一起变化。 （@Chris_Wozniczek）
+- [Solar System in Ink](<https://github.com/enguang2/animation-style-solar-system>) - 在带墨线的行星之间切换视角，放大观察土星环和地球表面。项目还公开了排线渲染方案。 （@enguang2 · [🕹️ 试玩](<https://solar.lociom.com/>) · [📦 源码](<https://github.com/enguang2/animation-style-solar-system/tree/main/src>)）
+- [Titanic Ocean Voyage 3D Scene Recreation](<https://x.com/Dav338876/status/2122367785749934533>) - 使用 Gemini 4 Hydrogen 构建的四烟囱泰坦尼克号邮轮夜航三维海面场景，带舷窗暖光与海浪反射。 （@Dav338876）
 
-### 🧱 体素世界与程序化建筑 (5)
+### 🧱 体素世界与程序化建筑 (13)
 
+- [Twilight Floating Island](<https://x.com/cfenghub/status/2128004458382823567>) - Three.js 搭出风车、房屋和灯塔，约 21 万个高斯点塑造光影。像素调色板让暮色中的浮岛有了复古质感。 （@cfenghub）
 - [Cities: Skylines-Style 3D City Builder](<https://x.com/yohakujpn/status/2121146464466604147>) - 受《城市：天际线》启发用 Gemini 4 Hydrogen 快速构建的道路规划与分区建城交互工具。 （@yohakujpn）
 - [A Minecraft-Style Prototype in Fifteen Minutes](<https://x.com/RezAIT00/status/2120947124418293876>) - 15 分钟搭建 Minecraft 风格原型：用体素沙盒检验挖掘、背包等生成系统能否协同工作.。 （@RezAIT00）
 - [St. Paul's Cathedral Procedural Single HTML + Neon Aurora](<https://x.com/doe_naps/status/2124548607064064494>) - 跨模型接力杰作：Gemini 4 Hydrogen 先用 6,742 行单 HTML 程序化精雕伦敦圣保罗大教堂穹顶与柱廊，随后由 Neon 叠加自定义极光天幕与树木着色器。 （@doe_naps）
 - [七千万体素刺猬世界](<https://x.com/IamEmily2050/status/2127092402225873298>) - Antigravity 里用 Gemini Hydrogen 的 /Swarm 堆出的刺猬体素世界：7276 万个 2.5 厘米实心体素、114 色封闭调色板、2060 万可见面压进 13 次绘制，浏览器里 60fps，另有 48 个行走、飞鸟、落叶和眨眼的活动体。 （@IamEmily2050）
 - [Voxel Chinese mountain temple at sunrise](<https://x.com/camperaigg/status/2120938275594756296>) - 由 Gemini 4 Hydrogen High 编写纯 NumPy 与 Blender Geometry Nodes 程序化脚本生成的「日出云海中国古建山寺」壮丽景观，零手工建模自动排布 399,949 颗倒角体素构筑山门牌坊、石阶与飞檐大殿。 （@camperaigg）
+- [Ivy on a Ruined Castle](<https://x.com/deweytn/status/2128580788073419051>) - 用 Hydrogen 和 Blender 重建一座残破的城堡，藤蔓覆盖塔楼，坍塌的墙体露出内部空间。 （@deweytn）
+- [Eiffel Tower Construction Replay](<https://x.com/qingzhoucloud/status/2122623429644054768>) - 在单个 HTML 文件里逐帧回放埃菲尔铁塔的建造过程，从地面的工地开始逐步搭起塔身。 （@qingzhoucloud）
+- [Versailles in the 1780s](<https://x.com/c_nemri/status/2121991166136590744>) - 十四个智能体依据历史平面图分工构建凡尔赛宫，Blender 场景与 WebGL 漫游串联楼梯、走廊和房间。 （@c_nemri）
+- [A Medieval City in Minecraft](<https://x.com/jan_volad/status/2122087748337299571>) - Hydrogen 负责在 Minecraft 中搭建并拍摄中世纪城市，镜头从街道转入建筑内部，展示方块构成的空间。 （@jan_volad）
+- [Isometric Sahara](<https://x.com/ItsmeAjayKV/status/2120972707965931603>) - 用 Three.js 把沙丘、绿洲和建筑压缩进等距视角的沙漠模型，画面保留了地形的高低变化。 （@ItsmeAjayKV）
+- [Iron Throne Great Hall Reconstructed in Blender](<https://x.com/ashen_one/status/2121165467821936651>) - 通过 Gemini 4 Hydrogen 结合 Blender MCP 构建红堡铁王座大厅哥特拱柱、彩窗体积光束与台阶王座构图。 （@ashen_one）
+- [Minecraft Medieval Village Built & Filmed by AI](<https://x.com/jan_volad/status/2121393266318823550>) - 由 Gemini 4 Hydrogen 自动规划建造并运镜拍摄的《我的世界》中世纪木筋石墙村落、钟楼与农田街区。 （@jan_volad）
 
-### ⚙️ 机械工程、机器人与爆炸剖视图 (7)
+### ⚙️ 机械工程、机器人与爆炸剖视图 (13)
 
 - [Manipulable 3D Mitochondrial Molecular Motor](<https://x.com/SidraMiconi/status/2121745863827697687>) - 用 Gemini 4 Hydrogen 构建的可交互操控线粒体 ATP 合酶分子马达 3D 生物纳米机械模型，直观演示质子梯度驱动转子合成过程。 （@SidraMiconi · [🕹️ 试玩](<https://sidramiconi.com/atp-synthase/>)）
 - [VANTA CORE 可拆解装置](<https://x.com/kimmonismus/status/2120940734090276969>) - 虚构装置 VANTA CORE 的交互剖视：Three.js 材质加着色器驱动的核心，滑杆把六组部件拉开，方便逐层检视。 （@kimmonismus）
@@ -1013,24 +1169,42 @@
 - [Interactive 3D industrial robot arm in Three.js](<https://x.com/HarshithLucky3/status/2121590376544997507>) - 零外部三维模型、在单个 HTML 文件中由 Gemini 4 Hydrogen 构建的《KRYPTON》六自由度工业机械臂交互式 Three.js 控制台，支持各旋转关节角度滑块调节与末端夹爪开合。 （@HarshithLucky3 · [✨ Prompt](<../prompts/community-prompts.md#hydrogen-krypton-interactive-3d-industrial-robot-arm>)）
 - [Interactive 3D centrifuge model generated by Gemini](<https://x.com/CopperForgeAI/status/2121778642665816215>) - 由 Gemini 4 Hydrogen 生成的实验室高速离心机交互式三维机械模型，支持开盖查看转子试管对称配平结构与转速离心力动态指示。 （@CopperForgeAI）
 - [Real-time Three.js robot scene generated by code](<https://x.com/NotEnoughDash/status/2129304190069412327>) - Gemini 4 Hydrogen 在 Google AI Studio 中耗时 15 分钟零外部模型与零 HDRI 直出的 60fps 实时 Three.js 废土机器人场景，包含多层剥落铁锈程序化着色器、机身涂鸦贴花与 10 秒机械循环动作。 （@NotEnoughDash）
+- [SO-101 Calibration Study](<https://x.com/seeedstudio/status/2126269810082206037>) - Seeed Studio 记录了 Hydrogen 与机器人插件配合的过程，镜头和终端并排展示机械臂运动与自动校准。 （@seeedstudio）
+- [Steam Locomotive in 68 Parts](<https://x.com/FiniYang/status/2122303514907214287>) - 沿装配方向拆开蒸汽机车的 68 个程序化零件，观察连杆、阀动机构以及锅炉内的铜管。 （@FiniYang）
+- [Mechanical Butterfly](<https://x.com/dragono64v/status/2121994622511845677>) - 机械蝴蝶的翅膀由细长杆件和透明薄片组成，转动视角可以看清翼根和躯干的连接。 （@dragono64v）
+- [Mechanical Bird in Motion](<https://x.com/camperaigg/status/2121209712465297565>) - 通过近距离镜头观察机械鸟躯干、关节与翼面如何一起运动，整个模型在 Three.js 里搭建。 （@camperaigg）
+- [Formula Car in Exploded View](<https://x.com/LuminaBench/status/2118646043902386503>) - 在同一演示里从驾驶视角切换到分解、透视和线框模式，并查看车速、油门及制动温度等读数。 （@LuminaBench）
+- [Transparent X-Ray Animations of Complex Mechanisms](<https://x.com/prayag_sonar/status/2128489963696410977>) - 由 Gemini 4 Hydrogen 生成的半透明外壳透视复杂机械内部齿轮传动与活塞连杆联动交互演示。 （@prayag_sonar）
 
-### ✨ Shader 着色器、粒子与生成艺术 (6)
+### ✨ Shader 着色器、粒子与生成艺术 (13)
 
+- [Tension: A Rubber Band Ball](<https://x.com/AI_Andrew/status/2122000359602196495>) - 拖动一团互相缠绕的彩色橡皮筋，观察绷紧和松开时的形变。作品来自 Andrew Voirol 的 Codevember 第十四天。 （@AI_Andrew · [🕹️ 试玩](<https://codevember-2026-day-14.andrewvoirol.com/>)）
 - [Fractal Cathedral 分形教堂](<https://x.com/kimmonismus/status/2120940815208120652>) - 零次追问的首轮结果：WebGL2 光线行进加距离场实时画出的三维分形教堂，预设可切换。 （@kimmonismus）
 - [Event Horizon 黑洞](<https://x.com/kimmonismus/status/2120940872376406518>) - 零次追问生成的黑洞场景：WebGL2 着色器把光线弯向一圈程序化发光盘，镜头预设可以绕着吸积盘看。 （@kimmonismus）
 - [Falling ice crystal simulation in Three.js](<https://x.com/camperaigg/status/2120979135975809516>) - Gemini 4 Hydrogen（xHigh）耗时 13 分钟、零外部模型与贴图在纯 Three.js 中构建的六角雪花冰晶高空飘落色散折射微距模拟。 （@camperaigg）
 - [3D reaction diffusion organism in Three.js](<https://x.com/sunset_evm/status/2120970648168042967>) - 使用 Gemini 4 Hydrogen 在 Three.js 中实现的图灵反应-扩散（Reaction-Diffusion）三维有机珊瑚态生物生长变形实时着色器。 （@sunset_evm）
 - [Water caustic reflections and orbiting key light in WebGPU](<https://x.com/AI_Andrew/status/2121115630459920809>) - 基于 Gemini 4 Hydrogen 编写的原生 WebGPU 实时水体波纹焦散投射（Water Caustics）与环绕主光源动态折射光学演示。 （@AI_Andrew）
 - [Shimmering peacock feather in WebGPU](<https://x.com/AI_Andrew/status/2121298325412745396>) - 利用 Gemini 4 Hydrogen 在 WebGPU 中实现的孔雀翎羽微细羽枝薄膜干涉虹彩（Iridescence）着色器，随视角转动呈现翠绿至深蓝的金属光泽流转。 （@AI_Andrew）
+- [Codevember 19: Erosion](<https://github.com/spite/codevember-2026/blob/main/19/README.md>) - 海浪磨圆的玻璃碎片、瓶口和弹珠悬在空中，曲面折射与相互接触的边缘构成细节。 Hydrogen 负责初版，Opus 5.5 完成后续制作。 （@spite · [🕹️ 试玩](<https://spite.github.io/codevember-2026/19/>) · [📦 源码](<https://github.com/spite/codevember-2026/tree/main/19>)）
+- [Depth of Field under Motion](<https://x.com/meby_central/status/2123034440763146262>) - 作者在 Three.js 和 WebGPU 路径追踪器中让降噪参数跟随弥散圈变化，展示移动时景深边缘的稳定性。 （@meby_central）
+- [Cartoon Shading in Spline](<https://x.com/parazar/status/2122355544811794832>) - 在 Spline 编辑器里，用明暗分区和轮廓线把三维环境处理成老式卡通的平面观感。 （@parazar）
+- [Lava Lamp Motion Test](<https://x.com/loading_X__/status/2121057739204169981>) - 在暗色背景上只保留一盏熔岩灯，观察暖色液团上浮、拉伸和变形的速度。 （@loading_X__）
+- [A Tree under 28,000 Stars](<https://x.com/HarshithLucky3/status/2120935535422374055>) - 自定义 GLSL 天空和湖面倒影衬托一棵程序化生成的树。作者还加入了步行与游泳模式。 （@HarshithLucky3）
+- [Rainy Night Convenience Store Corner in Raw WebGL2](<https://x.com/xiax0603/status/2124761669192798306>) - 不依赖高级引擎、使用原生 WebGL2 编写的雨夜街角便利店场景，呈现潮湿柏油路霓虹倒影与雨丝气氛。 （@xiax0603）
 
-### 🎬 SVG 矢量、动态图形与代码短片 (4)
+### 🎬 SVG 矢量、动态图形与代码短片 (9)
 
+- [Midnight Viaduct in ASCII](<https://x.com/itsfazley/status/2130232918354358637>) - 深夜的蒸汽机车驶过石拱桥。单个 Canvas 用字符画出车灯光束、转动的连杆和水面倒影。 （@itsfazley）
 - [鹈鹕骑车穿越二十个艺术世纪](<https://x.com/sunjiao123sun_/status/2122556544730694003>) - 百分之百纯代码的互动短片：鹈鹕骑自行车穿过 20 个艺术世纪，片长 2 分 55 秒，细节密度很高，可在网页里直接看。 （@sunjiao123sun_ · [🕹️ 试玩](<https://wwh5441.github.io/pelican-6000-pure-code/>)）
 - [十二个物理概念动画](<https://x.com/prayag_sonar/status/2126348879616700859>) - Gemini Hydrogen 用技能把 12 个物理概念做成竖屏动画讲解，免费档就能跑。 （@prayag_sonar）
 - [SVG animation of a border collie brewing coffee](<https://x.com/Sin_Yiyao/status/2121030290369827023>) - Gemini 4 Hydrogen 全程 7 分钟生成的《拟人化边境牧羊犬从手摇磨豆到手冲咖啡》精细 SVG 矢量动画，准确刻画边牧黑白毛色吻部特征、多关节持壶注水动作与器具前后遮挡层次。 （@Sin_Yiyao · [✨ Prompt](<../prompts/community-prompts.md#hydrogen-border-collie-grinding-and-brewing-pour-over-coffee-svg>)）
 - [SVG animation of a pelican riding a bicycle](<https://x.com/qingzhoucloud/status/2121068143502397863>) - 探讨「尽最大能力」修饰词对轻量高推理模型审美影响的 Gemini 4 Hydrogen 纯 SVG 鹈鹕骑自行车 2D 动画实测样本。 （@qingzhoucloud · [✨ Prompt](<../prompts/community-prompts.md#hydrogen-unconstrained-max-effort-pelican-cycling-svg>)）
+- [Dwarka in Paper Layers](<https://x.com/prayag_sonar/status/2125618568511557979>) - 用分层纸片式动画描绘德瓦尔卡的建筑，作者说明制作过程没有调用图像生成模型。 （@prayag_sonar）
+- [Wyvern over the Canyon](<https://x.com/kesarisandeep4u/status/2121896295220785467>) - 三十五秒的 Blender 动画为双足飞龙制作专用骨架，串联步行、峡谷咆哮与飞行。 （@kesarisandeep4u）
+- [After the Last Train — Multi-Model AI Music Video Pipeline](<https://x.com/An_zuoan/status/2132464086864818461>) - 由 Gemini 4 Hydrogen 负责节奏剪辑编排、结合 Suno 音乐、Seedream 5.0 画面与 GPT-6.3 Astra 美术指导联合完成的音乐短片《末班车之后》。 （@An_zuoan）
+- [Glazed Mechanical Peacock Feather-Spread SVG Animation](<https://x.com/leo114119/status/2120921538421735676>) - 用 Gemini 4 Hydrogen 生成的琉璃质感机械孔雀逐层展开尾羽精密矢量 SVG 动画。 （@leo114119）
 
-### 🧰 交互应用、教学实验与智能体工作流 (40)
+### 🧰 交互应用、教学实验与智能体工作流 (42)
 
 - [Romeo and Juliet Interactive 3D Paper Theatre](<https://x.com/techartist_/status/2120957446202253803>) - 用 Gemini 4 Hydrogen 将莎士比亚《罗密欧与朱丽叶》转化为多层立体剪纸剧场（3D Paper Theatre）交互式文学学习体验。 （@techartist_）
 - [WebGL2 Interactive Human Cell Encyclopedia](<https://x.com/soumyadesign/status/2121354542344466565>) - 基于 WebGL2 构建的半透明人体细胞三维交互百科全书，可点击探索细胞核、线粒体、高尔基体与内质网结构及功能解析。 （@soumyadesign · [🕹️ 试玩](<http://cell-biology.ai.studio>)）
@@ -1072,8 +1246,10 @@
 - [Game Boy chiptune techno track demo](<https://x.com/bartaro/status/2121297504780345463>) - 由 Gemini 4 Hydrogen 纯代码构建的复古掌机 Game Boy 四声道 8-bit 芯片音乐（Chiptune）Techno 电子乐音序器与液晶波形界面。 （@bartaro）
 - [Interactive typography tool created from a sketch](<https://x.com/mspd4100/status/2122629568125157709>) - 仅凭一张手绘界面草图交由 Gemini 4 Hydrogen 识别并一次性转化为可实时拖拽曲线、调节字重与弹性的交互式动态字体设计工具。 （@mspd4100）
 - [Swarm graph page from Antigravity](<https://x.com/LuminaBench/status/2121622062317895753>) - 使用 Gemini 4 Hydrogen 生成的 Antigravity 多智能体集群（Swarm）实时任务分发拓扑图与并发节点状态监控可视化页面。 （@LuminaBench）
+- [Pixel Wallpaper Wake-Up](<https://x.com/SLKVinyl/status/2128336657053278578>) - 作者用 Hydrogen 编写 Android 模块，恢复旧款 Pixel 动态壁纸在息屏显示和点亮屏幕之间的过渡动画。 （@SLKVinyl）
+- [Search YouTube in Plain Language](<https://x.com/boldbug_dev/status/2126661784077815883>) - 作者用 Hydrogen 做了一个视频检索原型，输入日常用语描述想看的内容即可查找 YouTube 视频。 （@boldbug_dev）
 
-### ⚖️ 跨模型同题对比与评测基准 (19)
+### ⚖️ 跨模型同题对比与评测基准 (29)
 
 - [Plan, Execute, and Review in Separate Models](<https://x.com/naufaldi/status/2121499487999013081>) - 用不同模型做规划、执行与审阅：分别指定规划、执行和审阅角色，并比较各模型的任务统计.。 （@naufaldi）
 - [Using Gemini as a Running Coach](<https://x.com/ivanleomk/status/2122036783307469199>) - 让 Gemini 担任跑步教练：把训练记录与模型建议对照，按自己的起点调整目标.。 （@ivanleomk）
@@ -1094,15 +1270,39 @@
 - [Harbor Ferris wheel animation performance comparison](<https://x.com/aapakari/status/2125196960399303126>) - 在 Antigravity 中开启 Gemini 4 Hydrogen（High）仅耗时 89 秒、花费 $0.17 生成的「夜间海港摩天轮绽放烟花与水面绚丽倒影」网页动画对比实测。 （@aapakari · [✨ Prompt](<../prompts/community-prompts.md#comp-harbor-ferris-wheel-fireworks-night-reflections>)）
 - [Running lion HTML animation comparison across models](<https://x.com/Kresnik_00/status/2127393268900188331>) - 韩国开发者组织的严格零外部图片、零第三方库、零渲染返修首轮直出对比：构建 800×800 纯 HTML「夕阳稀树草原上鬃毛雄狮从左向右奔跑」逐帧运动学测试。 （@Kresnik_00 · [✨ Prompt](<../prompts/community-prompts.md#comp-savanna-sunset-running-male-lion-800x800-html>)）
 - [Testing three AI models on a walking simulation](<https://x.com/noclipepe/status/2122349082723176738>) - 三款模型（Gemini 4 Hydrogen、Claude Fable 5.2、Qwen 4 Max）同题从零编写神经网络加遗传算法进化双足角色学走路物理仿真对比（Hydrogen 耗时 36 分钟进化 27 代前行 7.5 米）。 （@noclipepe）
+- [Balloon Ride over a Voxel Nile](<https://x.com/sshayahmet/status/2129665465844896244>) - 把尼罗河与金字塔放上悬浮的体素岛，再乘热气球俯瞰。作者对照 Hydrogen 与 Sonnet 的地形和飞行镜头。 （@sshayahmet）
+- [Shelby Cobra in Four Virtual Studios](<https://x.com/srikanthvaluri/status/2129258441017532678>) - 四个模型分别把 1965 年款 Shelby Cobra 放进可交互的 Three.js 展台，比较车身曲线与轮毂细节。 （@srikanthvaluri）
+- [Three Mechanical Ants](<https://x.com/srikanthvaluri/status/2126294695173349498>) - 让 Hydrogen、Haiku 和 DeepSeek 按相同要求创建机械蚂蚁，对照齿轮、外壳与反射细节。 （@srikanthvaluri）
+- [A Voxel Skeleton Falls Apart](<https://x.com/SerikaOnoe61787/status/2126063337452831153>) - 在 Gemini 应用中把相同指令交给 Hydrogen 与 Neon，慢放体素骨架碎裂时方块分离和下落的过程。 （@SerikaOnoe61787）
+- [Two Attempts at a Xiaomi SU7 Ultra](<https://x.com/YxzRainy/status/2123710061633782184>) - Hydrogen 和 Neon 各用一次提示生成小米 SU7 Ultra，作者把车灯和车身比例的偏差放在一起展示。 （@YxzRainy）
+- [Temple Escape in Light and Shadow](<https://x.com/runable_hq/status/2121596515474964556>) - 同一款神庙逃脱游戏在 Hydrogen 与 Argon 的版本中分别呈现昏暗和明亮的环境，对照路径与障碍物的可见度。 （@runable_hq）
+- [Two Ships from One Brief](<https://x.com/marcthecreatorr/status/2121221667619852660>) - 同一份三维帆船任务交给 Hydrogen 和 Sonnet，画面对照船身比例、帆面与海面的处理。 （@marcthecreatorr）
+- [Dominoes on a Pastel Desk](<https://x.com/sugarcanebkk/status/2121121271538991281>) - 单文件 Three.js 场景包含多米诺骨牌和发光玻璃球。对照两版光照与材质，Hydrogen 版还带视频导出。 （@sugarcanebkk）
+- [Colosseum in Blocks](<https://x.com/AnikaCodes/status/2119081083153297774>) - 同一套体素斗兽场指令交给 Hydrogen 和 Gemini 3.8 Flash，观察拱门重复结构与看台层次。 （@AnikaCodes）
+- [Neon Night Racer & Shenzhen Voxel Market: Gemini 4 Hydrogen vs Qwen4-Max](<https://github.com/KostiKoNeuro/qwen4-vs-hydrogen>) - Gemini 4 Hydrogen 与 Qwen4-Max 在最高推理档位下的单提示词无干预三连测（网页街机赛车《Neon Night Racer》、支持自由镜头的深圳夜市 30 秒体素巡游与动态片头），附在线试玩与完整提示词仓库。 （@KostiKoNeuro · [🕹️ 试玩](<https://kostikoneuro.github.io/qwen4-vs-hydrogen/>) · [📦 源码](<https://github.com/KostiKoNeuro/qwen4-vs-hydrogen/tree/main/prompts>)）
 
 <div align="right"><a href="#top">↑ 返回顶部</a></div>
 
 ## Gemini 4 Argon
 
-> **发布日期**：`2026-10-13` ｜ **核心定位**：Gemini 4 初代创意编程先锋：社区沉淀了丰富的可玩开源游戏（argon-games）、Three.js 动效与公开 Prompt（注：官方已宣布自 2026-12-15 起将 gemini-4-argon 自动路由至 Carbon，新项目建议迁移至 Neon 或 Carbon）。（主模型案例 120 个 · 含参与对比共 132 个）
+> **发布日期**：`2026-10-13` ｜ **核心定位**：Gemini 4 初代创意编程先锋：社区沉淀了丰富的可玩开源游戏（argon-games）、Three.js 动效与公开 Prompt（注：官方已宣布自 2026-12-15 起将 gemini-4-argon 自动路由至 Carbon，新项目建议迁移至 Neon 或 Carbon）。（主模型案例 174 个 · 含参与对比共 190 个）
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/anxuanng/status/2110819776281079978"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110819776281079978.webp" width="100%" alt="Two Lighthouses in a Storm"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/anxuanng/status/2110819776281079978">Two Lighthouses in a Storm</a></b><br>
+<sub><a href="https://x.com/anxuanng">@anxuanng</a> · <code>Blender</code> <code>Three.js</code> <code>Ocean</code></sub><br>
+<sub>Argon 和 Opus 用 Blender 建模，再在 Three.js 中渲染风暴里的灯塔、通往海岬的小径和海浪。作者已公开两版代码。</sub><br>
+<sub><a href="https://x.com/anxuanng/status/2110819776281079978">▶ 原帖视频</a> · <a href="https://github.com/Harrydtt/3d-builds/tree/main/works/2026-10-15-battle-lighthouse">📦 源码</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://vestigial-ruins.ai.studio"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2111932070079701238.webp" width="100%" alt="Vestigia: Five Ruins in 3D"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://vestigial-ruins.ai.studio">Vestigia: Five Ruins in 3D</a></b><br>
+<sub><a href="https://x.com/soumyadesign">@soumyadesign</a> · <code>Three.js</code> <code>WebGL2</code> <code>GLSL</code></sub><br>
+<sub>五处历史遗迹可以旋转查看。每座建筑附六个空间标注，SVG 信息层与 WebGL2 模型相互对应。</sub><br>
+<sub><a href="https://vestigial-ruins.ai.studio"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/soumyadesign/status/2111932070079701238">▶ 原帖视频</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-tennis/"><img src="https://raw.githubusercontent.com/ammaarreshi/argon-games/main/docs/screenshots/argon-tennis.png" width="100%" alt="Argon Tennis"></a><br>
 <img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-tennis/">Argon Tennis</a></b><br>
@@ -1110,6 +1310,8 @@
 <sub>高速 3D 街机网球游戏，支持上旋/切削/高吊球物理、慢动作强力发球、1v1 联机，并可通过扫码将手机陀螺仪或摄像头手势变成体感球拍。</sub><br>
 <sub><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-tennis/"><b>🕹️ 立即试玩</b></a> · <a href="https://github.com/ammaarreshi/argon-games/tree/main/argon-tennis">📦 项目仓库</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/grand-theft-argon/"><img src="https://raw.githubusercontent.com/ammaarreshi/argon-games/main/docs/screenshots/grand-theft-argon.png" width="100%" alt="Grand Theft Argon"></a><br>
 <img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/grand-theft-argon/">Grand Theft Argon</a></b><br>
@@ -1124,8 +1326,6 @@
 <sub>治愈系 3D 海岛山谷生活模拟游戏，采用自定义滚筒弯曲世界（Curved-World）顶点着色器，支持垂钓、捕虫、砍树合成与四时段光影切换。</sub><br>
 <sub><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-valley/"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/ammaar/status/2110057930020303246">▶ 原帖视频</a> · <a href="https://github.com/ammaarreshi/argon-games/tree/main/argon-valley">📦 源码</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-airspace/"><img src="https://raw.githubusercontent.com/ammaarreshi/argon-games/main/docs/screenshots/argon-airspace.png" width="100%" alt="Argon Airspace"></a><br>
 <img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-airspace/">Argon Airspace</a></b><br>
@@ -1133,24 +1333,10 @@
 <sub>1950 年代复古航空管制策略游戏，支持拖拽绘制平滑 Catmull-Rom 样条进近航线、TCAS 防撞告警、侧风天气与机舱广播语音。</sub><br>
 <sub><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-airspace/"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/ammaar/status/2110057940527018259">▶ 原帖视频</a> · <a href="https://github.com/ammaarreshi/argon-games/tree/main/argon-airspace">📦 源码</a></sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-towers/"><img src="https://raw.githubusercontent.com/ammaarreshi/argon-games/main/docs/screenshots/argon-towers.png" width="100%" alt="Argon Towers"></a><br>
-<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-towers/">Argon Towers</a></b><br>
-<sub><a href="https://x.com/ammaar">@ammaar</a> · <code>Three.js</code> <code>Dynamic A*</code> <code>Tower Defense</code></sub><br>
-<sub>支持自由筑墙迷宫（Open-field Mazing）的 2.5D 战术塔防游戏，每次放置炮塔均实时重算动态 A* 寻路并提供防封死路径预览，含 100 波海陆空攻势。</sub><br>
-<sub><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-towers/"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/ammaar/status/2110057936579973350">▶ 原帖视频</a> · <a href="https://github.com/ammaarreshi/argon-games/tree/main/argon-towers">📦 源码</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/the-corridor/"><img src="https://raw.githubusercontent.com/ammaarreshi/argon-games/main/docs/screenshots/the-corridor.png" width="100%" alt="The Corridor"></a><br>
-<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/the-corridor/">The Corridor</a></b><br>
-<sub><a href="https://x.com/ammaar">@ammaar</a> · <code>Three.js</code> <code>Post-Processing GLSL</code> <code>PBR Lighting</code></sub><br>
-<sub>写实心理恐怖第一人称解谜游戏（致敬 *P.T.*），基于自定义 35mm 监控胶片色散颗粒后处理 Shader 与手电筒 PBR 阴影锥，含 5 轮异变走廊循环。</sub><br>
-<sub><a href="https://argon-tennis-sandbox-170440.uc.r.appspot.com/the-corridor/"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/ammaar/status/2110057932658254195">▶ 原帖视频</a> · <a href="https://github.com/ammaarreshi/argon-games/tree/main/the-corridor">📦 源码</a></sub>
-</td>
 </tr>
 </table>
 
-### 🎮 游戏与可玩世界 (30)
+### 🎮 游戏与可玩世界 (35)
 
 - [Argon Tennis](<https://github.com/ammaarreshi/argon-games/tree/main/argon-tennis>) - 高速 3D 街机网球游戏，支持上旋/切削/高吊球物理、慢动作强力发球、1v1 联机，并可通过扫码将手机陀螺仪或摄像头手势变成体感球拍。 （@ammaar · [🕹️ 试玩](<https://argon-tennis-sandbox-170440.uc.r.appspot.com/argon-tennis/>)）
 - [Grand Theft Argon](<https://x.com/ammaar/status/2110057934516342918>) - 1986 霓虹漫画描边（Cel-shaded）风格的程序化无限流式 3D 开放世界动作游戏，可驾驶跑车、快艇、直升机并体验六星警匪追逐。 （@ammaar · [🕹️ 试玩](<https://argon-tennis-sandbox-170440.uc.r.appspot.com/grand-theft-argon/>) · [📦 源码](<https://github.com/ammaarreshi/argon-games/tree/main/grand-theft-argon>)）
@@ -1182,8 +1368,13 @@
 - [Spareroid Run Cycle](<https://x.com/ymori_tw/status/2110747262502748400>) - Argon 写了一套又写实又滑稽的跑步程序，接进斯佩阿ロイド机器人后，小人在彩色关卡里跑起来不再发僵。 （@ymori_tw · [🕹️ 试玩](<https://ymori.com/aigame/spareroid.html>)）
 - [Roadster Rush](<https://x.com/ammaar/status/2111200113095803282>) - 飞行版特斯拉 Roadster 的无尽跑酷：贴着车流冲刺，推进器翻桶滚，捡空中道具刷新分。 （@ammaar · [🕹️ 试玩](<https://roadster-rush.ai.studio/>)）
 - [Cyber Mow-down](<https://x.com/Mulight/status/2122587517442498833>) - 单文件 Canvas 赛博割草：紫光球喷冰蓝激光扫像素方块，碎裂带粒子、震屏和越来越响的合成器连击，三分钟一局还能三选一升级。 （@Mulight · [✨ Prompt](<../prompts/community-prompts.md#argon-cyber-mow-down>)）
+- [Arrow-Key Dance Battle](<https://x.com/OptimAILabs/status/2111739836121964900>) - 在节奏游戏里按方向键输入动作，再按空格踩准节拍，舞台和连击反馈随输入变化。 （@OptimAILabs）
+- [Backyard Rascals](<https://x.com/chongdashu/status/2110367201786314935>) - 两队卡通动物在后院展开三对三夺旗赛。作者在 Cursor 中使用 Argon 制作，并公开了多人游戏入口。 （@chongdashu · [🕹️ 试玩](<https://backyard-rascals.vercel.app>)）
+- [WebGL Mahjong Prototype With Tactile Spring Physics](<https://x.com/soumyadesign/status/2110051892252545523>) - 由 Gemini 4 Argon 构建的立体 WebGL 麻将牌桌原型，为每张牌赋予弹性悬停、碰撞回弹与丝滑出牌物理反馈。 （@soumyadesign）
+- [Playable GTA-Inspired 3D Singapore City Map](<https://x.com/ashen_one/status/2113494641416790373>) - 受 GTA 5 小地图与街区驾驶启发的浏览器可玩三维新加坡海湾城市漫游地图（Gemini 4 Argon 构建）。 （@ashen_one）
+- [Interactive Wooden Labyrinth Tilt Puzzle in Three.js](<https://x.com/Adidotdev/status/2115842725245538737>) - 在 Three.js 中复刻经典木质双轴倾斜迷宫滚珠玩具，实时计算钢珠重力滚落、木墙碰撞与陷阱孔洞判定。 （@Adidotdev）
 
-### 🌍 3D 场景与交互体验 (19)
+### 🌍 3D 场景与交互体验 (20)
 
 - [Interactive 3D Prehistoric Dinosaur Island](<https://x.com/fanxing321/status/2110056144475763072>) - 高细节全交互 3D 史前恐龙岛，单文件实现火山地貌、动态水面与多品种恐龙行为动画，附完整 4,100 字工程级 Prompt 与在线试玩。 （@fanxing321 · [🕹️ 试玩](<https://ai.studio/apps/5f4a38fb-ee77-4099-8db3-8e1c4ea9e5be>) · [✨ Prompt](<../prompts/community-prompts.md#dinosaur-island-threejs>)）
 - [FurLab 3D — Real-Time Shell Fur Renderer](<https://x.com/niachito/status/2110183006161756230>) - 实时 3D 毛发与绒毛材质交互实验室，支持调节毛发长度、密度、风力摆动与梳毛方向，提供 GitHub Pages 在线体验。 （@niachito · [🕹️ 试玩](<https://nachoiannella.github.io/furlab-3d/>)）
@@ -1204,9 +1395,11 @@
 - [Interactive Sushi Box](<https://x.com/ann_nnng/status/2111071463155564733>) - 基于Three.js着色器的3D寿司盒效果。 （@ann_nnng · [🕹️ 试玩](<https://www.bubbbly.com/sushi-box>)）
 - [Pocket World Terrarium](<https://x.com/GoogleAIStudio/status/2110459364649976051>) - 掌心大小的口袋生态瓶，玻璃罩里的微型地形和植物可以在网页里直接照看。 （@GoogleAIStudio · [🕹️ 试玩](<https://aistudio.google.com/social_preview/apps/bundled/pocket-world-terrarium>)）
 - [Island Builder](<https://x.com/Google/status/2110446630948180353>) - 笔刷一划就长出活的海岛，沙、水和地形用 Three.js 加自定义 GLSL 在本地实时演算。 （@Google · [🕹️ 试玩](<https://aistudio.google.com/social_preview/apps/bundled/island-builder>)）
+- [Procedural Flight Through Khumbu Himalayan Valley](<https://x.com/positronx_/status/2126968427764236493>) - 在 Three.js 中程序化生成珠峰南坡昆布冰川河谷雪山地形、大气雾效与低空穿行飞行视角。 （@positronx_）
 
-### 🧱 体素世界与程序化建筑 (7)
+### 🧱 体素世界与程序化建筑 (14)
 
+- [Vestigia: Five Ruins in 3D](<https://x.com/soumyadesign/status/2111932070079701238>) - 五处历史遗迹可以旋转查看。每座建筑附六个空间标注，SVG 信息层与 WebGL2 模型相互对应。 （@soumyadesign · [🕹️ 试玩](<https://vestigial-ruins.ai.studio>)）
 - [Browser Minecraft Survival Clone](<https://x.com/JeudryPena28376/status/2110190016097866107>) - 在浏览器中直接运行的 Minecraft 生存模式复刻，支持无限随机种子多生物群系地形、合成系统与昼夜循环，附完整 Prompt。 （@JeudryPena28376 · [✨ Prompt](<../prompts/community-prompts.md#minecraft-browser-survival>)）
 - [Procedural Japanese Shrine via Blender 5.x Python](<https://x.com/npaka123/status/2110115515331129364>) - 仅使用 Blender 标准 Python API 全程序化生成鸟居、社殿、石板路与石灯笼并自动导出 GLB 资产的脚本范例。 （@npaka123 · [✨ Prompt](<../prompts/community-prompts.md#blender-japanese-shrine>)）
 - [Minecraft recreation](<https://x.com/EthanClinick/status/2110149368628338968>) - 15 分钟、仅耗费 $1.72 Token 完成的同题体素沙盒《Minecraft》复刻基准测试（对比 Opus 5.5 与 GPT-6.1 Sol）。 （@EthanClinick · [🕹️ 试玩](<https://minecraft-model-bench.eclinick.chatgpt.site>)）
@@ -1214,8 +1407,14 @@
 - [Villa Savoye](<https://x.com/ex3dcom/status/2110055997456748653>) - 结合 ex3d 与参考图生成的柯布西耶现代主义名作「萨伏伊别墅（Villa Savoye）」三维建筑模型演示。 （@ex3dcom · [🕹️ 试玩](<https://ex3d.com>)）
 - [Voxel Mercedes AMG F1 Car](<https://x.com/HarshithLucky3/status/2110048102321365205>) - 梅赛德斯AMG F1赛车体素艺术。 （@HarshithLucky3 · [✨ Prompt](<../prompts/community-prompts.md#argon-voxel-mercedes-amg-f1-car>)）
 - [Isometric Voxel Realm](<https://x.com/abhinavflac/status/2109678093640323561>) - 艾尔登法环与暗黑破坏神气质的等距体素场景，方块几何带着完整明暗，地面还有清晰倒影。 （@abhinavflac）
+- [Life on a Floating Voxel Island](<https://x.com/cfenghub/status/2117463779315462501>) - 岛上居民会在下雨时找屋檐、饥饿时去吃饭，热气球经过时还会抬头。天气和日夜在单页体素世界中轮转。 （@cfenghub）
+- [Shore Temple in Blender](<https://x.com/ai_for_success/status/2113079526641258526>) - 在 Blender 中重建海岸神庙，通过层层收窄的石塔与周边建筑展示整座寺院的比例。 （@ai_for_success）
+- [Ancient Egypt in Three.js](<https://x.com/buildwithkar/status/2111685770075672709>) - 从沙地上的狮身人面像到远处的金字塔，作者用 Three.js 搭起一段可以从地面观察的古埃及景观。 （@buildwithkar）
+- [An Asuka-Period Pagoda](<https://x.com/ai_for_success/status/2110973461690802487>) - 作者在 Blender 中搭建飞鸟时代的日式塔寺，镜头沿塔身展示多层屋檐、屋脊和塔刹。 （@ai_for_success）
+- [Rome on a Single Page](<https://x.com/NovaXCode/status/2110368976664756375>) - 单个 HTML 页面展示古罗马城市，镜头靠近圆形剧场时可以看见看台和场地的分层结构。 （@NovaXCode）
+- [Eiffel Tower at Sunset](<https://x.com/Mr_Salio/status/2110342166790787489>) - 从地面仰看埃菲尔铁塔。日落背景突出了四个塔脚、横向平台和顶部逐渐收窄的轮廓。 （@Mr_Salio）
 
-### ⚙️ 机械工程、机器人与爆炸剖视图 (8)
+### ⚙️ 机械工程、机器人与爆炸剖视图 (16)
 
 - [Interactive Exploded Automatic Mechanical Watch](<https://x.com/lemomo_ai/status/2110187446906613901>) - 单文件 `index.html` 实现的可交互、可逐层拆解自动上链机械腕表 3D 模型，附极具参考价值的 1,000 字中文工程约束 Prompt。 （@lemomo_ai · [✨ Prompt](<../prompts/community-prompts.md#exploded-mechanical-watch>)）
 - [Kestrel K1 Futuristic Humanoid Robot](<https://x.com/thtbee_/status/2110390964028330106>) - 结合 Three.js 与 Blender 迭代构建的未来派双足人形机器人交互检视器，支持全身装甲爆炸拆解视图与多种预设姿态切换，附在线试玩与源码。 （@thtbee_ · [🕹️ 试玩](<https://thtbee.github.io/waggles/kestrel-k1/>) · [📦 源码](<https://github.com/thtbee/waggles>)）
@@ -1225,8 +1424,16 @@
 - [Battle helicopter](<https://x.com/thtbee_/status/2110069786415968754>) - Three.js生成的未来3D武装直升机。 （@thtbee_）
 - [Interactive Transportation Cutaway](<https://x.com/fanxing321/status/2110050580886651250>) - 在 Google AI Studio 中使用 Gemini 4 Argon 构建的交互式交通工具内部结构剖视演示。 （@fanxing321 · [🕹️ 试玩](<https://ai.studio/apps/92c7aed2-b283-4c15-9857-7d8dd21a2755>)）
 - [Exploded Butterfly](<https://x.com/AI_Insta07/status/2121167304037642446>) - 一张蝴蝶照片被 Argon Medium 拆成 15 个部件的 Three.js 解剖：翅膀扇动、悬停、爆炸分解，还能在自然、混合和线框之间切换。 （@AI_Insta07）
+- [Parametric Sunglasses in CAD](<https://x.com/CadX_Studio/status/2116991975169880277>) - 在 CadXStudio 中把一段文字变成可编辑的三维眼镜，镜片、镜架和铰链分别保留参数。 （@CadX_Studio）
+- [Six Animated Technical Diagrams](<https://x.com/vamsibatchuk/status/2112675646606356605>) - 作者给 Argon 加入 ColorFigures 技能，生成六份独立的 HTML 动态图解，其中一份展示咖啡机内部构造。 （@vamsibatchuk）
+- [A Wooden Walking Ox](<https://x.com/GeekCatX/status/2111126153406849494>) - 把木牛流马的平面概念图转成立体机械模型，侧面的连杆和足部结构可以从不同角度观察。 （@GeekCatX）
+- [1939 GMC Pickup Field Guide](<https://x.com/Yarilo7brigada/status/2110429931314503852>) - 把有凹痕和锈迹的皮卡模型放进老式技术手册界面，实物视角与旁边的线稿互相补充。 （@Yarilo7brigada）
+- [A Humanoid Picks Up a Bottle](<https://x.com/OsoneHiroyuki/status/2110342050621407399>) - 视频记录宇树 G1 机器人根据视觉输入拾取塑料瓶的过程，展示从识别目标到执行抓取的衔接。 （@OsoneHiroyuki）
+- [Senna 800KG](<https://github.com/Sam1983Aing/senna-800kg>) - 滚动页面让镜头沿风洞里的汽车移动，查看气流轨迹、透视车身并更换车漆。作者记录了 Argon 参与的首轮设计。 （@Sam1983Aing · [🕹️ 试玩](<https://sam1983aing.github.io/senna-800kg/>) · [📦 源码](<https://github.com/Sam1983Aing/senna-800kg/tree/main/src>)）
+- [Humanoid Robot Cornhole Throw Physics Simulation](<https://x.com/luellamech/status/2110310573762130387>) - 双足人形机器人投掷沙包（Cornhole）全身逆运动学挥臂轨迹与沙包滑板入洞物理仿真。 （@luellamech）
+- [Procedural 3D Mechanical Spider Turret From Single Image](<https://x.com/thebuggeddev/status/2115425928503550344>) - 仅参考单张概念图，由 Gemini 4 Argon 用纯代码生成的六足机械蜘蛛炮塔三维模型与多关节步态。 （@thebuggeddev）
 
-### ✨ Shader 着色器、粒子与生成艺术 (12)
+### ✨ Shader 着色器、粒子与生成艺术 (15)
 
 - [Cinematic Gargantua Black Hole Shader](<https://x.com/essjaykay755/status/2110294802189463868>) - 致敬《星际穿越》卡冈图雅的单文件 Three.js + 自定义 GLSL 黑洞渲染器，支持实时调节吸积盘色温与引力透镜扭曲，附完整 Prompt。 （@essjaykay755 · [✨ Prompt](<../prompts/community-prompts.md#gargantua-black-hole>)）
 - [Jelly-Physics Resin Block Miniature Island](<https://x.com/Adidotdev/status/2110079828531794317>) - 封存在透明环氧树脂方块中的微缩悬崖海滩景观，具备真实折射质感与随鼠标拨动果冻般Q弹晃动的软体水面着色器，附中文 Prompt。 （@Adidotdev · [✨ Prompt](<../prompts/community-prompts.md#resin-miniature-island>)）
@@ -1240,8 +1447,11 @@
 - [534 Code Paintings](<https://x.com/kickingkeys/status/2110037855452180633>) - 纯代码生成的画作展示（Gemini 4 Argon 社区创作案例）。 （@kickingkeys · [🕹️ 试玩](<https://claude.ai/artifact/9znB6dfumu3bWHPWiwwNx2>)）
 - [3D GPU Fur Simulation](<https://x.com/GoogleAIStudio/status/2110461526628851943>) - GPU 上实时长出来的三维毛发，纤维随视角和光照成片摆动。 （@GoogleAIStudio · [🕹️ 试玩](<https://aistudio.google.com/social_preview/apps/bundled/gpu-fur-simulation>)）
 - [Beating Heart Visualizer](<https://x.com/Kisalay_/status/2121143526528295109>) - 零外部模型的跳动心脏：次表面散射腔室、冠状血管、X 光血流粒子，再配上实时心电图和合成心音。 （@Kisalay_）
+- [Sunlight on the Water in 56 KB](<https://x.com/Saboo_Shubham_/status/2112067079365160969>) - 天空和水面之间只有一道低悬的太阳，水波不断打散倒影。原作者把整段效果放进约 56 KB 的 HTML 文件。 （@Saboo_Shubham_）
+- [An Orange You Can Stretch and Slice](<https://x.com/SahilPanhotra/status/2111081875934748728>) - 在单个 HTML 页面里抓住、拉伸和切开橙子，观察外皮起伏与剖面果肉的质感。 （@SahilPanhotra）
+- [Custom WebGL2 3D Rigid-Body Physics Engine in Rust](<https://x.com/LinusEkenstam/status/2110046793438220573>) - 使用 Gemini 4 Argon 从零编写的 Rust + WebGL2 三维刚体碰撞与堆叠物理引擎浏览器实机演示。 （@LinusEkenstam）
 
-### 🎬 SVG 矢量、动态图形与代码短片 (18)
+### 🎬 SVG 矢量、动态图形与代码短片 (23)
 
 - [Disney 3D Animation Principles 8s Seamless Loop](<https://x.com/fanxing321/status/2110049836204687857>) - 单 HTML 演绎挤压拉伸、预备动作、跟随重叠等经典动画十二法则的 8 秒无缝循环 3D 短片，附在线预览与 4,200 字完整分镜 Prompt。 （@fanxing321 · [🕹️ 试玩](<https://ai.studio/apps/222fea70-e8f5-4ab6-8fbc-4977978a415d>) · [✨ Prompt](<../prompts/community-prompts.md#3d-animation-principles-loop>)）
 - [Deep-Sea Octopus Reel-to-Reel Tape DJ](<https://x.com/xiaolinnihao/status/2110139482091741428>) - 深海珊瑚礁 DJ 台前的呆萌章鱼动画：8 条触手各自独立执行导带、推拉均衡器、拧旋钮与敲击鼓垫等不同机械动作，附原版中文 Prompt。 （@xiaolinnihao · [✨ Prompt](<../prompts/community-prompts.md#octopus-reel-to-reel-dj>)）
@@ -1261,8 +1471,13 @@
 - [Five thousand years of Chinese history](<https://x.com/fanxing321/status/2110054843012493424>) - 5 分钟内由一句提示词自动生成的《中华五千年历史》12 幕线稿风配乐代码动画合集，附 AI Studio 在线体验与公开提示词。 （@fanxing321 · [🕹️ 试玩](<https://ai.studio/apps/f78db145-4f1b-4345-abbc-8b7a2ab8d786>) · [✨ Prompt](<../prompts/community-prompts.md#argon-five-thousand-years-of-chinese-history>)）
 - [ECLIPSE — 3D Cinematic Title Sequence](<https://x.com/pankajkumar_dev/status/2110048822944727184>) - 《ECLIPSE》电影质感 3D 片头序列。 （@pankajkumar_dev）
 - [SVG Pelican Cycling — Devin Test](<https://x.com/LiuweijiaVip/status/2110048380412199047>) - 鹈鹕骑自行车的2D SVG动画，作者公开了生成提示词。 （@LiuweijiaVip · [✨ Prompt](<../prompts/community-prompts.md#argon-svg-pelican-cycling-devin-test>)）
+- [Sea Train in Clay and Color](<https://x.com/paojiaofty/status/2122725218561200410>) - Hydrogen 规划镜头，Argon 在 Blender 中完成制作。上下画面对照海上列车的灰模和卡通着色效果。 （@paojiaofty）
+- [ASCII on the Streets of New York](<https://x.com/GoogleCL/status/2113653624320458902>) - 作者用 Argon 生成字符动画，将两百帧热敏打印到纸上，再带到纽约街头逐帧拍摄。 （@GoogleCL）
+- [Word Fold](<https://x.com/rege_dev/status/2112082421063819273>) - 把文字折叠、翻转和展开做成连续的动态排版试验。作者的实验页附有动画文件和配套技能。 （@rege_dev · [🕹️ 试玩](<https://www.rege-dev.xyz/lab/word-fold>)）
+- [A Bird Redrawn Frame by Frame](<https://x.com/fofrAI/status/2110343012421181485>) - 作者借助 Argon 写的绘图语言逐帧重画小鸟，再来回播放短片，调整飞行动作的连贯性。 （@fofrAI）
+- [A Trip through Space](<https://x.com/kepochnik/status/2110329505969484045>) - 镜头在明亮恒星、暗面行星与远处星系之间移动，作者用一次提示生成这段太空动画。 （@kepochnik）
 
-### 🧰 交互应用、教学实验与智能体工作流 (18)
+### 🧰 交互应用、教学实验与智能体工作流 (31)
 
 - [ArgonSynth — Playable Jupiter / Moog Web Synthesizer](<https://x.com/maxescu/status/2110109640419926325>) - 致敬传奇模拟合成器 Roland Jupiter 与 Moog 的全功能 Web Audio 在线合成器工作站，旋钮阻尼、振荡器滤波包络与音序器均可真实演奏。 （@maxescu · [🕹️ 试玩](<https://argonsynth.netlify.app/>)）
 - [Playable 3D Analogue Synthesiser & Turntable Studio](<https://x.com/IamEmily2050/status/2110519826091495925>) - 全 3D 建模的可弹奏模拟合成器与黑胶唱机音乐工作室，兼具拟物金属旋钮光影与实时音频合成。 （@IamEmily2050 · [📦 源码](<https://github.com/Emily2040/chrono-analogue-1974-synth-studio>) · [✨ Prompt](<../prompts/community-prompts.md#argon-3d-analogue-synth-turntable-studio>)）
@@ -1281,10 +1496,24 @@
 - [3D modeling app](<https://x.com/jerrod_lew/status/2110083304083112201>) - 3D建模应用程序演示（Gemini 4 Argon 社区创作案例）。 （@jerrod_lew）
 - [Personal website](<https://x.com/fanxing321/status/2110053269162864842>) - 在 AI Studio 中基于单条反套路提示词生成的现代极简动效个人主页，提供在线预览与公开提示词。 （@fanxing321 · [🕹️ 试玩](<https://ai.studio/apps/f6385d9e-8947-4634-b267-e8102d6f5d01>) · [✨ Prompt](<../prompts/community-prompts.md#argon-personal-website>)）
 - [Butterfly Museum with Five Specimens](<https://x.com/doe_naps/status/2110041557021950348>) - 从零渲染的五只标本蝴蝶博物馆。 （@doe_naps）
-- [StageFlow Afraid Diorama](<https://x.com/tarumainfo/status/2121623885380796538>) - Argon 把短片《Afraid》的机位和走位写成 YAML，等距三维舞台、第一人称镜头遥测和俯视雷达跟着 16 个镜头实时演出来。 （@tarumainfo · [🕹️ 试玩](<https://stageflow.taruma.my.id/?score=afraid>)）
+- [StageFlow Afraid Diorama](<https://x.com/tarumainfo/status/2121623885380796538>) - Argon 把短片《Afraid》的机位和走位写成 YAML，等距三维舞台、第一人称镜头遥测和俯视雷达跟着 16 个镜头实时演出来。 （@tarumainfo · [🕹️ 试玩](<https://stageflow.taruma.my.id/?score=afraid>) · [📦 源码](<https://github.com/taruma/StageFlow>)）
+- [A Web Components Control Deck](<https://x.com/rauchg/status/2121804295381377342>) - 用原生 Web Components 拼出一组播放器控件，演示智能体如何复用 UI SDK 的现成交互行为。 （@rauchg）
+- [The Elements in Concert](<https://x.com/RoundtableSpace/status/2112706683499675695>) - 三维元素周期表随着《The Elements》的演唱切换焦点，同时展示电子轨道、元素数据和光谱。 （@RoundtableSpace）
+- [From a Brick Bin to Building Plans](<https://x.com/kat_kampf/status/2112627521401327712>) - 先逐帧分析玩具积木视频并列出库存，再由 Argon 根据文字创意生成交互模型和分步拼装图。 （@kat_kampf）
+- [A Timeline of Monsters and Machines](<https://x.com/soumyadesign/status/2112494073261265023>) - 这个电影专题站把恐怖片与科幻片放回它们的年代，沿时间线浏览银幕怪物与社会焦虑的关系。 （@soumyadesign）
+- [From a Book PDF to an Interactive Reader](<https://x.com/Drake5112/status/2112287676162592997>) - 作者把一本厚书的 PDF 导入 Gemini Canvas，演示如何将长篇内容改造成带图表和分区导航的交互页面。 （@Drake5112）
+- [Knee Joint Fluid Sandbox](<https://x.com/GlitterPixely/status/2111154246229914026>) - 通过交互式膝关节剖面观察关节面相对移动和流体示意。作者用 Three.js 和 Gravitas 技能制作。 （@GlitterPixely）
+- [Hand Landmarks from a Numbered Diagram](<https://x.com/skalskip92/status/2110698310705074655>) - 先给模型一张标有编号的手部关节点图，再在照片和视频帧上对照它返回的位置与连线。 （@skalskip92）
+- [Animated Whiteboard](<https://x.com/Saboo_Shubham_/status/2110609385546547532>) - 一块手绘风格的白板允许用户安排节点和箭头，再让流程图按顺序动起来。 （@Saboo_Shubham_）
+- [Globe View Dashboard](<https://x.com/hqmank/status/2110345007588688284>) - 用一张参考图和一条提示词建立地球仪仪表盘，中心的三维地球两侧排列数据与操作项。 （@hqmank）
+- [Room Designer in One HTML File](<https://x.com/alwayspriyesh/status/2110243527355736460>) - 在房间模型两侧安排家具列表和属性面板，用户可以在同一页查看和修改室内布局。 （@alwayspriyesh）
+- [A Voice from Python](<https://x.com/fofrAI/status/2110132280614064300>) - 把文字拆成音素，从周期脉冲开始合成声音。作者用波形图记录了这套纯 Python 语音实验的中间步骤。 （@fofrAI）
+- [Interactive 3D Celestial Sphere Astronomy Simulator](<https://x.com/DaysHakuba/status/2126321918592909429>) - 面向天文教学的 Three.js 交互式三维天球仪模拟器，直观演示赤道坐标系、黄道倾角与周日视运动轨迹。 （@DaysHakuba）
+- [Interactive 3D Human Arm Muscle Biomechanics Simulator](<https://x.com/DaysHakuba/status/2127708126736740509>) - 在 Three.js 中可视化人体上肢肱二头肌与肱三头肌在屈肘伸展过程中的拮抗收缩形变与骨骼杠杆关系。 （@DaysHakuba）
 
-### ⚖️ 跨模型同题对比与评测基准 (8)
+### ⚖️ 跨模型同题对比与评测基准 (20)
 
+- [Two Lighthouses in a Storm](<https://x.com/anxuanng/status/2110819776281079978>) - Argon 和 Opus 用 Blender 建模，再在 Three.js 中渲染风暴里的灯塔、通往海岬的小径和海浪。作者已公开两版代码。 （@anxuanng · [📦 源码](<https://github.com/Harrydtt/3d-builds/tree/main/works/2026-10-15-battle-lighthouse>)）
 - [Animated Personal Website](<https://x.com/LexnLin/status/2110037859294159072>) - 使用同一反 AI 套路提示词进行的现代动效个人网站前端生成横向对比测试。 （@LexnLin · [✨ Prompt](<../prompts/community-prompts.md#argon-animated-personal-website>)）
 - [Four-Model Procedural Mario](<https://x.com/StatsWire/status/2120955723396071548>) - 同一提示下 Carbon、Argon、Hydrogen 与 Flash 各交一版纯 Three.js 可玩 3D 马里奥，没有外部模型和贴图。 （@StatsWire）
 - [Trebuchet Castle Siege](<https://x.com/StatsWire/status/2121226579141386285>) - 四款 Gemini 同题做可玩的 3D 中世纪投石机攻城，场上有三百到六百多块刚体石块；Carbon 写了 3049 行，是四家里最长的一份。 （@StatsWire · [✨ Prompt](<../prompts/community-prompts.md#comp-trebuchet-castle-siege>)）
@@ -1293,5 +1522,16 @@
 - [Gemini Cyclist Evolution](<https://x.com/AI_Screening/status/2125998351711875289>) - 纯 Three.js 的骑车人从 Argon 演到 Neon，车架、踩踏和肢体一代比一代更跟着轮子转。 （@AI_Screening）
 - [Luxo Lamp vs Toaster](<https://x.com/Nexoxh/status/2126961099807363551>) - 同一条跳跳灯片头提示词，Argon 约六分半做出台灯和聚光灯的弹跳动画，对照的 Opus 5.5 改成了烤面包机踩吐司。 （@Nexoxh）
 - [Single-Cylinder Engine Cross-Section Compared Across Four Models](<https://x.com/kinderlayer/status/2122651038029086720>) - 四款模型（Gemini 4 Hydrogen、Gemini 4 Argon、Claude Fable 5.2、GPT-6 Astra）同题构建单缸四冲程内燃机燃油喷射点火与顶置凸轮旋转剖视图盲测对比。 （@kinderlayer）
+- [Two Procedural Seaplanes in Blender](<https://x.com/vipinxtwt/status/2123355350338343007>) - Argon 和 Carbon 分别用 Python 在 Blender 中创建水上飞机，对照机身构造、岸边植被与水面反射。 （@vipinxtwt）
+- [One Cherry Tree through Four Seasons](<https://x.com/AIMind_Ai/status/2110792641277198383>) - 十六秒里让同一棵樱树依次开花、结果、落叶并覆雪，对比两个模型如何保持树形和过渡连贯。 （@AIMind_Ai）
+- [Porsche 911 in Voxels](<https://x.com/neviannn/status/2110766037062844874>) - 三款模型把保时捷 911 GT3 RS 的曲面转译为方块，比较不同体素密度下的车身比例和可辨识度。 （@neviannn）
+- [Steam Spider Walk Cycle](<https://x.com/anxuanng/status/2110713337407574314>) - 同一张参考图交给 Argon 和 Opus，分别在 Blender 搭建蒸汽机械蜘蛛，再用 Three.js 和逆向运动学驱动步态。 （@anxuanng · [📦 源码](<https://github.com/Harrydtt/3d-builds/tree/main/works/2026-10-11-spider-opus-vs-argon>)）
+- [A Horse Made of Liquid](<https://x.com/TypingMindApp/status/2110328641360146658>) - 让 Argon 与 Opus 用 Three.js 表现液态马匹奔跑，比较反光表面在四肢快速变化时如何保持形状。 （@TypingMindApp）
+- [Two Neighborhood Produce Stalls](<https://x.com/Avenoxai/status/2110249491140071834>) - 同题制作三维蔬果店，把货架、遮阳棚和街边摊位的布局放在上下两幅画面里比较。 （@Avenoxai）
+- [Stretchy Capybara Physics](<https://x.com/LeeLinAI123/status/2110195194092044742>) - 用同一套拖拽、挤压、抛起与堆叠操作测试两组水豚模型，观察它们变形后如何恢复。 （@LeeLinAI123）
+- [Hagia Sophia Block by Block](<https://x.com/Avenoxai/status/2110125129053200430>) - Argon 和 Sonnet 各用一份 HTML 动画，从空地开始逐块搭建圣索菲亚大教堂，六十秒展示圆顶和塔楼成形。 （@Avenoxai）
+- [The Space Train](<https://x.com/EnvolDev/status/2110116583016419760>) - 用同一份太空列车提示词生成两段动画，对照车厢内外视角、窗外星体和行驶时的光线变化。 （@EnvolDev）
+- [A Spaceship Mission in Two Worlds](<https://x.com/itsPolloAI/status/2110041939978694766>) - 同一项飞船驾驶任务分别交给 Argon 和 Opus，比较两款三维游戏的航线提示和环境设计。 （@itsPolloAI）
+- [Five Nights Survival Horror Challenge ($25 / 3h): Gemini 4 Argon vs Opus 5.5 vs Kimi K3.1](<https://github.com/KostiKoNeuro/ai-horror-games>) - 限定每款模型 25 美元预算与 3 小时独立构建全离线《玩具熊的五夜后宫》风格万圣节披萨店恐怖生存网页游戏（含监控切换、双门电力消耗与 3 个差异化 AI 玩偶行为树，程序化或自生成全部音画资产），可直接在线试玩 Gemini 4 Argon 完整关卡并查看源码。 （@KostiKoNeuro · [🕹️ 试玩](<https://kostikoneuro.github.io/ai-horror-games/episode-2-five-nights/gemini-4-argon/>) · [📦 源码](<https://github.com/KostiKoNeuro/ai-horror-games/tree/main/episode-2-five-nights/gemini-4-argon>)）
 
 <div align="right"><a href="#top">↑ 返回顶部</a></div>

@@ -1,13 +1,13 @@
 <a id="top"></a>
 # 🧱 体素世界与程序化建筑 (Voxel Worlds & Procedural Architecture)
 
-> 高精度体素微缩景观（城堡、宝塔、浮空岛、霍格沃茨）、程序化城市街区、建筑剖面与方块生存沙盒。 共收录 **43** 个视觉卡片（精选代表作 14 个，扩展归档 29 个）。
+> 高精度体素微缩景观（城堡、宝塔、浮空岛、霍格沃茨）、程序化城市街区、建筑剖面与方块生存沙盒。 共收录 **62** 个视觉卡片（精选代表作 18 个，扩展归档 44 个）。
 
 [← English Home (README.md)](../README.md) · [🇨🇳 中文主页 (README.zh-CN.md)](../README.zh-CN.md) · [🌐 打开交互式检索画廊](https://ecrivaine.github.io/awesome-gemini-4/index.html) · [🕹️ 在线可玩画廊](playable-demos.md) · [🤖 按模型索引](by-model.md)
 
 ## 快速跳转
 
-[⭐ 精选代表作 (14)](#featured) · [Gemini 4 Neon (11)](#model-neon) · [Gemini 4 Carbon (10)](#model-carbon) · [Gemini 4 Hydrogen (3)](#model-hydrogen) · [Gemini 4 Argon (5)](#model-argon)
+[⭐ 精选代表作 (18)](#featured) · [Gemini 4 Neon (14)](#model-neon) · [Gemini 4 Carbon (10)](#model-carbon) · [Gemini 4 Hydrogen (10)](#model-hydrogen) · [Gemini 4 Argon (10)](#model-argon)
 
 <a id="featured"></a>
 ## ⭐ 精选代表作 (Featured Highlights)
@@ -15,12 +15,28 @@
 <table>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/cfenghub/status/2128004458382823567"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2128004458382823567.webp" width="100%" alt="Twilight Floating Island"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/cfenghub/status/2128004458382823567">Twilight Floating Island</a></b><br>
+<sub><a href="https://x.com/cfenghub">@cfenghub</a> · <code>Three.js</code> <code>3DGS</code> <code>Pixel Art</code></sub><br>
+<sub>Three.js 搭出风车、房屋和灯塔，约 21 万个高斯点塑造光影。像素调色板让暮色中的浮岛有了复古质感。</sub><br>
+<sub><a href="https://x.com/cfenghub/status/2128004458382823567">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://vestigial-ruins.ai.studio"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2111932070079701238.webp" width="100%" alt="Vestigia: Five Ruins in 3D"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://vestigial-ruins.ai.studio">Vestigia: Five Ruins in 3D</a></b><br>
+<sub><a href="https://x.com/soumyadesign">@soumyadesign</a> · <code>Three.js</code> <code>WebGL2</code> <code>GLSL</code></sub><br>
+<sub>五处历史遗迹可以旋转查看。每座建筑附六个空间标注，SVG 信息层与 WebGL2 模型相互对应。</sub><br>
+<sub><a href="https://vestigial-ruins.ai.studio"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/soumyadesign/status/2111932070079701238">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/dummerspast39/status/2112989454239416450"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-carbon-guide-and-use-cases/posters/2112989347301519360-42c02806db71.jpg" width="100%" alt="Hogwarts Voxel Castle Build"></a><br>
 <img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/dummerspast39/status/2112989454239416450">Hogwarts Voxel Castle Build</a></b><br>
 <sub><a href="https://x.com/dummerspast39">@dummerspast39</a> · <code>Three.js</code> <code>Voxel</code> <code>InstancedMesh</code></sub><br>
 <sub>由 Gemini 4 Carbon 构建的宏大霍格沃茨魔法学校体素群像，完整还原悬崖底座、主塔楼、大厅礼堂与周边湖泊。</sub><br>
 <sub><a href="https://x.com/dummerspast39/status/2112989454239416450">▶ 原帖视频</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/SamuelAlbanie/status/2123174412488716605"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/posters/case-36-1-72acb7ce83d2.jpg" width="100%" alt="King&#x27;s College Chapel 3D Cutaway"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/SamuelAlbanie/status/2123174412488716605">King&#x27;s College Chapel 3D Cutaway</a></b><br>
@@ -35,8 +51,6 @@
 <sub>单 HTML 文件实现的蒸汽朋克立体体素城市，包含穿城行驶的铁道列车、空中巡航飞艇与多层级街区建筑。</sub><br>
 <sub><a href="https://x.com/Adidotdev/status/2120158160074002823">▶ 原帖视频</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/SPAC89/status/2112849450993336595"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-carbon-guide-and-use-cases/posters/2112848304245481472-1988e3f7ab74.jpg" width="100%" alt="Sky Railway Voxel City"></a><br>
 <img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/SPAC89/status/2112849450993336595">Sky Railway Voxel City</a></b><br>
@@ -44,6 +58,8 @@
 <sub>云端高架铁道与体素都市结合的微缩沙盘景观，列车沿跨空拱桥在浮岛楼宇间穿梭。</sub><br>
 <sub><a href="https://x.com/SPAC89/status/2112849450993336595">▶ 原帖视频</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Lentils80/status/2123226306351661099"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/posters/case-51-1-e38a5f2c5e9e.jpg" width="100%" alt="Voxel Fantasy Castle (Neon xHigh)"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/Lentils80/status/2123226306351661099">Voxel Fantasy Castle (Neon xHigh)</a></b><br>
@@ -58,8 +74,6 @@
 <sub>跨越翠绿河谷的多拱石砌铁路高架桥 3D 场景，配有行驶中的蒸汽列车与多机位观察视角切换。</sub><br>
 <sub><a href="https://x.com/SamuelAlbanie/status/2123174416154759418">▶ 原帖视频</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/choblin29/status/2120189430782734608"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2120189430782734608.webp" width="100%" alt="Interactive 3D Exhibition of Eiffel Tower Construction"></a><br>
 <img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/choblin29/status/2120189430782734608">Interactive 3D Exhibition of Eiffel Tower Construction</a></b><br>
@@ -67,6 +81,8 @@
 <sub>分阶段还原 1887–1889 年埃菲尔铁塔钢结构建造历程的交互式 3D 数字展厅。</sub><br>
 <sub><a href="https://x.com/choblin29/status/2120189430782734608">▶ 原帖视频</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/LeslieNooteboom/status/2120204269173563872"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-carbon/main/previews/2120204269173563872.webp" width="100%" alt="Cinematic Walkthrough of Coventry Cathedral"></a><br>
 <img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://x.com/LeslieNooteboom/status/2120204269173563872">Cinematic Walkthrough of Coventry Cathedral</a></b><br>
@@ -81,8 +97,6 @@
 <sub>在浏览器中直接运行的 Minecraft 生存模式复刻，支持无限随机种子多生物群系地形、合成系统与昼夜循环，附完整 Prompt。</sub><br>
 <sub><a href="https://x.com/JeudryPena28376/status/2110190016097866107">▶ 原帖视频</a> · <a href="../prompts/community-prompts.md#minecraft-browser-survival">📝 原版 Prompt (免费)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/yohakujpn/status/2121146464466604147"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gemini-4-hydrogen-use-cases/hydrogen-20261117/media/2121146464466604147-1-poster-34aeeb54a6af.jpg" width="100%" alt="Cities: Skylines-Style 3D City Builder"></a><br>
 <img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/yohakujpn/status/2121146464466604147">Cities: Skylines-Style 3D City Builder</a></b><br>
@@ -90,6 +104,8 @@
 <sub>受《城市：天际线》启发用 Gemini 4 Hydrogen 快速构建的道路规划与分区建城交互工具。</sub><br>
 <sub><a href="https://x.com/yohakujpn/status/2121146464466604147">▶ 原帖视频</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/npaka123/status/2110115515331129364"><img src="https://media.skillry.dev/gemini-4-argon/2110115515331129364/preview.531fa2b7461b.webp" width="100%" alt="Procedural Japanese Shrine via Blender 5.x Python"></a><br>
 <img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/npaka123/status/2110115515331129364">Procedural Japanese Shrine via Blender 5.x Python</a></b><br>
@@ -104,8 +120,6 @@
 <sub>跨模型接力杰作：Gemini 4 Hydrogen 先用 6,742 行单 HTML 程序化精雕伦敦圣保罗大教堂穹顶与柱廊，随后由 Neon 叠加自定义极光天幕与树木着色器。</sub><br>
 <sub><a href="https://x.com/doe_naps/status/2124548607064064494">▶ 原帖视频</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/sonuv_dev/status/2127245344522322125"><img src="../assets/banner.svg" width="100%" alt="Self-building voxel metropolis"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/sonuv_dev/status/2127245344522322125">Self-building voxel metropolis</a></b><br>
@@ -113,6 +127,8 @@
 <sub>单文件 Three.js r128 体素城市：空的双岛长出拱桥、吊车、楼宇、车流、行人和船，并从白天过渡到黄昏。没有外部模型和贴图。作者在紧随其后的回复里贴出了完整提示词。</sub><br>
 <sub><a href="https://x.com/sonuv_dev/status/2127245344522322125">▶ 原帖视频</a> · <a href="../prompts/community-prompts.md#neon-self-building-voxel-metropolis">📝 原版 Prompt (免费)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/IamEmily2050/status/2128527073589473636"><img src="../assets/banner.svg" width="100%" alt="Saltcrown Voxel City"></a><br>
 <img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/IamEmily2050/status/2128527073589473636">Saltcrown Voxel City</a></b><br>
@@ -120,12 +136,25 @@
 <sub>在 Antigravity 中使用 Gemini 4 Neon High 纯代码构筑的 1.8 公里见方盐滩奇幻体素王城《Saltcrown》：包含 1,253 万个体素方块、3,513 个流式区块、盐柱长堤与高耸宫殿，点亮 2,860 盏火把与窗户光源并以 4K 渲染输出。</sub><br>
 <sub><a href="https://x.com/IamEmily2050/status/2128527073589473636">▶ 原帖视频</a></sub>
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a href="https://labs.drashya.in/ashaval-neon/"><img src="https://seo-single-frontend-1300249583.cos.ap-hongkong.myqcloud.com/artifacts/6c2ae26f052aebe4186329cb6a392e7d4fcb2eb6c81a91e481b8970cc405ff62/kit/neon-g027.webp" width="100%" alt="Ashaval in Vermilion and Gold"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://labs.drashya.in/ashaval-neon/">Ashaval in Vermilion and Gold</a></b><br>
+<sub><a href="https://x.com/drashyakuruwa">@drashyakuruwa</a> · <code>Interactive Architecture</code> <code>3D</code></sub><br>
+<sub>从一幅描绘艾哈迈达巴德的画作重建可步行街区，保留朱红与金色基调，并能切换另外两种氛围。</sub><br>
+<sub><a href="https://labs.drashya.in/ashaval-neon/"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/drashyakuruwa/status/2123785995661529315">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/cfenghub/status/2117463779315462501"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2117463779315462501.webp" width="100%" alt="Life on a Floating Voxel Island"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/cfenghub/status/2117463779315462501">Life on a Floating Voxel Island</a></b><br>
+<sub><a href="https://x.com/cfenghub">@cfenghub</a> · <code>Three.js</code> <code>Voxel</code> <code>Simulation</code></sub><br>
+<sub>岛上居民会在下雨时找屋檐、饥饿时去吃饭，热气球经过时还会抬头。天气和日夜在单页体素世界中轮转。</sub><br>
+<sub><a href="https://x.com/cfenghub/status/2117463779315462501">▶ 原帖视频</a></sub>
+</td>
 </tr>
 </table>
 
 <a id="model-neon"></a>
-## Gemini 4 Neon 扩展视觉归档 (11)
+## Gemini 4 Neon 扩展视觉归档 (14)
 
 <table>
 <tr>
@@ -211,6 +240,29 @@
 <sub><a href="https://x.com/OLeisgen">@OLeisgen</a> · <code>Blender</code> <code>Python</code></sub><br>
 <sub>由 Gemini 4 Neon 编写模块化 Python 脚本自动驱动 Blender 构建并渲染的晶圆厂半导体超净间（Cleanroom）三维工业场景，包含天车晶圆传送轨道（OHT）、黄光区光刻机台与高反射防静电地板。</sub><br>
 <sub><a href="https://x.com/OLeisgen/status/2128891391119855699">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Motion_Viz/status/2125867403376525541"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2125867403376525541.webp" width="100%" alt="A Rainy Cyberpunk Alley"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/Motion_Viz/status/2125867403376525541">A Rainy Cyberpunk Alley</a></b><br>
+<sub><a href="https://x.com/Motion_Viz">@Motion_Viz</a> · <code>Blender</code> <code>Python</code> <code>Agent Swarm</code></sub><br>
+<sub>六个智能体分工，用 Blender Python 按参考图建立二十件物体，再把它们排进反射霓虹灯的雨夜小巷。</sub><br>
+<sub><a href="https://x.com/Motion_Viz/status/2125867403376525541">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Christos_antono/status/2123898932376006899"><img src="https://seo-single-frontend-1300249583.cos.ap-hongkong.myqcloud.com/artifacts/d897e92d3665b69e69e0a8560d0ea1bba746d109e40dc770068750bf47bb1e77/kit/gm-neon-n011.webp" width="100%" alt="Building a Waterfront Street"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/Christos_antono/status/2123898932376006899">Building a Waterfront Street</a></b><br>
+<sub><a href="https://x.com/Christos_antono">@Christos_antono</a> · <code>Blender</code> <code>Architecture</code></sub><br>
+<sub>房屋、长途车、船和公交站都从参考图开始。作者记录智能体如何在 Blender 中把分散的物件组合成一条街。</sub><br>
+<sub><a href="https://x.com/Christos_antono/status/2123898932376006899">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/drashyakuruwa/status/2125673503047451107"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2125673503047451107.webp" width="100%" alt="Procedural 3D School Campus Reconstruction"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/drashyakuruwa/status/2125673503047451107">Procedural 3D School Campus Reconstruction</a></b><br>
+<sub><a href="https://x.com/drashyakuruwa">@drashyakuruwa</a> · <code>Three.js</code> <code>Procedural Architecture</code> <code>3D</code></sub><br>
+<sub>使用 Gemini 4 Neon 以纯代码程序化重建的完整三维学校校园建筑群，涵盖教学楼立面、连廊、球场与绿植景观。</sub><br>
+<sub><a href="https://x.com/drashyakuruwa/status/2125673503047451107">▶ 原帖视频</a></sub>
 </td>
 <td width="33%" valign="top"></td>
 </tr>
@@ -307,7 +359,7 @@
 <div align="right"><a href="#top">↑ 返回顶部</a></div>
 
 <a id="model-hydrogen"></a>
-## Gemini 4 Hydrogen 扩展视觉归档 (3)
+## Gemini 4 Hydrogen 扩展视觉归档 (10)
 
 <table>
 <tr>
@@ -333,12 +385,69 @@
 <sub><a href="https://x.com/camperaigg/status/2120938275594756296">▶ 原帖视频</a></sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/deweytn/status/2128580788073419051"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2128580788073419051.webp" width="100%" alt="Ivy on a Ruined Castle"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/deweytn/status/2128580788073419051">Ivy on a Ruined Castle</a></b><br>
+<sub><a href="https://x.com/deweytn">@deweytn</a> · <code>Blender</code> <code>Architecture</code></sub><br>
+<sub>用 Hydrogen 和 Blender 重建一座残破的城堡，藤蔓覆盖塔楼，坍塌的墙体露出内部空间。</sub><br>
+<sub><a href="https://x.com/deweytn/status/2128580788073419051">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/qingzhoucloud/status/2122623429644054768"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2122623429644054768.webp" width="100%" alt="Eiffel Tower Construction Replay"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/qingzhoucloud/status/2122623429644054768">Eiffel Tower Construction Replay</a></b><br>
+<sub><a href="https://x.com/qingzhoucloud">@qingzhoucloud</a> · <code>Single HTML</code> <code>Architecture</code> <code>Time Lapse</code></sub><br>
+<sub>在单个 HTML 文件里逐帧回放埃菲尔铁塔的建造过程，从地面的工地开始逐步搭起塔身。</sub><br>
+<sub><a href="https://x.com/qingzhoucloud/status/2122623429644054768">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/c_nemri/status/2121991166136590744"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2121991166136590744.webp" width="100%" alt="Versailles in the 1780s"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/c_nemri/status/2121991166136590744">Versailles in the 1780s</a></b><br>
+<sub><a href="https://x.com/c_nemri">@c_nemri</a> · <code>Blender</code> <code>WebGL</code> <code>Agent Swarm</code></sub><br>
+<sub>十四个智能体依据历史平面图分工构建凡尔赛宫，Blender 场景与 WebGL 漫游串联楼梯、走廊和房间。</sub><br>
+<sub><a href="https://x.com/c_nemri/status/2121991166136590744">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/jan_volad/status/2122087748337299571"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2122087748337299571.webp" width="100%" alt="A Medieval City in Minecraft"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/jan_volad/status/2122087748337299571">A Medieval City in Minecraft</a></b><br>
+<sub><a href="https://x.com/jan_volad">@jan_volad</a> · <code>Minecraft</code> <code>Voxel</code> <code>Architecture</code></sub><br>
+<sub>Hydrogen 负责在 Minecraft 中搭建并拍摄中世纪城市，镜头从街道转入建筑内部，展示方块构成的空间。</sub><br>
+<sub><a href="https://x.com/jan_volad/status/2122087748337299571">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ItsmeAjayKV/status/2120972707965931603"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2120972707965931603.webp" width="100%" alt="Isometric Sahara"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/ItsmeAjayKV/status/2120972707965931603">Isometric Sahara</a></b><br>
+<sub><a href="https://x.com/ItsmeAjayKV">@ItsmeAjayKV</a> · <code>Three.js</code> <code>Isometric</code> <code>Diorama</code></sub><br>
+<sub>用 Three.js 把沙丘、绿洲和建筑压缩进等距视角的沙漠模型，画面保留了地形的高低变化。</sub><br>
+<sub><a href="https://x.com/ItsmeAjayKV/status/2120972707965931603">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ashen_one/status/2121165467821936651"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2121165467821936651.webp" width="100%" alt="Iron Throne Great Hall Reconstructed in Blender"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/ashen_one/status/2121165467821936651">Iron Throne Great Hall Reconstructed in Blender</a></b><br>
+<sub><a href="https://x.com/ashen_one">@ashen_one</a> · <code>Blender MCP</code> <code>Architecture</code> <code>Lighting</code></sub><br>
+<sub>通过 Gemini 4 Hydrogen 结合 Blender MCP 构建红堡铁王座大厅哥特拱柱、彩窗体积光束与台阶王座构图。</sub><br>
+<sub><a href="https://x.com/ashen_one/status/2121165467821936651">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/jan_volad/status/2121393266318823550"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2121393266318823550.webp" width="100%" alt="Minecraft Medieval Village Built &amp; Filmed by AI"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/jan_volad/status/2121393266318823550">Minecraft Medieval Village Built &amp; Filmed by AI</a></b><br>
+<sub><a href="https://x.com/jan_volad">@jan_volad</a> · <code>Minecraft</code> <code>Voxel</code> <code>Procedural Village</code></sub><br>
+<sub>由 Gemini 4 Hydrogen 自动规划建造并运镜拍摄的《我的世界》中世纪木筋石墙村落、钟楼与农田街区。</sub><br>
+<sub><a href="https://x.com/jan_volad/status/2121393266318823550">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <div align="right"><a href="#top">↑ 返回顶部</a></div>
 
 <a id="model-argon"></a>
-## Gemini 4 Argon 扩展视觉归档 (5)
+## Gemini 4 Argon 扩展视觉归档 (10)
 
 <table>
 <tr>
@@ -379,6 +488,46 @@
 <sub>艾尔登法环与暗黑破坏神气质的等距体素场景，方块几何带着完整明暗，地面还有清晰倒影。</sub><br>
 <sub><a href="https://x.com/abhinavflac/status/2109678093640323561">▶ 原帖视频</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/ai_for_success/status/2113079526641258526"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2113079526641258526.webp" width="100%" alt="Shore Temple in Blender"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/ai_for_success/status/2113079526641258526">Shore Temple in Blender</a></b><br>
+<sub><a href="https://x.com/ai_for_success">@ai_for_success</a> · <code>Blender</code> <code>Architecture</code></sub><br>
+<sub>在 Blender 中重建海岸神庙，通过层层收窄的石塔与周边建筑展示整座寺院的比例。</sub><br>
+<sub><a href="https://x.com/ai_for_success/status/2113079526641258526">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/buildwithkar/status/2111685770075672709"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2111685770075672709.webp" width="100%" alt="Ancient Egypt in Three.js"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/buildwithkar/status/2111685770075672709">Ancient Egypt in Three.js</a></b><br>
+<sub><a href="https://x.com/buildwithkar">@buildwithkar</a> · <code>Three.js</code> <code>Architecture</code> <code>3D</code></sub><br>
+<sub>从沙地上的狮身人面像到远处的金字塔，作者用 Three.js 搭起一段可以从地面观察的古埃及景观。</sub><br>
+<sub><a href="https://x.com/buildwithkar/status/2111685770075672709">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ai_for_success/status/2110973461690802487"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110973461690802487.webp" width="100%" alt="An Asuka-Period Pagoda"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/ai_for_success/status/2110973461690802487">An Asuka-Period Pagoda</a></b><br>
+<sub><a href="https://x.com/ai_for_success">@ai_for_success</a> · <code>Blender</code> <code>Architecture</code></sub><br>
+<sub>作者在 Blender 中搭建飞鸟时代的日式塔寺，镜头沿塔身展示多层屋檐、屋脊和塔刹。</sub><br>
+<sub><a href="https://x.com/ai_for_success/status/2110973461690802487">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/NovaXCode/status/2110368976664756375"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110368976664756375.webp" width="100%" alt="Rome on a Single Page"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/NovaXCode/status/2110368976664756375">Rome on a Single Page</a></b><br>
+<sub><a href="https://x.com/NovaXCode">@NovaXCode</a> · <code>Single HTML</code> <code>Architecture</code></sub><br>
+<sub>单个 HTML 页面展示古罗马城市，镜头靠近圆形剧场时可以看见看台和场地的分层结构。</sub><br>
+<sub><a href="https://x.com/NovaXCode/status/2110368976664756375">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Mr_Salio/status/2110342166790787489"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2110342166790787489.webp" width="100%" alt="Eiffel Tower at Sunset"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/Mr_Salio/status/2110342166790787489">Eiffel Tower at Sunset</a></b><br>
+<sub><a href="https://x.com/Mr_Salio">@Mr_Salio</a> · <code>3D</code> <code>Architecture</code></sub><br>
+<sub>从地面仰看埃菲尔铁塔。日落背景突出了四个塔脚、横向平台和顶部逐渐收窄的轮廓。</sub><br>
+<sub><a href="https://x.com/Mr_Salio/status/2110342166790787489">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

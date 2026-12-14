@@ -1,13 +1,13 @@
 <a id="top"></a>
 # 🌍 3D 场景与交互体验 (3D Scenes & Interactive Experiences)
 
-> 基于 Three.js、WebGL2、WebGPU 与 Blender 构建的自然景观、太空漫游、历史复原与沉浸式数字空间。 共收录 **201** 个视觉卡片（精选代表作 22 个，扩展归档 179 个）。
+> 基于 Three.js、WebGL2、WebGPU 与 Blender 构建的自然景观、太空漫游、历史复原与沉浸式数字空间。 共收录 **232** 个视觉卡片（精选代表作 24 个，扩展归档 208 个）。
 
 [← English Home (README.md)](../README.md) · [🇨🇳 中文主页 (README.zh-CN.md)](../README.zh-CN.md) · [🌐 打开交互式检索画廊](https://ecrivaine.github.io/awesome-gemini-4/index.html) · [🕹️ 在线可玩画廊](playable-demos.md) · [🤖 按模型索引](by-model.md)
 
 ## 快速跳转
 
-[⭐ 精选代表作 (22)](#featured) · [Gemini 4 Neon (89)](#model-neon) · [Gemini 4 Carbon (63)](#model-carbon) · [Gemini 4 Hydrogen (11)](#model-hydrogen) · [Gemini 4 Argon (16)](#model-argon)
+[⭐ 精选代表作 (24)](#featured) · [Gemini 4 Neon (107)](#model-neon) · [Gemini 4 Carbon (64)](#model-carbon) · [Gemini 4 Hydrogen (20)](#model-hydrogen) · [Gemini 4 Argon (17)](#model-argon)
 
 <a id="featured"></a>
 ## ⭐ 精选代表作 (Featured Highlights)
@@ -182,13 +182,25 @@
 <sub>获 PixiJS 官方推荐的《Sunlit Ink》交互式水墨阳光传送门三维体验：由创作者使用 Gemini 4 Neon 基于 PixiJS 3D 与 WebGPU 构建，支持浏览器直开体验跨空间视差传送门。</sub><br>
 <sub><a href="https://sunlit.bananadogstudios.com/?autoplay=1"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/PixiJS/status/2131481898140496288">▶ 原帖视频</a></sub>
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a href="https://spite.github.io/codevember-2026/17/"><img src="https://raw.githubusercontent.com/spite/codevember-2026/main/screenshots/17.jpg" width="100%" alt="Codevember 17: Kelp"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://spite.github.io/codevember-2026/17/">Codevember 17: Kelp</a></b><br>
+<sub><a href="https://github.com/spite">@spite</a> · <code>Three.js</code> <code>Underwater</code> <code>Simulation</code></sub><br>
+<sub>从礁石间向上看，多种海带随水流摆动。阳光穿过水面的叶冠，在水下形成光束。 Hydrogen 负责初版，Opus 5.5 完成后续制作。</sub><br>
+<sub><a href="https://spite.github.io/codevember-2026/17/"><b>🕹️ 立即试玩</b></a> · <a href="https://github.com/spite/codevember-2026/blob/main/17/README.md">📦 项目仓库</a> · <a href="https://github.com/spite/codevember-2026/tree/main/17">📦 源码</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/SanjayBuildsAI/status/2132431947121004578"><img src="https://pbs.twimg.com/amplify_video_thumb/2132430304149487616/img/NbuB6vxnlM9ZW_os.jpg" width="100%" alt="Polychrome 4K Parthenon Reconstruction in Blender (438 BCE)"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/SanjayBuildsAI/status/2132431947121004578">Polychrome 4K Parthenon Reconstruction in Blender (438 BCE)</a></b><br>
+<sub><a href="https://x.com/SanjayBuildsAI">@SanjayBuildsAI</a> · <code>Blender</code> <code>4K 3D</code> <code>Historical Reconstruction</code></sub><br>
+<sub>使用 Gemini 4 Neon 与 Blender 将帕特农神庙从风化白石废墟复原为公元前 438 年彩绘盛景的 4K 三维漫游：完整呈现朱砂红、埃及蓝、金箔浮雕、开启的青铜大门以及映在橄榄油池中的金象牙雅典娜神像。</sub><br>
+<sub><a href="https://x.com/SanjayBuildsAI/status/2132431947121004578">▶ 原帖视频</a></sub>
+</td>
 </tr>
 </table>
 
 <a id="model-neon"></a>
-## Gemini 4 Neon 扩展视觉归档 (89)
+## Gemini 4 Neon 扩展视觉归档 (107)
 
 <table>
 <tr>
@@ -873,6 +885,144 @@
 <sub>基于 Gemini 4 Neon 与 Three.js 制作的翻页立体纸雕书（Pop-up Book）童话场景，伴随书页翻开动作让城堡、树木与纸偶沿折纸铰链立体弹起。</sub><br>
 <sub><a href="https://x.com/Phavorable/status/2130324868646531469">▶ 原帖视频</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/ziwenxu_/status/2130060247033401853"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2130060247033401853.webp" width="100%" alt="From Photos to an Animated Bulldog"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/ziwenxu_/status/2130060247033401853">From Photos to an Animated Bulldog</a></b><br>
+<sub><a href="https://x.com/ziwenxu_">@ziwenxu_</a> · <code>Tripo</code> <code>3D Rigging</code> <code>Character Animation</code></sub><br>
+<sub>Tripo 根据多角度照片生成犬只模型，Neon 负责骨骼绑定与动作，让小狗在原地呼吸、转头。</sub><br>
+<sub><a href="https://x.com/ziwenxu_/status/2130060247033401853">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/wikiwayne/status/2128481883768193067"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2128481883768193067.webp" width="100%" alt="Holiday House Counter"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/wikiwayne/status/2128481883768193067">Holiday House Counter</a></b><br>
+<sub><a href="https://x.com/wikiwayne">@wikiwayne</a> · <code>3D</code> <code>Devin</code></sub><br>
+<sub>住宅和院子布满充气装饰，画面上的计数器随着灯光逐渐亮起而变化。</sub><br>
+<sub><a href="https://x.com/wikiwayne/status/2128481883768193067">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/alexmichael/status/2128324447891259401"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2128324447891259401.webp" width="100%" alt="Rainy City Bodycam"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/alexmichael/status/2128324447891259401">Rainy City Bodycam</a></b><br>
+<sub><a href="https://x.com/alexmichael">@alexmichael</a> · <code>HTML</code> <code>JavaScript</code> <code>Agent Swarm</code></sub><br>
+<sub>一组 Neon 智能体用 HTML 和 JavaScript 搭建随身摄像机视角的夜街。路面反射招牌和车灯。</sub><br>
+<sub><a href="https://x.com/alexmichael/status/2128324447891259401">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/MoisesAJunior/status/2127101248578916822"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2127101248578916822.webp" width="100%" alt="A Pub Built by Three Models"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/MoisesAJunior/status/2127101248578916822">A Pub Built by Three Models</a></b><br>
+<sub><a href="https://x.com/MoisesAJunior">@MoisesAJunior</a> · <code>Blender</code> <code>Interior</code> <code>Lighting</code></sub><br>
+<sub>作者用 Astra 规划酒吧空间，借助 Opus 检视材质，再与 Neon 一起完成 Blender 室内场景。</sub><br>
+<sub><a href="https://x.com/MoisesAJunior/status/2127101248578916822">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://spite.github.io/codevember-2026/29/"><img src="https://raw.githubusercontent.com/spite/codevember-2026/main/screenshots/29.jpg" width="100%" alt="Codevember 29: Portal"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://spite.github.io/codevember-2026/29/">Codevember 29: Portal</a></b><br>
+<sub><a href="https://github.com/spite">@spite</a> · <code>Three.js</code> <code>Portal Rendering</code> <code>Camera</code></sub><br>
+<sub>镜头连续穿过一连串世界。每扇传送门在前方描出轮廓，跨过门槛前就能看见下一处景观。 Neon 负责初版，Opus 5.5 完成后续制作。</sub><br>
+<sub><a href="https://spite.github.io/codevember-2026/29/"><b>🕹️ 立即试玩</b></a> · <a href="https://github.com/spite/codevember-2026/blob/main/29/README.md">📦 项目仓库</a> · <a href="https://github.com/spite/codevember-2026/tree/main/29">📦 源码</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ai_for_success/status/2126669030744559862"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2126669030744559862.webp" width="100%" alt="Recording Studio Backdrop"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/ai_for_success/status/2126669030744559862">Recording Studio Backdrop</a></b><br>
+<sub><a href="https://x.com/ai_for_success">@ai_for_success</a> · <code>Blender</code> <code>Interior</code> <code>Antigravity</code></sub><br>
+<sub>用 Blender 搭出录音棚的墙面、吸音板和工作区，再把渲染好的室内空间用作成片背景。</sub><br>
+<sub><a href="https://x.com/ai_for_success/status/2126669030744559862">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AI_Screening/status/2126656831733092511"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2126656831733092511.webp" width="100%" alt="Zebra Ride on the Plains"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/AI_Screening/status/2126656831733092511">Zebra Ride on the Plains</a></b><br>
+<sub><a href="https://x.com/AI_Screening">@AI_Screening</a> · <code>Three.js</code> <code>Character Animation</code></sub><br>
+<sub>Three.js 场景中，一名骑手随斑马奔跑而起伏，镜头从侧面跟随它穿过草原。</sub><br>
+<sub><a href="https://x.com/AI_Screening/status/2126656831733092511">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/xikhar/status/2126400569577525646"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2126400569577525646.webp" width="100%" alt="Yearning for Adventure"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/xikhar/status/2126400569577525646">Yearning for Adventure</a></b><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · <code>Three.js</code> <code>Fantasy</code></sub><br>
+<sub>Three.js 描绘层层叠起的奇幻城镇，远处的塔楼、热气球和前景屋顶形成空间纵深。</sub><br>
+<sub><a href="https://x.com/xikhar/status/2126400569577525646">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/k2sbhai/status/2126344066908778810"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2126344066908778810.webp" width="100%" alt="BMW M5 Studio Model"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/k2sbhai/status/2126344066908778810">BMW M5 Studio Model</a></b><br>
+<sub><a href="https://x.com/k2sbhai">@k2sbhai</a> · <code>Three.js</code> <code>Automotive</code></sub><br>
+<sub>作者用一条提示词生成 Three.js 车模，在暗色展台上检查蓝色车身、轮毂和表面反光。</sub><br>
+<sub><a href="https://x.com/k2sbhai/status/2126344066908778810">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ivanleomk/status/2125979078222389367"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2125979078222389367.webp" width="100%" alt="Thanksgiving Coffee Tray"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/ivanleomk/status/2125979078222389367">Thanksgiving Coffee Tray</a></b><br>
+<sub><a href="https://x.com/ivanleomk">@ivanleomk</a> · <code>Three.js</code> <code>Still Life</code></sub><br>
+<sub>桌上的咖啡、点心和小盆栽构成一个小型节日静物场景，作者用 Neon 和 Three.js 在浏览器里制作。</sub><br>
+<sub><a href="https://x.com/ivanleomk/status/2125979078222389367">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/drashyakuruwa/status/2125270092812533820"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2125270092812533820.webp" width="100%" alt="Rain over the Skydeck"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/drashyakuruwa/status/2125270092812533820">Rain over the Skydeck</a></b><br>
+<sub><a href="https://x.com/drashyakuruwa">@drashyakuruwa</a> · <code>Three.js</code> <code>Agent Swarm</code> <code>Procedural</code></sub><br>
+<sub>从高楼室内走到观景台，旋转镜头俯瞰雨中的城市。场景由 Three.js 生成，没有外部图片素材。</sub><br>
+<sub><a href="https://x.com/drashyakuruwa/status/2125270092812533820">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/camperaigg/status/2123384156629651678"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2123384156629651678.webp" width="100%" alt="A Car Through a Concrete Wall"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/camperaigg/status/2123384156629651678">A Car Through a Concrete Wall</a></b><br>
+<sub><a href="https://x.com/camperaigg">@camperaigg</a> · <code>Three.js</code> <code>Physics</code> <code>Procedural Geometry</code></sub><br>
+<sub>一辆红色汽车撞破混凝土墙。车身面板、螺栓和飞散的碎块都由 Three.js 生成。</sub><br>
+<sub><a href="https://x.com/camperaigg/status/2123384156629651678">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/doe_naps/status/2123185466417746256"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2123185466417746256.webp" width="100%" alt="A Hedgehog Asleep on an Apple"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/doe_naps/status/2123185466417746256">A Hedgehog Asleep on an Apple</a></b><br>
+<sub><a href="https://x.com/doe_naps">@doe_naps</a> · <code>3D</code> <code>Character Design</code></sub><br>
+<sub>根据参考图反复调整造型，让小刺猬蜷在切开的苹果上，比较软刺、果肉和果皮的不同质感。</sub><br>
+<sub><a href="https://x.com/doe_naps/status/2123185466417746256">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/PokeBenchTV/status/2123183419442205140"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2123183419442205140.webp" width="100%" alt="Tokyo Rain"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/PokeBenchTV/status/2123183419442205140">Tokyo Rain</a></b><br>
+<sub><a href="https://x.com/PokeBenchTV">@PokeBenchTV</a> · <code>3D</code> <code>Lighting</code></sub><br>
+<sub>雨夜的街道只剩灯牌和积水的反光。作者用一次提示完成这段东京街景。</sub><br>
+<sub><a href="https://x.com/PokeBenchTV/status/2123183419442205140">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AfnadX/status/2123120305648619534"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2123120305648619534.webp" width="100%" alt="Container Ship at Sea"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/AfnadX/status/2123120305648619534">Container Ship at Sea</a></b><br>
+<sub><a href="https://x.com/AfnadX">@AfnadX</a> · <code>HTML</code> <code>Gemini Canvas</code> <code>3D</code></sub><br>
+<sub>在 Gemini Canvas 的 HTML 场景里从船尾俯看集装箱船，甲板上成排的货柜与海面形成对照。</sub><br>
+<sub><a href="https://x.com/AfnadX/status/2123120305648619534">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/bozzxyz/status/2125792726692266222"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2125792726692266222.webp" width="100%" alt="Giant Mecha Aerial Combat Cinematic in Code"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/bozzxyz/status/2125792726692266222">Giant Mecha Aerial Combat Cinematic in Code</a></b><br>
+<sub><a href="https://x.com/bozzxyz">@bozzxyz</a> · <code>Three.js</code> <code>Mecha</code> <code>Cinematic</code></sub><br>
+<sub>由 Gemini 4 Neon 生成的巨型机甲高空高速追逐与光束交火三维电影级运镜片段。</sub><br>
+<sub><a href="https://x.com/bozzxyz/status/2125792726692266222">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Motion_Viz/status/2126321395160568002"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2126321395160568002.webp" width="100%" alt="Arcane-Style Canal Undercity Built in Blender"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/Motion_Viz/status/2126321395160568002">Arcane-Style Canal Undercity Built in Blender</a></b><br>
+<sub><a href="https://x.com/Motion_Viz">@Motion_Viz</a> · <code>Blender</code> <code>Environment Art</code> <code>Lighting</code></sub><br>
+<sub>通过 Gemini 4 Neon 驱动 Blender 构建的《双城之战》风格蒸汽朋克运河地下城街景，呈现青绿雾气、多层铁桥与暖光橱窗对比。</sub><br>
+<sub><a href="https://x.com/Motion_Viz/status/2126321395160568002">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ziwenxu_/status/2127602189551947909"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-neon/main/previews/2127602189551947909.webp" width="100%" alt="Rigged &amp; Animated 3D Bird Reconstructed From Images"></a><br>
+<img src="../assets/badges/neon.svg" height="15" alt="Neon"> <b><a href="https://x.com/ziwenxu_/status/2127602189551947909">Rigged &amp; Animated 3D Bird Reconstructed From Images</a></b><br>
+<sub><a href="https://x.com/ziwenxu_">@ziwenxu_</a> · <code>3D Rigging</code> <code>Skeletal Animation</code> <code>Image-to-3D</code></sub><br>
+<sub>由静态鸟类参考图像出发，借助 Gemini 4 Neon 自动完成三维网格骨骼绑定与拍翅飞行循环动画。</sub><br>
+<sub><a href="https://x.com/ziwenxu_/status/2127602189551947909">▶ 原帖视频</a></sub>
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -880,7 +1030,7 @@
 <div align="right"><a href="#top">↑ 返回顶部</a></div>
 
 <a id="model-carbon"></a>
-## Gemini 4 Carbon 扩展视觉归档 (63)
+## Gemini 4 Carbon 扩展视觉归档 (64)
 
 <table>
 <tr>
@@ -1366,12 +1516,23 @@
 <sub><a href="https://x.com/JohnnyWang8802/status/2126678516049834367">▶ 原帖视频</a></sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://spite.github.io/codevember-2026/26/"><img src="https://raw.githubusercontent.com/spite/codevember-2026/main/screenshots/26.jpg" width="100%" alt="Codevember 26: Anamorph"></a><br>
+<img src="../assets/badges/carbon.svg" height="15" alt="Carbon"> <b><a href="https://spite.github.io/codevember-2026/26/">Codevember 26: Anamorph</a></b><br>
+<sub><a href="https://github.com/spite">@spite</a> · <code>Three.js</code> <code>Perspective</code> <code>Optical Illusion</code></sub><br>
+<sub>从指定角度看，分散的木块拼成不可能三角。转动视角便能看清各段之间真实的距离。 Carbon 负责初版，Opus 5.5 完成后续制作。</sub><br>
+<sub><a href="https://spite.github.io/codevember-2026/26/"><b>🕹️ 立即试玩</b></a> · <a href="https://github.com/spite/codevember-2026/blob/main/26/README.md">📦 项目仓库</a> · <a href="https://github.com/spite/codevember-2026/tree/main/26">📦 源码</a></sub>
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <div align="right"><a href="#top">↑ 返回顶部</a></div>
 
 <a id="model-hydrogen"></a>
-## Gemini 4 Hydrogen 扩展视觉归档 (11)
+## Gemini 4 Hydrogen 扩展视觉归档 (20)
 
 <table>
 <tr>
@@ -1458,6 +1619,75 @@
 <sub>由 Gemini 4 Hydrogen 编写的龙卷风涡旋袭击微缩城镇三维物理灾害模拟器，展现漏斗云尘埃粒子高速盘旋及碎片卷飞的戏剧性动态。</sub><br>
 <sub><a href="https://x.com/cfenghub/status/2121902216261013532">▶ 原帖视频</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/itsfazley/status/2127802404812759510"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2127802404812759510.webp" width="100%" alt="Abandoned Gas Station in the Rain"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/itsfazley/status/2127802404812759510">Abandoned Gas Station in the Rain</a></b><br>
+<sub><a href="https://x.com/itsfazley">@itsfazley</a> · <code>Three.js</code> <code>Web Audio</code> <code>Single HTML</code></sub><br>
+<sub>单文件 Three.js 场景里，老汽车停在忽明忽暗的灯牌下。积水映出霓虹，Web Audio 合成雷雨声。</sub><br>
+<sub><a href="https://x.com/itsfazley/status/2127802404812759510">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/KrivOnee/status/2127757629581836402"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2127757629581836402.webp" width="100%" alt="An Island from Terrain to Open Water"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/KrivOnee/status/2127757629581836402">An Island from Terrain to Open Water</a></b><br>
+<sub><a href="https://x.com/KrivOnee">@KrivOnee</a> · <code>Procedural Terrain</code> <code>Ocean</code> <code>3D</code></sub><br>
+<sub>从程序化地形搭到动态海面，再通过大气和光照把岛上的建筑与远处海平面连起来。</sub><br>
+<sub><a href="https://x.com/KrivOnee/status/2127757629581836402">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/dragono64v/status/2122019069411172393"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2122019069411172393.webp" width="100%" alt="Candy Planet"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/dragono64v/status/2122019069411172393">Candy Planet</a></b><br>
+<sub><a href="https://x.com/dragono64v">@dragono64v</a> · <code>Three.js</code> <code>Diorama</code></sub><br>
+<sub>Three.js 把糖果、树木与环形轨道放在一座粉彩微缩星球上，镜头绕着小岛移动。</sub><br>
+<sub><a href="https://x.com/dragono64v/status/2122019069411172393">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/parves075/status/2121172856889618528"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2121172856889618528.webp" width="100%" alt="Pirate Ship in Grayscale"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/parves075/status/2121172856889618528">Pirate Ship in Grayscale</a></b><br>
+<sub><a href="https://x.com/parves075">@parves075</a> · <code>Three.js</code> <code>Lighting</code></sub><br>
+<sub>用灰阶处理帆、桅杆和船体，让轮廓从有色的天空和海面中显现出来。</sub><br>
+<sub><a href="https://x.com/parves075/status/2121172856889618528">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/ayyh_18/status/2121128385690693821"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2121128385690693821.webp" width="100%" alt="Underwater City in Gemini Canvas"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/ayyh_18/status/2121128385690693821">Underwater City in Gemini Canvas</a></b><br>
+<sub><a href="https://x.com/ayyh_18">@ayyh_18</a> · <code>Gemini Canvas</code> <code>3D Exploration</code></sub><br>
+<sub>在玻璃穹顶与珊瑚之间自由移动，既能从外面看鱼群与水母，也能进入海底城市的建筑内部。</sub><br>
+<sub><a href="https://x.com/ayyh_18/status/2121128385690693821">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/camperaigg/status/2120999326038044771"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2120999326038044771.webp" width="100%" alt="Pottery Shatter Study"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/camperaigg/status/2120999326038044771">Pottery Shatter Study</a></b><br>
+<sub><a href="https://x.com/camperaigg">@camperaigg</a> · <code>Three.js</code> <code>Physics</code> <code>Fracture</code></sub><br>
+<sub>用 Three.js 模拟陶罐破裂的瞬间。碎片落到木地板上，灯光和阴影帮助辨认每块碎片的轨迹。</sub><br>
+<sub><a href="https://x.com/camperaigg/status/2120999326038044771">▶ 原帖视频</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Chris_Wozniczek/status/2120981734040674518"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2120981734040674518.webp" width="100%" alt="Sovereign off Capri"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/Chris_Wozniczek/status/2120981734040674518">Sovereign off Capri</a></b><br>
+<sub><a href="https://x.com/Chris_Wozniczek">@Chris_Wozniczek</a> · <code>WebGL</code> <code>Single HTML</code> <code>Ocean</code></sub><br>
+<sub>单文件 WebGL 动画表现游艇在卡普里岛岸边停泊和巡航，船体与海面的反光随镜头一起变化。</sub><br>
+<sub><a href="https://x.com/Chris_Wozniczek/status/2120981734040674518">▶ 原帖视频</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://solar.lociom.com/"><img src="https://raw.githubusercontent.com/enguang2/animation-style-solar-system/main/docs/media/saturn-closeup.png" width="100%" alt="Solar System in Ink"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://solar.lociom.com/">Solar System in Ink</a></b><br>
+<sub><a href="https://github.com/enguang2">@enguang2</a> · <code>WebGL2</code> <code>Illustration</code> <code>Shaders</code></sub><br>
+<sub>在带墨线的行星之间切换视角，放大观察土星环和地球表面。项目还公开了排线渲染方案。</sub><br>
+<sub><a href="https://solar.lociom.com/"><b>🕹️ 立即试玩</b></a> · <a href="https://github.com/enguang2/animation-style-solar-system">📦 项目仓库</a> · <a href="https://github.com/enguang2/animation-style-solar-system/tree/main/src">📦 源码</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Dav338876/status/2122367785749934533"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini-4-hydrogen/main/previews/2122367785749934533.webp" width="100%" alt="Titanic Ocean Voyage 3D Scene Recreation"></a><br>
+<img src="../assets/badges/hydrogen.svg" height="15" alt="Hydrogen"> <b><a href="https://x.com/Dav338876/status/2122367785749934533">Titanic Ocean Voyage 3D Scene Recreation</a></b><br>
+<sub><a href="https://x.com/Dav338876">@Dav338876</a> · <code>Three.js</code> <code>Ocean Shader</code> <code>3D</code></sub><br>
+<sub>使用 Gemini 4 Hydrogen 构建的四烟囱泰坦尼克号邮轮夜航三维海面场景，带舷窗暖光与海浪反射。</sub><br>
+<sub><a href="https://x.com/Dav338876/status/2122367785749934533">▶ 原帖视频</a></sub>
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -1465,7 +1695,7 @@
 <div align="right"><a href="#top">↑ 返回顶部</a></div>
 
 <a id="model-argon"></a>
-## Gemini 4 Argon 扩展视觉归档 (16)
+## Gemini 4 Argon 扩展视觉归档 (17)
 
 <table>
 <tr>
@@ -1591,7 +1821,13 @@
 <sub>笔刷一划就长出活的海岛，沙、水和地形用 Three.js 加自定义 GLSL 在本地实时演算。</sub><br>
 <sub><a href="https://aistudio.google.com/social_preview/apps/bundled/island-builder"><b>🕹️ 立即试玩</b></a> · <a href="https://x.com/Google/status/2110446630948180353">▶ 原帖视频</a></sub>
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a href="https://x.com/positronx_/status/2126968427764236493"><img src="https://raw.githubusercontent.com/sandbase-lab/awesome-gemini4-argon/main/previews/2126968427764236493.webp" width="100%" alt="Procedural Flight Through Khumbu Himalayan Valley"></a><br>
+<img src="../assets/badges/argon.svg" height="15" alt="Argon"> <b><a href="https://x.com/positronx_/status/2126968427764236493">Procedural Flight Through Khumbu Himalayan Valley</a></b><br>
+<sub><a href="https://x.com/positronx_">@positronx_</a> · <code>Three.js</code> <code>Procedural Terrain</code> <code>Flight</code></sub><br>
+<sub>在 Three.js 中程序化生成珠峰南坡昆布冰川河谷雪山地形、大气雾效与低空穿行飞行视角。</sub><br>
+<sub><a href="https://x.com/positronx_/status/2126968427764236493">▶ 原帖视频</a></sub>
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
